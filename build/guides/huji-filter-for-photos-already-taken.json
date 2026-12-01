@@ -15,9 +15,9 @@
     "Here is what Huji Cam does with existing photos, and how to get a similar look in an editor. We make Halatto, so read our part with that in mind."
   ],
   "screenshot": {
-    "src": "/img/screenshots/1.webp",
-    "alt": "Halatto Looks strip under a photo of two friends with a before and after divider, Snap Gold look selected",
-    "caption": "Snap Gold on a photo from the library, with the Before/After divider."
+    "src": "/img/screenshots/3.webp",
+    "alt": "Halatto grid of old-camera looks, each tile split into the photo before and after",
+    "caption": "Halatto's camera looks, each previewed against the original photo."
   },
   "sections": [
     {

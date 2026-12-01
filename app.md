@@ -116,8 +116,8 @@ Open a photo, pick a vintage photo filter, and share it.
 | `img/appstore/app-icon-1024.png` | App Store icon, 1024 px original |
 | `img/app-icon.webp`, `img/logo.webp`, `img/apple-touch-icon.png`, `img/favicon*`, `img/web-app-manifest-*.png` | Icon derivatives |
 | `img/app-store-qr.png` | QR code to https://apps.apple.com/app/id6758913511 |
-| `img/screenshots/N.webp` (460×995) and `N@2x.webp` (920×1990) | App Store screenshots 1–10, from 1284×2778 originals |
-| `img/appstore/screenshots-contact-sheet.png` | All 10 screenshots side by side, for reference |
+| `img/screenshots/N.webp` (460×995) and `N@2x.webp` (920×1990) | App Store screenshots 1–10 in store order (set of 2026-12-01: hero, camera, 14 looks, flash, disposable, light leak, roll, date stamp, recipe, video); refresh with `npm run screenshots` |
+| `img/appstore/screenshots-contact-sheet.png` | The previous set of screenshots (2026-11-21), kept for reference only |
 | `assets/` | Brand art from the pre-launch page: camera.webp, print.webp, look icons (assets/looks/*.svg), Michroma font |
 
 Screenshot captions (headline / subline) in store order:

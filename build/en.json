@@ -257,77 +257,77 @@
   "tools": {
     "eyebrow": "Screenshots",
     "title": "Film grain, light leaks, flash and a date stamp",
-    "intro": "The ten App Store screens, from picking a look to sharing a before-and-after video. Scroll the strip.",
+    "intro": "The ten App Store screens: the camera, the 14 looks, the tools and the before-and-after video. Scroll the strip.",
     "items": [
       {
-        "title": "Your photos, shot on film",
-        "text": "Open a photo and drag the divider to compare before and after while you browse the Looks strip.",
+        "title": "Vintage filter for your photos",
+        "text": "Make phone pictures look shot on film: open a photo you already took and pick an old camera.",
         "shot": "/img/screenshots/1.webp",
         "shot_2x": "/img/screenshots/1@2x.webp",
-        "alt": "Halatto Looks strip under a photo of two friends with a before and after divider, Snap Gold look selected"
+        "alt": "A film-look portrait of a woman holding an apple under the Halatto name, with the words Vintage Filter for Your Photos"
       },
       {
-        "title": "14 old cameras",
-        "text": "Disposable, instant, toy, 90s and digicam, each previewed on your own photo.",
+        "title": "Shoot on film right away",
+        "text": "The built-in camera puts the look on before you take the photo. No account, nothing uploaded.",
         "shot": "/img/screenshots/2.webp",
         "shot_2x": "/img/screenshots/2@2x.webp",
-        "alt": "Grid of Halatto camera looks including Snap Gold, Tunnel 35, Toy 120, Dream 120, SX Fold and Square 600 on portrait photos"
+        "alt": "Halatto built-in camera with the Cyber Blue digicam look live on two friends at night"
       },
       {
-        "title": "Y2K digicam flash",
-        "text": "Add a Retro or Digital flash with noise and cool whites, like it's 2005.",
+        "title": "14 old camera looks",
+        "text": "Disposable, instant, toy, 90s and digicam, each previewed on your own photo.",
         "shot": "/img/screenshots/3.webp",
         "shot_2x": "/img/screenshots/3@2x.webp",
+        "alt": "Grid of Halatto camera looks, each tile split into before and after: Snap Gold, Tunnel 35, Toy 120, Dream 120, SX Fold and Square 600"
+      },
+      {
+        "title": "Y2K digital camera flash",
+        "text": "Add a Retro or Digital flash with noise and cool whites, like it's 2005.",
+        "shot": "/img/screenshots/4.webp",
+        "shot_2x": "/img/screenshots/4@2x.webp",
         "alt": "Flash tool in Halatto with None, Retro, Digital and Tanning options on a night photo of two friends in winter jackets"
       },
       {
         "title": "Disposable camera vibes",
         "text": "Warm, grainy and a little faded, made for parties and trips. Aging presets include Shoebox and Faded print.",
-        "shot": "/img/screenshots/4.webp",
-        "shot_2x": "/img/screenshots/4@2x.webp",
-        "alt": "Aging tool with Fade, Sunlight, Yellowing and Unevenness sliders on a grainy disposable-style photo"
+        "shot": "/img/screenshots/5.webp",
+        "shot_2x": "/img/screenshots/5@2x.webp",
+        "alt": "Aging tool with Fade, Sunlight, Yellowing and Unevenness sliders on a grainy disposable-style photo of two friends"
       },
       {
         "title": "Make it feel truly old",
         "text": "Dust, creases, fade and light leaks: Edge, Window or Burn, in soft red, orange or golden.",
-        "shot": "/img/screenshots/5.webp",
-        "shot_2x": "/img/screenshots/5@2x.webp",
-        "alt": "Light Leak tool with Soft red, Orange and Golden presets and Edge, Window and Burn modes on a creased old portrait"
-      },
-      {
-        "title": "The orange date stamp",
-        "text": "Taken from the day you shot the photo. Pick the corner, direction, color and size.",
         "shot": "/img/screenshots/6.webp",
         "shot_2x": "/img/screenshots/6@2x.webp",
-        "alt": "Date stamp tool showing an orange '26 11 19 date on a photo of a black cat, with corner, color and size controls"
+        "alt": "Light Leak tool with Soft red, Orange and Golden presets and Edge, Window and Burn modes on a creased old portrait"
       },
       {
         "title": "Develop the whole roll",
         "text": "Pick a camera once and put it on every photo from your trip with Develop all.",
         "shot": "/img/screenshots/7.webp",
         "shot_2x": "/img/screenshots/7@2x.webp",
-        "alt": "Develop the Roll screen applying the Mju 35 black and white look to several cat photos at once"
+        "alt": "Develop the Roll screen applying the Mju 35 black and white look to cat photos, with a Develop all button"
+      },
+      {
+        "title": "The orange date stamp",
+        "text": "Taken from the day you shot the photo. Pick the corner, direction, color and size.",
+        "shot": "/img/screenshots/8.webp",
+        "shot_2x": "/img/screenshots/8@2x.webp",
+        "alt": "Date stamp tool showing an orange '26 11 19 date on a photo of a black cat, with corner, color and size controls"
       },
       {
         "title": "Save your own recipe",
         "text": "Name your edit and apply it to any photo, any time, in one tap.",
-        "shot": "/img/screenshots/8.webp",
-        "shot_2x": "/img/screenshots/8@2x.webp",
+        "shot": "/img/screenshots/9.webp",
+        "shot_2x": "/img/screenshots/9@2x.webp",
         "alt": "Save as Recipe dialog in Halatto with the name Recipe 1 and a Save button"
       },
       {
         "title": "Share the before and after",
         "text": "Export a story-ready reveal video in Original, 9:16, 4:5 or 1:1.",
-        "shot": "/img/screenshots/9.webp",
-        "shot_2x": "/img/screenshots/9@2x.webp",
-        "alt": "Export screen with a before and after video of a cat photo, aspect options Original, 9:16, 4:5, 1:1 and a Share video button"
-      },
-      {
-        "title": "Or shoot on film right away",
-        "text": "The built-in camera puts the look on before you take the photo. No account, nothing uploaded.",
         "shot": "/img/screenshots/10.webp",
         "shot_2x": "/img/screenshots/10@2x.webp",
-        "alt": "Halatto built-in camera with the Cyber Blue digicam look live on two friends at night"
+        "alt": "Export screen with a before and after video of a cat photo, aspect options Original, 9:16, 4:5, 1:1 and a Share video button"
       }
     ]
   },

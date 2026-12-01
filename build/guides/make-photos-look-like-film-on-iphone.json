@@ -15,9 +15,9 @@
     "This guide explains what to change and how far to push it, first with the free tools in Photos, then with Halatto, which simulates the whole camera instead of only the color."
   ],
   "screenshot": {
-    "src": "/img/screenshots/1.webp",
-    "alt": "Halatto before and after divider on a photo of two friends with the Snap Gold film look applied",
-    "caption": "Drag the divider to compare the original iPhone photo (left) with the film look (right)."
+    "src": "/img/screenshots/3.webp",
+    "alt": "Halatto grid of old-camera looks, each tile split into the photo before and after",
+    "caption": "Halatto's camera looks, each previewed against the original photo."
   },
   "sections": [
     {
