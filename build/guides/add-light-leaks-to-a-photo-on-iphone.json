@@ -2,7 +2,7 @@
   "priority": 9,
   "keyword": "light leak effect",
   "ct": "leaks",
-  "keywords": "light leak effect, light leak filter iphone, film light leak, add light leak to photo, lomo light leak, toy camera effect",
+  "keywords": "light leak effect, light leak filter iphone, film light leak, add light leak to photo, lomo light leak, toy camera effect, light leak overlay, light leak png",
   "title": "How to Add a Light Leak Effect to a Photo on iPhone",
   "description": "Add film light leaks to iPhone photos: edge, window and burn leaks in soft red, orange or golden, plus toy cameras that leak by design. Settings inside.",
   "h1": "How to add a light leak effect to a photo on iPhone",
@@ -94,6 +94,10 @@
   },
   "faq": [
     {
+      "question": "Do I need a light leak overlay or PNG?",
+      "answer": "No. Overlay files are for desktop editors, where you blend a leak picture over your photo. In Halatto the Light Leak tool draws the leak on the photo, and you set its type, color, amount and position."
+    },
+    {
       "question": "Are light leaks a mistake?",
       "answer": "Originally yes, now mostly a style. They signal film and imperfection, which is why they are popular on social media."
     },
@@ -112,7 +116,7 @@
     "make-photos-look-like-film-on-iphone"
   ],
   "published": "2026-11-21",
-  "updated": "2026-11-26",
+  "updated": "2026-12-07",
   "before_after": {
     "subject": "A passenger train at a station platform",
     "caption": "The same photo before and after the Dream 120 look in Halatto, a toy camera with a pink light leak built in. Nothing else was edited."

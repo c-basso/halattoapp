@@ -15,6 +15,8 @@
  * build/before-after-renders/<look>+<extras>/<photo>.jpg. Missing renders are written to
  * build/before-after.render-job.json; `npm run before-after:render` develops them on the simulator and reruns this.
  * Until then the entry keeps the picture it had.
+ * "reverse": true shows a tool being taken off: before = the look with the extras, after = the plain look (the guide
+ * JSON then sets `before_after.label_before` / `label_after` / `alt_before` / `alt_after`).
  * HALATTO_LIBRARY overrides the "source" path of the config.
  */
 const fs = require('fs');
@@ -142,6 +144,14 @@ function main() {
         const after = extras.length
             ? path.join(SITE_RENDERS_DIR, [entry.look || 'none', ...extras].join('+'), `${entry.photo}.${hasFrame(entry) ? 'png' : 'jpg'}`)
             : path.join(source, 'renders', entry.look, `${entry.photo}.jpg`);
+        // "reverse": the pair shows a tool being taken off: before = the look with the extras, after = the plain look.
+        if (entry.reverse && extras.length && entry.look) {
+            const plain = path.join(source, 'renders', entry.look, `${entry.photo}.jpg`);
+            if (!fs.existsSync(plain)) throw new Error(`${label}: "reverse" needs the plain render ${plain}`);
+            if (fs.existsSync(after)) {
+                return { before: after, after: plain, credit: (photo.note || '').split(' · query')[0], rights: photo.rights };
+            }
+        }
         if (!fs.existsSync(after)) {
             missing.push({
                 label,
@@ -180,6 +190,7 @@ function main() {
         return {
             look: entry.look || null, look_name: editName(entry), extras: extrasOf(entry),
             photo: entry.photo || null, credit: files.credit, rights: files.rights,
+            ...(entry.reverse ? { reverse: true } : {}),
             width, height,
             before: versioned(`${base}-before.webp`), before_2x: versioned(`${base}-before@2x.webp`),
             after: versioned(`${base}-after.webp`), after_2x: versioned(`${base}-after@2x.webp`),

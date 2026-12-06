@@ -2,7 +2,7 @@
   "priority": 4,
   "keyword": "how to make a photo look old on iphone",
   "ct": "old",
-  "keywords": "make photo look old, make photo look vintage iphone, old photo effect, aged photo filter, vintage photo effect, faded photo effect, make photo look old and scratched, old photo filter",
+  "keywords": "make photo look old, make photo look vintage iphone, old photo effect, aged photo filter, vintage photo effect, faded photo effect, make photo look old and scratched, old photo filter, how to fade a photo on iphone",
   "title": "How to Make a Photo Look Old on iPhone (Faded, Aged Print)",
   "description": "Make a photo look old on iPhone: fade, yellowing, dust, stains, creases and light leaks that make a new picture look like a print kept in a shoebox for years.",
   "h1": "How to make a photo look old on iPhone",
@@ -108,6 +108,10 @@
   },
   "faq": [
     {
+      "question": "How do I fade a photo on iPhone?",
+      "answer": "In Photos, tap Edit, lower Contrast and move Black Point below zero to lift the blacks. For the fade of an old print, open the photo in Halatto, tap Aging and raise Fade, or pick the Faded print preset."
+    },
+    {
       "question": "How do I make a picture look 100 years old?",
       "answer": "Use a black and white look like Mju 35, raise Fade and Yellowing for a sepia tone, add dust, stains and creases, and drop the date stamp."
     },
@@ -130,7 +134,7 @@
     "90s-photo-filter-on-iphone"
   ],
   "published": "2026-11-21",
-  "updated": "2026-11-26",
+  "updated": "2026-12-07",
   "before_after": {
     "subject": "Two people walking past ornate buildings on a sunny street",
     "caption": "The same photo before and after the SX Fold look in Halatto, a 70s folding instant camera. The Aging tool adds fade, yellowing, dust and creases on top of a look.",

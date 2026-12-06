@@ -1,0 +1,155 @@
+{
+  "priority": 20,
+  "keyword": "fujifilm filter iphone",
+  "ct": "fuji",
+  "keywords": "fujifilm filter iphone, fujifilm filter, fuji film filter app, fujifilm look iphone, fuji superia look, fujifilm disposable camera filter, instax filter iphone, fuji film look on iphone photos",
+  "title": "Fujifilm-Style Filter for iPhone: Green Film Color, 3 Looks",
+  "description": "Get a Fujifilm-style film look on iPhone photos: cool green shadows and warm highlights of 90s consumer film, a disposable and a mini instant look. With steps.",
+  "h1": "Fujifilm-style filter for iPhone photos",
+  "eyebrow": "Film look",
+  "card_title": "Fujifilm-style filter for iPhone",
+  "card_summary": "The green-shadow color of 90s consumer film, a disposable and a mini instant look.",
+  "quick_answer": "The color people call the Fujifilm look comes from consumer film of the 90s and 2000s: cool, green-teal shadows, neutral midtones and warm highlights. In Halatto, open a photo and pick Titan 38 for that 35mm color, Snap 400 for the same family on a disposable camera, or Mini Instant for a credit-card instant print. Halatto is not affiliated with Fujifilm, and it does not copy the film simulations of Fujifilm digital cameras.",
+  "intro": [
+    "Ask ten people what a Fujifilm filter is and you get three answers: the greenish 35mm film from a 90s compact, the disposable camera from a party, and the small instant print with a white border. All three share one thing, color that leans cool and green where other film leans warm and yellow.",
+    "Here is what that color is made of, which look gives it on iPhone, and where an editor stops."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/3.webp",
+    "alt": "Halatto grid of 14 old-camera looks applied to portrait photos: 35mm, disposable, instant, toy camera and Y2K digicam",
+    "caption": "Titan 38, Snap 400 and Mini Instant are three of Halatto's 14 looks."
+  },
+  "sections": [
+    {
+      "heading": "What makes a photo look like Fujifilm film",
+      "list": [
+        "Shadows that go cool: green or teal instead of brown.",
+        "Neutral midtones, so skin stays natural rather than orange.",
+        "Warm highlights that keep sunlight from turning cold.",
+        "Greens and blues that look rich, which is why this film was loved for landscapes and city streets.",
+        "Fine, visible grain at ISO 400."
+      ],
+      "ordered": false,
+      "note": "A warm, golden film look is the opposite family. If that is what you want, see Snap Gold below."
+    },
+    {
+      "heading": "Three Fujifilm-style looks in Halatto",
+      "table": {
+        "head": [
+          "Look",
+          "In the style of",
+          "What you get",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "Titan 38",
+            "A premium 90s compact loaded with 400-speed consumer color film",
+            "Crisp, a soft vignette, cool teal-green shadows, warm highlights",
+            "Travel, streets, daylight portraits"
+          ],
+          [
+            "Snap 400",
+            "A 400-speed disposable camera",
+            "Soft plastic lens, rainbow flare, green-cyan shadows, gold highlights",
+            "Parties, friends, holidays"
+          ],
+          [
+            "Mini Instant",
+            "Credit-card size instant film",
+            "Clear, bright, a little cool, fine grain",
+            "Selfies, friends, anything for a Mini frame"
+          ]
+        ]
+      },
+      "note": "These are Halatto's own looks, named after no brand. Each one simulates a whole camera: its film and its lens."
+    },
+    {
+      "heading": "What Halatto does not do",
+      "paragraphs": [
+        "Fujifilm digital cameras have built-in film simulations with names of their own. Halatto does not recreate those profiles. Its looks are based on film and on old cameras: 35mm, disposable, instant, toy cameras and Y2K digicams.",
+        "If you want the film color of a 90s roll on a phone photo, the three looks above are the right place. If you want the exact output of a specific digital camera, you need that camera."
+      ]
+    },
+    {
+      "heading": "The free version in the Photos app",
+      "paragraphs": [
+        "Open the photo, tap Edit, then Adjust. Lower Warmth a little, move Tint toward green, lower Contrast and Highlights, and add a small Vignette. The shadows will cool down and the picture will look calmer.",
+        "Photos cannot add grain or lens softness, and Tint shifts the whole picture, not only the shadows, so skin turns green before the shadows look right. A film look changes shadows and highlights separately."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: a Fujifilm-style look in Halatto",
+    "intro": "Under a minute per photo.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open the photo",
+        "text": "Open Halatto and pick a photo from your library, or share one into Halatto from Photos."
+      },
+      {
+        "name": "Pick the look",
+        "text": "On the Looks strip tap Titan 38. For a disposable feel choose Snap 400; for an instant print choose Mini Instant."
+      },
+      {
+        "name": "Set strength, grain and film age",
+        "text": "Lower Strength if the green is too much on skin, then set Grain and Film Age."
+      },
+      {
+        "name": "Add the details",
+        "text": "Optional: the orange date stamp for a 90s print, or the Mini frame on top of Mini Instant."
+      },
+      {
+        "name": "Save or develop the roll",
+        "text": "Save the photo, or save the edit as a recipe and use Develop the Roll on the whole set."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "This color loves green and blue: parks, sea, sky, city streets in shade.",
+      "Under warm indoor lamps the green shadows can look muddy; lower Strength or switch to Snap Gold.",
+      "Use one look for a whole trip so the set reads as one roll.",
+      "Pair Mini Instant with the Mini frame for a print that looks like it came out of an instant camera."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is there a Fujifilm filter for iPhone?",
+      "answer": "There is no official one in the Camera or Photos apps. In Halatto, Titan 38 gives the cool green-shadow color of 90s consumer film, Snap 400 a disposable camera version and Mini Instant a mini instant print. Halatto is not affiliated with Fujifilm."
+    },
+    {
+      "question": "Does Halatto have Fujifilm film simulations like the cameras?",
+      "answer": "No. Halatto does not copy the film simulations of Fujifilm digital cameras. Its looks recreate film and old cameras."
+    },
+    {
+      "question": "Which look is closest to a Fujifilm disposable camera?",
+      "answer": "Snap 400: a soft plastic lens, rainbow flare, green-cyan shadows and gold highlights. Add the Retro flash for indoor photos."
+    },
+    {
+      "question": "Is there an Instax-style filter?",
+      "answer": "Mini Instant gives the clear, bright, slightly cool color of credit-card instant film. Add the Mini frame in the Frame tool for the white card."
+    },
+    {
+      "question": "Is there a Kodak Portra 400 filter in Halatto?",
+      "answer": "No. Halatto has no look in the style of a professional portrait film. For a warm, golden consumer-film color, use Snap Gold."
+    },
+    {
+      "question": "Can I use the look on photos I already took?",
+      "answer": "Yes. Any photo in your library works, including old ones and screenshots. Halatto is free to try up to a daily limit."
+    }
+  ],
+  "related": [
+    "make-photos-look-like-film-on-iphone",
+    "disposable-camera-filter-on-iphone",
+    "instant-photo-effect-on-iphone",
+    "90s-photo-filter-on-iphone"
+  ],
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "before_after": {
+    "subject": "Four friends laughing over coffee by a window"
+  }
+}

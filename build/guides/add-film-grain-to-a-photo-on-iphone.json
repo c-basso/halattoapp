@@ -2,8 +2,8 @@
   "priority": 7,
   "keyword": "add grain to photo iphone",
   "ct": "grain",
-  "keywords": "add grain to photo iphone, film grain filter, grainy photo effect, film grain app, add noise to photo iphone, 35mm film grain, film grain effect",
-  "title": "How to Add 35mm Film Grain to a Photo on iPhone (Natural)",
+  "keywords": "add grain to photo iphone, film grain filter, grainy photo effect, film grain app, add noise to photo iphone, 35mm film grain, film grain effect, grainy photo filter, how to make pictures grainy on iphone, film grain overlay",
+  "title": "How to Add Film Grain to a Photo on iPhone (Grainy Look)",
   "description": "Add realistic film grain to iPhone photos: why Photos has no grain slider, how much grain suits portraits, street and night shots, and the fastest way.",
   "h1": "How to add film grain to a photo on iPhone",
   "eyebrow": "Film grain",
@@ -97,6 +97,14 @@
   },
   "faq": [
     {
+      "question": "How do I make a picture grainy on iPhone?",
+      "answer": "Photos cannot add grain. Open the picture in Halatto, pick a look and raise grain. For a heavy grainy photo effect use Mju 35 or Tungsten 800; for a light 35mm film grain use Titan 38."
+    },
+    {
+      "question": "Do I need a film grain overlay?",
+      "answer": "No. A grain overlay is a texture file you blend over a picture in a desktop editor. In Halatto the grain is part of the look, so there is no file to download or blend."
+    },
+    {
       "question": "Is grain the same as noise?",
       "answer": "Not quite. Digital noise is colored and blotchy; film grain is finer and follows the tones of the image. Digicam looks in Halatto add noise on purpose; film looks add grain."
     },
@@ -115,7 +123,7 @@
     "night-film-halation-glow-on-iphone"
   ],
   "published": "2026-11-21",
-  "updated": "2026-11-26",
+  "updated": "2026-12-07",
   "before_after": {
     "subject": "Two women laughing in a field at sunset",
     "caption": "The same photo before and after the Mju 35 look in Halatto: black and white with hard contrast and big grain. Nothing else was edited.",

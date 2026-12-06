@@ -2,7 +2,7 @@
   "priority": 12,
   "keyword": "huji filter for photos already taken",
   "ct": "huji",
-  "keywords": "huji filter for photos already taken, huji filter on existing photos, huji cam import photos, huji style filter iphone, 1998 disposable camera filter, huji cam alternative for camera roll",
+  "keywords": "huji filter for photos already taken, huji filter on existing photos, huji cam import photos, huji style filter iphone, 1998 disposable camera filter, huji cam alternative for camera roll, what is huji",
   "title": "Huji-Style Filter for Photos You Already Took on iPhone",
   "description": "Want the Huji-style 1998 disposable look on photos already in your camera roll? What Huji Cam's import does, and how to get the look in an editor on iPhone.",
   "h1": "Huji-style filter for photos you already took",
@@ -119,6 +119,10 @@
   },
   "faq": [
     {
+      "question": "What is Huji?",
+      "answer": "Huji Cam is a camera app that makes new photos look like prints from a 1998 disposable camera, with warm color, streaks of light and a date in the corner."
+    },
+    {
       "question": "Can I use the Huji filter on photos I already took?",
       "answer": "Huji Cam can process photos from your library, but importing is part of its in-app purchase. To get a similar 90s disposable look with more control, open the photo in an editor such as Halatto and use Snap Gold or Snap 400 with a light leak and the date stamp."
     },
@@ -141,7 +145,7 @@
     "add-date-stamp-to-photo-on-iphone"
   ],
   "published": "2026-11-27",
-  "updated": "2026-11-27",
+  "updated": "2026-12-07",
   "before_after": {
     "subject": "Two friends laughing in a field"
   }

@@ -2,7 +2,7 @@
 
 > Vintage camera filter for iPhone: make photos you already took look shot on film, a disposable, instant, 90s or digital camera, with grain and a date stamp.
 
-Companion to [llms.txt](https://halatto.app/llms.txt). Last updated: 2026-12-01.
+Companion to [llms.txt](https://halatto.app/llms.txt). Last updated: 2026-12-06.
 
 ## Product
 
@@ -111,8 +111,8 @@ Guide: https://halatto.app/guides/digicam-filter-y2k-photos-on-iphone/
 An old photo is faded, yellowed and physically worn. In Halatto, pick a warm film look first, then open Aging and start from the Shoebox or Faded print preset. Raise Fade and Yellowing, add some Unevenness, then dust, stains or creases and a light leak at the edge. The Photos app can only lower contrast and warm the color; it cannot add wear.
 Guide: https://halatto.app/guides/make-a-photo-look-old-on-iphone/
 
-### How to add a date stamp to a photo on iPhone, even one already taken
-The iPhone Camera and Photos apps store the date in the photo's info but cannot print it on the picture. In Halatto, open the photo, tap Date stamp and pick a corner: the orange date is read from the day the photo was taken, in the '26 11 19 style of film cameras. Adjust Direction, Color and Size, then save.
+### How to add a date stamp to a photo on iPhone, new or already taken
+The iPhone Camera and Photos apps store the date and time in the photo's info but cannot print a date stamp or timestamp on the picture. In Halatto, open the photo, tap Date stamp and pick a corner: the orange date is read from the day the photo was taken, in the '26 11 19 style of film cameras. Adjust Direction, Color and Size, then save. It works the same on a photo you took a minute ago and on one from years back.
 Guide: https://halatto.app/guides/add-date-stamp-to-photo-on-iphone/
 
 ### Polaroid-style filter for iPhone: the instant photo look
@@ -158,6 +158,22 @@ Guide: https://halatto.app/guides/apps-like-dazz-cam-for-iphone/
 ### How to make iPhone photos look like film without an app
 Open the photo in Photos, tap Edit, then Adjust. For a film look, lower Contrast and Highlights, raise Warmth, add a little Vignette and lower Saturation slightly. Below are starting values for three looks. Photos cannot add grain, light leaks or lens softness, so the result is a warm, soft photo rather than a true film print.
 Guide: https://halatto.app/guides/make-iphone-photos-look-like-film-without-an-app/
+
+### How to remove a date stamp from a photo on iPhone
+A date stamp printed on a photo is part of the picture, so it has to be cropped or erased. In Photos, tap Edit and crop the corner off, or use Clean Up to erase the date (iPhone 15 Pro or later with Apple Intelligence). If the date was added in an editor that keeps the edit open, such as Halatto, reopen the edit and turn Date stamp off: the photo underneath is untouched.
+Guide: https://halatto.app/guides/remove-date-stamp-from-photo-on-iphone/
+
+### Mood Camera vs Dazz Cam: which film camera app to use on iPhone
+Both are camera apps for shooting new photos. mood.camera is a single point-and-shoot with film emulations: no live preview of the film, no editing tools and no import, with a 7-day trial before you pay. Dazz Cam is a collection of simulated old cameras for photo and video, free to download with cameras and Dazz Pro sold in the app. For photos already in your library, neither is built for the job; use an editor such as Halatto.
+Guide: https://halatto.app/guides/mood-camera-vs-dazz-cam/
+
+### How to add a Polaroid-style frame to a photo on iPhone
+The Photos app has no frame or border tool. In Halatto, open the photo, pick an instant look such as Square 600 so the color matches, then tap Frame and choose Instant (square), Mini or Wide: the photo sits on a white card with the wider bottom edge. The cards keep the proportions of real instant film. Adjust Border, Tilt, Shadow and Backdrop, then save. Halatto is not affiliated with Polaroid or Fujifilm.
+Guide: https://halatto.app/guides/add-polaroid-frame-to-photo-on-iphone/
+
+### Fujifilm-style filter for iPhone photos
+The color people call the Fujifilm look comes from consumer film of the 90s and 2000s: cool, green-teal shadows, neutral midtones and warm highlights. In Halatto, open a photo and pick Titan 38 for that 35mm color, Snap 400 for the same family on a disposable camera, or Mini Instant for a credit-card instant print. Halatto is not affiliated with Fujifilm, and it does not copy the film simulations of Fujifilm digital cameras.
+Guide: https://halatto.app/guides/fujifilm-style-filter-on-iphone/
 
 ## Policies
 

@@ -1,5 +1,5 @@
 {
-  "_readme": "Before/after pairs for the site. Originals and plain look renders come from the youmarkt Halatto library (real engine renders). \"extras\" adds tools on top of the look or alone: dateStamp, aging.shoebox|fadedPrint|magenta70s|sunBleached|yellowed90s, grain.fine|medium|pushed, frame.instant|instantMini|instantWide|print|deckle|aged|matte|gate|sprocket|booth (shown whole, not cropped); optional \"date\": \"1998-07-14\" for the stamp. Run: npm run before-after (cut pictures) or npm run before-after:render (develop missing renders first).",
+  "_readme": "Before/after pairs for the site. Originals and plain look renders come from the youmarkt Halatto library (real engine renders). \"extras\" adds tools on top of the look or alone: dateStamp, aging.shoebox|fadedPrint|magenta70s|sunBleached|yellowed90s, grain.fine|medium|pushed, frame.instant|instantMini|instantWide|print|deckle|aged|matte|gate|sprocket|booth (shown whole, not cropped); optional \"date\": \"1998-07-14\" for the stamp; \"reverse\": true shows the tool being taken off (before = look + extras, after = the plain look). Run: npm run before-after (cut pictures) or npm run before-after:render (develop missing renders first).",
   "source": "../youmarkt/data/apps/halatto",
   "home": {
     "look": "dream120",
@@ -90,6 +90,31 @@
     "huji-filter-for-photos-already-taken": {
       "look": "snap400",
       "photo": "px-15738656"
+    },
+    "add-polaroid-frame-to-photo-on-iphone": {
+      "look": "miniInstant",
+      "photo": "px-13018938",
+      "extras": [
+        "frame.instantMini"
+      ]
+    },
+    "remove-date-stamp-from-photo-on-iphone": {
+      "look": "titan38",
+      "photo": "px-19455749",
+      "extras": [
+        "dateStamp"
+      ],
+      "date": "1998-07-14",
+      "reverse": true,
+      "focus": 1
+    },
+    "mood-camera-vs-dazz-cam": {
+      "look": "titan38",
+      "photo": "px-12919914"
+    },
+    "fujifilm-style-filter-on-iphone": {
+      "look": "titan38",
+      "photo": "us-l_ExpFwwOEg"
     }
   }
 }

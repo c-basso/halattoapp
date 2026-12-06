@@ -101,8 +101,8 @@ Open a photo, pick a vintage photo filter, and share it.
 - **Aging**: presets Original, Shoebox, Faded print, 70s Mag…; sliders Fade, Sunlight, Yellowing, Unevenness. Plus dust, stains, creases.
 - **Light Leak**: presets Original, Soft red, Orange, Golden …; type Edge, Window, Burn; sliders Color, Amount, Position.
 - **Flash**: None, Retro, Digital, Tanning; Intensity slider.
-- **Date stamp**: off or one of four corners; Direction (horizontal / vertical up / vertical down); Color slider; Size slider. The date comes from the day the photo was taken (e.g. '26 11 19).
-- **Frame**: puts the photo on a card (confirmed by the developer 2026-11-26; not in the store screenshots). Styles include Instant (square), Mini and Wide instant cards, Print, Booth, Sprocket; No frame turns it off. Controls: Border, Tilt, Shadow, Backdrop.
+- **Date stamp**: off or one of four corners; Direction (horizontal / vertical up / vertical down); Color slider; Size slider. The date comes from the day the photo was taken (e.g. '26 11 19). The tool prints the date only; the engine has a date-and-time format (`MM dd HH:mm`) that the editor does not offer, so never promise a clock time.
+- **Frame**: puts the photo on a card (confirmed by the developer 2026-11-26; not in the store screenshots). Styles in editor order (QutjoWukmp `FrameStyle.all`, checked 2026-12-07): Instant (square), Mini, Wide, Print (lab print, white border), Deckle (scalloped 1950s edge), Aged (yellowed, worn), Matte (mat board), Gate (rough black negative-carrier border), Sprocket (35mm perforations), Booth (strip of four frames); No frame turns it off. Controls: Border, Corners, Paper, Texture, Tilt, Lift, Shadow, Light, Backdrop (surfaces Desk, Walnut, Album, Black album, White paper, Old paper).
 - **Develop the Roll**: pick a camera, then "Develop all (N)" applies it to every selected photo.
 - **Save as Recipe**: names the current edit ("Recipe 1") so it can be applied to other photos in one tap.
 - **Export (before & after video)**: aspect ratio Original, 9:16, 4:5, 1:1; "Share video" button.
@@ -180,6 +180,16 @@ Selection rule: keep phrases where the searcher wants to **do something to a pho
 | 14 | apps-like-dazz-cam-for-iphone | apps like dazz cam for iphone | dazz cam alternative, apps like dazz cam free | Medium, rising (Trends: "what is dazz cam" +250%) | Alternative-seekers; we win on "photos you already took" |
 | 15 | make-iphone-photos-look-like-film-without-an-app | make iphone photos look like film without app | film look iphone free, photos app film settings | Medium (Google autocomplete) | Honest free method, then grain/leaks/date need an editor |
 | 16 | huji-filter-for-photos-already-taken | huji filter for photos already taken | huji filter on existing photos, huji cam import photos | Low volume, proven (first Search Console click, 2026-11-27) | Camera app whose library import is a paid extra; we win on choice of looks, control and batch |
+| 17 | remove-date-stamp-from-photo-on-iphone | remove date stamp from photo | how to remove date stamp from photo, remove timestamp from photo iphone | Medium (Trends 2026-12: top related query for "date stamp photo", above "how to date stamp a photo on iphone") | Informational; sends readers to the date stamp guide and the Date stamp tool |
+| 18 | mood-camera-vs-dazz-cam | mood camera vs dazz cam | dazz competitors, apps like mood camera | Low volume, proven (Search Console impressions, 2026-12) | Comparison of two camera-first apps; we win on "photos you already took" |
+| 19 | add-polaroid-frame-to-photo-on-iphone | polaroid frame app | polaroid effect app, polaroid app for iphone (Trends +120%), white border photo iphone | Medium | Frame tool is a direct fit; Photos has no border tool |
+| 20 | fujifilm-style-filter-on-iphone | fujifilm filter iphone | fujifilm look iphone, fuji disposable camera filter, instax filter iphone | Medium (Trends 2026-12: the only related query for "fujifilm filter") | Titan 38 (Superia 400-style color), Snap 400 and Mini Instant are a truthful match; the page says plainly that camera film simulations are not copied |
+
+## Search Console review, 2026-12-07 (data 2026-09-06 to 2026-12-04)
+
+About 800 impressions, 2 clicks. The date stamp guide gets the most impressions; "time stamp / timestamp" wordings rank 7-11, "date stamp photos on iphone" 34-50, so the guide now uses both words and covers shooting a new photo. "how to edit photos to look like film on iphone" was split between guides 1 and 15 (both near position 50): guide 1 owns the query, guide 15 is limited to Photos-app settings. Competitor facts (Dazz Cam, mood.camera) were checked against their App Store listings on 2026-12-07: mood.camera has no import (developer's choice) and a 7-day trial; Dazz Cam lists import on select cameras.
+
+Guide 20 covers "fujifilm filter iphone" with the looks RetroFilters `docs/presets.md` ties to Fujifilm-era film (Titan 38, Snap 400, Mini Instant), always as "Fujifilm-style". "kodak portra 400 filter" has no page: there is no Portra-style stock in the engine; guide 20 answers it in one FAQ.
 
 ## Supporting phrases to use naturally in copy
 
@@ -190,4 +200,4 @@ film camera app, analog filter, retro filter, vintage camera app, old film look,
 - Title (30): `Vintage Photo Filter – Halatto` (keep).
 - Subtitle (30): `Film Grain & Old Camera Editor` (keep; covers film, grain, old camera, editor).
 - Keyword field (100): `disposable,digicam,y2k,retro,instant,analog,90s,ccd,date,stamp,light,leak,cam,aesthetic,35mm,lomo` (97 chars; no words that are already in the title/subtitle; no trademarks).
-- Do not put "Polaroid", "Kodak", "Fuji", "CineStill", "Huji" or "Dazz" in metadata. The website may mention competitor app names only in the comparison guides (best-vintage-camera-apps-for-iphone, apps-like-dazz-cam-for-iphone, huji-filter-for-photos-already-taken), factually and without claiming affiliation.
+- Do not put "Polaroid", "Kodak", "Fuji", "CineStill", "Huji" or "Dazz" in metadata. The website may mention competitor app names only in the comparison guides (best-vintage-camera-apps-for-iphone, apps-like-dazz-cam-for-iphone, huji-filter-for-photos-already-taken, mood-camera-vs-dazz-cam), factually and without claiming affiliation.

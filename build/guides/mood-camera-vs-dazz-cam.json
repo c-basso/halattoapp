@@ -1,0 +1,194 @@
+{
+  "priority": 18,
+  "keyword": "mood camera vs dazz cam",
+  "ct": "moodvs",
+  "keywords": "mood camera vs dazz cam, mood.camera vs dazz cam, dazz cam vs mood camera, dazz competitors, apps like mood camera, film camera app iphone comparison, best film camera app for iphone",
+  "title": "Mood Camera vs Dazz Cam: Which Film Camera App for iPhone?",
+  "description": "Mood Camera vs Dazz Cam on iPhone: how each shoots, what they cost, whether they import photos you already took, and which editor to use for the camera roll.",
+  "h1": "Mood Camera vs Dazz Cam: which film camera app to use on iPhone",
+  "eyebrow": "Comparison",
+  "card_title": "Mood Camera vs Dazz Cam",
+  "card_summary": "One point-and-shoot with film emulations, or a shelf of old cameras, and what to use for photos you already took.",
+  "quick_answer": "Both are camera apps for shooting new photos. mood.camera is a single point-and-shoot with film emulations: no live preview of the film, no editing tools and no import, with a 7-day trial before you pay. Dazz Cam is a collection of simulated old cameras for photo and video, free to download with cameras and Dazz Pro sold in the app. For photos already in your library, neither is built for the job; use an editor such as Halatto.",
+  "intro": [
+    "Mood Camera and Dazz Cam come up together because both promise film photos from an iPhone. They go about it in opposite ways, and the better one depends on how you like to shoot.",
+    "This comparison uses what each developer states on the App Store. We make Halatto, a film editor for photos you already took, so read our part with that in mind."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/3.webp",
+    "alt": "Halatto grid of 14 old-camera looks applied to portrait photos: 35mm, disposable, instant, toy camera and Y2K digicam",
+    "caption": "Halatto's 14 old cameras, previewed on a photo from your library."
+  },
+  "sections": [
+    {
+      "heading": "Mood Camera vs Dazz Cam at a glance",
+      "table": {
+        "head": [
+          "",
+          "mood.camera",
+          "Dazz Cam"
+        ],
+        "rows": [
+          [
+            "Idea",
+            "One point-and-shoot camera with film emulations",
+            "Many simulated film and digital cameras"
+          ],
+          [
+            "While shooting",
+            "No live preview of the selected film",
+            "You pick a camera first, then shoot"
+          ],
+          [
+            "Photos already in your library",
+            "No import, by the developer's choice",
+            "Import on select cameras"
+          ],
+          [
+            "Control",
+            "Grain and tone per emulation, your own presets",
+            "Camera choice plus accessories such as lenses and flash color"
+          ],
+          [
+            "Price",
+            "7-day free trial, then a subscription or lifetime purchase",
+            "Free with in-app purchases: single cameras, Dazz Pro subscription or one-time purchase"
+          ],
+          [
+            "Developer",
+            "Alex Fox",
+            "DAZZ PTE. LTD."
+          ]
+        ]
+      },
+      "note": "Checked against both App Store listings in December 2026. Apps and prices change; look at the current listings before you pay."
+    },
+    {
+      "heading": "Pick mood.camera if",
+      "list": [
+        "You want one camera that you open and shoot with, without choosing a filter each time.",
+        "You like not seeing the film until the photo is taken, as with a real point-and-shoot.",
+        "You care about natural color and fine grain more than about a strong retro effect.",
+        "You are fine paying after the trial."
+      ],
+      "ordered": false
+    },
+    {
+      "heading": "Pick Dazz Cam if",
+      "list": [
+        "You want variety: disposable, instant, toy, half-frame and digital cameras in one app.",
+        "You shoot video as well as photos.",
+        "You like stronger, more recognizable looks with light leaks and date stamps.",
+        "You want to start free and buy only the cameras you use."
+      ],
+      "ordered": false
+    },
+    {
+      "heading": "What neither is built for: photos you already took",
+      "paragraphs": [
+        "Both apps are cameras. mood.camera has no import at all; its developer says this is intentional. Dazz Cam lists import for select cameras, with the camera chosen before the photo comes in.",
+        "If the photos are already in your camera roll, from a trip, a party or last year, an editor fits better. In Halatto you open any photo from the library, compare 14 camera looks on it with a Before/After divider, then add grain, aging, a light leak, a flash or the orange date stamp."
+      ]
+    },
+    {
+      "heading": "Where Halatto fits next to them",
+      "table": {
+        "head": [
+          "You want to",
+          "Use"
+        ],
+        "rows": [
+          [
+            "Shoot today with one film camera and no fuss",
+            "mood.camera"
+          ],
+          [
+            "Shoot photos and video with many old cameras",
+            "Dazz Cam"
+          ],
+          [
+            "Put a film or old-camera look on photos you already took",
+            "Halatto"
+          ],
+          [
+            "Give a whole trip the same look at once",
+            "Halatto: Develop the Roll"
+          ],
+          [
+            "Age a photo with fade, dust and creases",
+            "Halatto: Aging"
+          ]
+        ]
+      },
+      "note": "Halatto also has a built-in camera with a live look, but editing is its main mode. It is free to try with a daily limit; a subscription or lifetime purchase removes it."
+    }
+  ],
+  "steps": {
+    "heading": "Get a film look on a photo you already took",
+    "intro": "About a minute in Halatto.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open a photo",
+        "text": "Open Halatto and pick a photo from your library, or share one into Halatto from Photos."
+      },
+      {
+        "name": "Pick a camera",
+        "text": "Swipe the Looks strip: Titan 38 for a 35mm compact, Snap 400 for a disposable, Cyber Blue for a digicam. Compare with the Before/After divider."
+      },
+      {
+        "name": "Add the details",
+        "text": "Set grain and film age, then add a light leak, a flash or the orange date stamp if the photo needs it."
+      },
+      {
+        "name": "Save or develop the roll",
+        "text": "Save the photo, or save the edit as a recipe and use Develop the Roll on the rest of the set."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Using two apps is normal: a camera app for shooting, an editor for the camera roll.",
+      "Judge any film app on a night photo with people and on a daylight portrait; skin tones show the difference.",
+      "Before paying for a lifetime purchase, use the trial or free tier for a full week of real photos."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is Mood Camera better than Dazz Cam?",
+      "answer": "They suit different habits. mood.camera is one point-and-shoot with natural film emulations and no live preview. Dazz Cam offers many simulated cameras, video and stronger retro effects. Pick by how you shoot, not by a score."
+    },
+    {
+      "question": "Can Mood Camera edit photos I already took?",
+      "answer": "No. mood.camera has no import; its developer has said this is intentional. To put a film look on existing photos, use an editor such as Halatto."
+    },
+    {
+      "question": "Is Dazz Cam free?",
+      "answer": "It is free to download with in-app purchases: single cameras and accessories, a Dazz Pro subscription and a one-time purchase."
+    },
+    {
+      "question": "Is Mood Camera free?",
+      "answer": "It has a 7-day free trial. After that, full access needs a subscription or a lifetime purchase."
+    },
+    {
+      "question": "What are the main Dazz Cam competitors on iPhone?",
+      "answer": "Among camera apps: mood.camera, Huji Cam, NOMO CAM and 1998 Cam. Among editors for photos you already took: Halatto, VSCO and RNI Films."
+    },
+    {
+      "question": "Is Halatto affiliated with Mood Camera or Dazz Cam?",
+      "answer": "No. Halatto is an independent app. The other apps are named here only to compare how they work."
+    }
+  ],
+  "related": [
+    "apps-like-dazz-cam-for-iphone",
+    "best-vintage-camera-apps-for-iphone",
+    "huji-filter-for-photos-already-taken"
+  ],
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "before_after": {
+    "subject": "A couple walking down a city street",
+    "caption": "A photo from the camera roll before and after the Titan 38 look in Halatto. Nothing else was edited."
+  }
+}

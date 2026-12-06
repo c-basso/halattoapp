@@ -106,13 +106,14 @@ function beforeAfterData(pair, labels, copy = {}) {
     const vars = { look: pair.look_name, subject: (withExtras && copy.subject_framed) || copy.subject || labels.ba_subject || 'A photo' };
     return {
         ...pair,
-        label_before: labels.ba_before || 'Before',
-        label_after: fillLabel(labels.ba_after || 'After · {look}', vars),
+        // A guide may name the halves itself (`label_before`, `label_after`, `alt_*`), e.g. for a "reverse" pair.
+        label_before: fillLabel(copy.label_before || labels.ba_before || 'Before', vars),
+        label_after: fillLabel(copy.label_after || labels.ba_after || 'After · {look}', vars),
         // `caption_with_extras` describes the picture rendered with tools on top of the look (date stamp, aging,
         // grain); while only the plain look is rendered, the plain caption stays true.
         caption: (withExtras && copy.caption_with_extras) || copy.caption || fillLabel(labels.ba_caption, vars),
-        alt_before: fillLabel(labels.ba_alt_before || '{subject}: the original photo', vars),
-        alt_after: fillLabel((withExtras ? labels.ba_alt_after_edit : labels.ba_alt_after) || '{subject} with the {look} look', vars)
+        alt_before: fillLabel(copy.alt_before || labels.ba_alt_before || '{subject}: the original photo', vars),
+        alt_after: fillLabel(copy.alt_after || (withExtras ? labels.ba_alt_after_edit : labels.ba_alt_after) || '{subject} with the {look} look', vars)
     };
 }
 

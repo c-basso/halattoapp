@@ -2,9 +2,9 @@
   "priority": 1,
   "keyword": "how to make photos look like film on iphone",
   "ct": "film",
-  "keywords": "make photos look like film, film look iphone, film filter app, film photo effect iphone, analog look iphone, edit iphone photos to look like film, make iphone photos look like 35mm",
+  "keywords": "make photos look like film, film look iphone, film filter app, film photo effect iphone, analog look iphone, edit iphone photos to look like film, make iphone photos look like 35mm, how to edit photos to look like film on iphone, how to edit photos to look like film on phone, iphone camera film filter",
   "title": "How to Make iPhone Photos Look Like Film (Real Film Look)",
-  "description": "Make iPhone photos look like film: what a film look really is (color, grain, lens, light), the free Photos-app method, and a one-tap way with old-camera looks.",
+  "description": "How to edit iPhone photos to look like film: what a film look really is (color, grain, lens, age), the free Photos method, and a one-tap way in an editor.",
   "h1": "How to make your iPhone photos look like film",
   "eyebrow": "Film look",
   "card_title": "Make iPhone photos look like film",
@@ -12,7 +12,7 @@
   "quick_answer": "A photo reads as film when four things change together: film color (softer contrast, warm highlights, tinted shadows), grain, an old lens (softness, vignette, flare) and a little fade. The Photos app can only get you part of the way with Warmth, Contrast and Vignette. In Halatto, open the photo, pick a film look such as Titan 38 or Tungsten 800, raise grain and film age a little, and save. It works on photos you already took and edits on your iPhone.",
   "intro": [
     "iPhone photos are sharp, clean and evenly lit. That is exactly what film is not. Film has a color palette of its own, visible grain, highlights that roll off softly and a lens that is never perfectly sharp at the edges.",
-    "This guide explains what to change and how far to push it, first with the free tools in Photos, then with Halatto, which simulates the whole camera instead of only the color."
+    "This guide explains how to edit a phone photo so it looks like film: what to change and how far to push it, first with the free tools in Photos, then with Halatto, which simulates the whole camera instead of only the color."
   ],
   "screenshot": {
     "src": "/img/screenshots/3.webp",
@@ -38,7 +38,7 @@
       "heading": "The free way: edit in the Photos app",
       "paragraphs": [
         "Open the photo, tap Edit and use Adjust. Lower Contrast and Brilliance slightly, raise Warmth, drop Highlights, nudge Black Point down, and add a small Vignette. Save.",
-        "You will get a warmer, softer picture, but Photos has no grain, no light leaks and no lens softness, so the result usually looks like a filter rather than a print."
+        "You will get a warmer, softer picture, but Photos has no grain, no light leaks and no lens softness, so the result usually looks like a filter rather than a print. Exact slider values for three looks are in the guide on making iPhone photos look like film without an app, linked below."
       ]
     },
     {
@@ -120,8 +120,16 @@
   },
   "faq": [
     {
+      "question": "How do I edit photos to look like film on iPhone?",
+      "answer": "Change four things together: film color, grain, lens softness and a little fade. Photos can do the color with Warmth, Contrast, Highlights and Vignette. For grain and the lens, open the photo in Halatto, pick a film look such as Titan 38, then set grain and film age."
+    },
+    {
       "question": "Can the iPhone camera shoot film photos directly?",
       "answer": "Not real film, but the built-in camera in Halatto shows the look live, so the photo comes out already looking like film."
+    },
+    {
+      "question": "Is there a film filter in the iPhone Camera?",
+      "answer": "Not a film one. The Camera's Photographic Styles change tone and color on new shots, and Photos has color filters. Neither adds light leaks, lens softness or a date stamp, and Styles do not apply to photos you already took."
     },
     {
       "question": "Is there a free film filter on iPhone?",
@@ -139,10 +147,11 @@
   "related": [
     "make-iphone-photos-look-like-film-without-an-app",
     "disposable-camera-filter-on-iphone",
-    "add-film-grain-to-a-photo-on-iphone"
+    "add-film-grain-to-a-photo-on-iphone",
+    "fujifilm-style-filter-on-iphone"
   ],
   "published": "2026-11-21",
-  "updated": "2026-11-26",
+  "updated": "2026-12-07",
   "before_after": {
     "subject": "Three friends in holiday outfits sitting by a decorated door"
   }

@@ -1,0 +1,179 @@
+{
+  "priority": 19,
+  "keyword": "polaroid frame app iphone",
+  "ct": "frame",
+  "keywords": "polaroid frame app, polaroid frame iphone, add polaroid frame to photo, polaroid border on photo iphone, instant photo frame app, white border photo iphone, polaroid effect app, photo booth strip frame",
+  "title": "How to Add a Polaroid-Style Frame to a Photo on iPhone",
+  "description": "Add a Polaroid-style frame to an iPhone photo: the white instant card with the wide bottom edge, mini and wide cards, tilt, shadow and backdrop. Steps inside.",
+  "h1": "How to add a Polaroid-style frame to a photo on iPhone",
+  "eyebrow": "Frame",
+  "card_title": "Add a Polaroid-style frame",
+  "card_summary": "Put a photo on a white instant card: square, mini or wide, with tilt and shadow.",
+  "quick_answer": "The Photos app has no frame or border tool. In Halatto, open the photo, pick an instant look such as Square 600 so the color matches, then tap Frame and choose Instant (square), Mini or Wide: the photo sits on a white card with the wider bottom edge. The cards keep the proportions of real instant film. Adjust Border, Tilt, Shadow and Backdrop, then save. Halatto is not affiliated with Polaroid or Fujifilm.",
+  "intro": [
+    "The white card with a thick bottom edge is what makes an instant photo recognizable before you even look at the picture. A phone photo with that frame reads as a print someone could pin to a wall.",
+    "Here is how to add the frame on iPhone, which card shape suits which photo, and why the color matters as much as the border."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/3.webp",
+    "alt": "Halatto camera grid with SX Fold and Square 600 instant looks on portrait photos",
+    "caption": "Pick an instant look first, then add the frame."
+  },
+  "sections": [
+    {
+      "heading": "Can the iPhone add a frame on its own?",
+      "paragraphs": [
+        "No. Photos can crop, filter and adjust a picture, and Markup can draw on it, but there is no border or frame tool. To put a photo on an instant card you need an app that draws the card around it."
+      ]
+    },
+    {
+      "heading": "Which frame to pick",
+      "table": {
+        "head": [
+          "Frame in Halatto",
+          "Looks like",
+          "Good for"
+        ],
+        "rows": [
+          [
+            "Instant (square)",
+            "The classic square instant card with a wide bottom edge",
+            "Portraits, pets, one subject in the middle"
+          ],
+          [
+            "Mini",
+            "A credit-card size instant print, taller than wide",
+            "Selfies, friends, vertical phone photos"
+          ],
+          [
+            "Wide",
+            "A wide instant print",
+            "Groups, landscapes, horizontal photos"
+          ],
+          [
+            "Print",
+            "A lab print with a white border",
+            "35mm and disposable looks"
+          ],
+          [
+            "Deckle",
+            "A 1950s print with a scalloped edge",
+            "Family photos, black and white"
+          ],
+          [
+            "Aged",
+            "An old print: yellowed paper, stains, worn edges",
+            "Photos made to look decades old"
+          ],
+          [
+            "Matte",
+            "A photo in a wide mat board",
+            "A picture meant to look framed"
+          ],
+          [
+            "Gate",
+            "A black border with a rough edge, like a filed-out negative carrier",
+            "Street and black and white"
+          ],
+          [
+            "Sprocket",
+            "35mm film with its perforations and edge printing",
+            "35mm looks, a contact-sheet feel"
+          ],
+          [
+            "Booth",
+            "A photo booth strip: four frames of the photo",
+            "Faces and friends"
+          ]
+        ]
+      },
+      "note": "No frame turns the card off again."
+    },
+    {
+      "heading": "Get the color right before the frame",
+      "paragraphs": [
+        "A sharp, bright phone photo inside a white border still looks like a phone photo. Instant film has low contrast, tinted shadows and soft highlights, and that color is what people recognize.",
+        "Pick the look first: SX Fold for glassy blue shadows and lilac highlights, Square 600 for green shadows and pink highlights, Mini Instant for a clear, bright, slightly cool print. Then add the card."
+      ]
+    },
+    {
+      "heading": "Border, Tilt, Shadow and Backdrop",
+      "list": [
+        "Border: how much card shows around the photo.",
+        "Tilt: turns the card a little, as if it was dropped on a table.",
+        "Shadow: lifts the card off the surface.",
+        "Backdrop: what the card lies on, such as a desk, walnut, an album page or paper."
+      ],
+      "ordered": false
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: an instant frame in Halatto",
+    "intro": "About a minute.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open the photo",
+        "text": "Open Halatto and pick a photo from your library, or share one into Halatto from Photos."
+      },
+      {
+        "name": "Pick an instant look",
+        "text": "On the Looks strip choose SX Fold, Square 600 or Mini Instant."
+      },
+      {
+        "name": "Open Frame",
+        "text": "Tap Frame and choose Instant (square), Mini or Wide."
+      },
+      {
+        "name": "Adjust the card",
+        "text": "Set Border, Tilt, Shadow and Backdrop until it looks like a print lying on a surface."
+      },
+      {
+        "name": "Save",
+        "text": "Save the photo or share it. The frame is saved as part of the picture."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Keep the subject in the middle: the square card cuts the sides of a wide photo.",
+      "A little Tilt looks natural; a lot looks like a sticker.",
+      "Add light aging for a card that has been on a fridge for years.",
+      "For a grid of prints, use the same frame and look on every photo."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is there a Polaroid frame app for iPhone?",
+      "answer": "Halatto adds an instant-style card to any photo with its Frame tool: Instant (square), Mini or Wide. It is not made by or affiliated with Polaroid; Polaroid's own app is for its cameras and printers."
+    },
+    {
+      "question": "Can I add a white border to a photo in the Photos app?",
+      "answer": "No. Photos has no border or frame tool. Use an app that draws the card around the photo, such as Halatto with the Frame tool."
+    },
+    {
+      "question": "Can I add the frame without changing the colors?",
+      "answer": "Yes. The frame and the look are separate: add the frame alone, or lower the strength of the look. An instant look underneath makes the card more convincing."
+    },
+    {
+      "question": "Can I add a frame to a photo I already took?",
+      "answer": "Yes. Any photo in your library works, including old ones, screenshots and saved images."
+    },
+    {
+      "question": "Is the frame free?",
+      "answer": "Halatto is free to try: every look and effect works up to a daily limit, and a subscription or lifetime purchase removes the limit."
+    }
+  ],
+  "related": [
+    "instant-photo-effect-on-iphone",
+    "make-a-photo-look-old-on-iphone",
+    "add-date-stamp-to-photo-on-iphone"
+  ],
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "before_after": {
+    "subject": "Two friends laughing on a park bench",
+    "caption": "The same photo before and after the Mini Instant look with the Mini frame, both added in Halatto."
+  }
+}

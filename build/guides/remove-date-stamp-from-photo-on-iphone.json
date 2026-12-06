@@ -1,0 +1,166 @@
+{
+  "priority": 17,
+  "keyword": "remove date stamp from photo iphone",
+  "ct": "rmdate",
+  "keywords": "remove date stamp from photo, how to remove date stamp from photo, remove date stamp from photo iphone, remove timestamp from photo iphone, erase date from photo, remove orange date from old photo",
+  "title": "How to Remove a Date Stamp From a Photo on iPhone (3 Ways)",
+  "description": "Remove a date stamp from a photo on iPhone: crop it out, erase it with Clean Up in Photos, or turn it off in the app that added it. Steps and limits of each.",
+  "h1": "How to remove a date stamp from a photo on iPhone",
+  "eyebrow": "Date stamp",
+  "card_title": "Remove a date stamp from a photo",
+  "card_summary": "Crop it, erase it with Clean Up, or switch it off in the app that added it.",
+  "quick_answer": "A date stamp printed on a photo is part of the picture, so it has to be cropped or erased. In Photos, tap Edit and crop the corner off, or use Clean Up to erase the date (iPhone 15 Pro or later with Apple Intelligence). If the date was added in an editor that keeps the edit open, such as Halatto, reopen the edit and turn Date stamp off: the photo underneath is untouched.",
+  "intro": [
+    "Old film cameras, digicams and timestamp apps print the date straight onto the picture. Years later the same orange numbers sit on top of a face or a sky, and there is no switch to hide them.",
+    "Here are three ways to remove a date stamp on iPhone, from the fastest to the cleanest, and how to tell which one fits your photo."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/8.webp",
+    "alt": "Halatto Date stamp tool showing an orange '26 11 19 date on a photo of a black cat, with corner, direction, color and size controls",
+    "caption": "A date stamp added in Halatto can be turned off again in the Date stamp tool."
+  },
+  "sections": [
+    {
+      "heading": "Which way fits your photo",
+      "table": {
+        "head": [
+          "The date sits",
+          "Best way",
+          "What you lose"
+        ],
+        "rows": [
+          [
+            "In a corner, over nothing important",
+            "Crop in Photos",
+            "A strip of the frame"
+          ],
+          [
+            "Over sky, a wall, grass or water",
+            "Clean Up in Photos",
+            "Nothing, if the fill looks even"
+          ],
+          [
+            "Over a face, text or a pattern",
+            "Clean Up, then check closely",
+            "The fill may smear fine detail"
+          ],
+          [
+            "Added by you in Halatto",
+            "Turn Date stamp off",
+            "Nothing"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Way 1: crop the date out",
+      "list": [
+        "Open the photo in Photos and tap Edit.",
+        "Tap Crop and drag the corner or edge until the date is outside the frame.",
+        "Pick a ratio such as 4:5 or 1:1 if the photo is going to social media, so the crop looks intended.",
+        "Tap Done. Revert brings the full photo back at any time."
+      ],
+      "ordered": true
+    },
+    {
+      "heading": "Way 2: erase the date with Clean Up",
+      "paragraphs": [
+        "Clean Up is the eraser in the Photos app. It removes an object and fills the gap from the surroundings. It needs Apple Intelligence, which means an iPhone 15 Pro or a later model; on older iPhones the tool does not appear.",
+        "It works on any picture in your library, including scans of old prints, and the original stays available through Revert. The steps are below."
+      ],
+      "note": "Clean Up fills the gap by guessing. On plain areas the date disappears without a trace; on faces, text and patterns look at the result at full size before you share it."
+    },
+    {
+      "heading": "Way 3: turn the stamp off in the app that added it",
+      "paragraphs": [
+        "Some apps burn the date into a new copy of the photo; then only cropping or erasing helps. Editors that keep the edit open let you switch the date off.",
+        "In Halatto, reopen the edit, tap Date stamp and choose the off icon. The date goes, the film look stays, and nothing has to be repaired."
+      ]
+    },
+    {
+      "heading": "The date in the photo's info is a different thing",
+      "paragraphs": [
+        "Removing the printed date does not change when the iPhone thinks the photo was taken. That date lives in the photo's information: swipe up on the photo in Photos to see it, and use Adjust there to change it. It is not visible on the image and does not print."
+      ]
+    },
+    {
+      "heading": "Want the date back, in the film style?",
+      "paragraphs": [
+        "A badly placed date ruins a photo; a small orange one in the right corner makes it look like a print from a 90s roll. After removing the old stamp, you can add a new one in Halatto: pick the corner, direction, color and size, and the date is read from the day the photo was taken. Halatto is free to try up to a daily limit."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: erase a date stamp with Clean Up",
+    "intro": "About a minute, on an iPhone that supports Apple Intelligence.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open the photo",
+        "text": "Open the photo in the Photos app and tap Edit."
+      },
+      {
+        "name": "Open Clean Up",
+        "text": "Tap Clean Up. The first time, the iPhone may need a moment to get the tool ready."
+      },
+      {
+        "name": "Mark the date",
+        "text": "Zoom in on the corner, then tap, brush over or circle the date stamp."
+      },
+      {
+        "name": "Check the fill",
+        "text": "Look at the area at full size. If a smudge is left, brush over it once more or undo and try a tighter circle."
+      },
+      {
+        "name": "Save",
+        "text": "Tap Done. To return to the photo with the date, open Edit again and tap Revert."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Zoom in before you brush: a tight selection leaves a cleaner fill than a wide one.",
+      "Try the crop first. If the frame still works without the corner, it is the only way that changes nothing else.",
+      "For a scanned print, straighten and crop the scan before erasing the date.",
+      "Keep the original. A date on a family photo is also a record of when it was taken."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Can I remove a date stamp from a photo on iPhone for free?",
+      "answer": "Yes. Cropping in Photos is free on every iPhone. Clean Up is also part of Photos, on iPhone 15 Pro and later models with Apple Intelligence."
+    },
+    {
+      "question": "Why can't I find Clean Up on my iPhone?",
+      "answer": "Clean Up is an Apple Intelligence feature. It needs an iPhone 15 Pro or a later model with Apple Intelligence turned on. On other iPhones, crop the date out or use an eraser app."
+    },
+    {
+      "question": "Can I remove the orange date from an old film photo?",
+      "answer": "Yes, once the print is scanned or photographed into your library. Crop the corner, or erase the date with Clean Up."
+    },
+    {
+      "question": "How do I remove a date stamp I added in Halatto?",
+      "answer": "Reopen the edit in Halatto, open Date stamp and turn it off. The photo under the stamp is not changed."
+    },
+    {
+      "question": "Does removing the date stamp change the date in Photos?",
+      "answer": "No. The date in the photo's information stays the same; only the printed numbers are gone."
+    }
+  ],
+  "related": [
+    "add-date-stamp-to-photo-on-iphone",
+    "make-a-photo-look-old-on-iphone",
+    "90s-photo-filter-on-iphone"
+  ],
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "before_after": {
+    "subject": "A woman at a birthday table with a cake and balloons",
+    "label_before": "With the date stamp",
+    "label_after": "Date stamp off",
+    "caption": "The same edit in Halatto with the date stamp on and off. Both halves have the Titan 38 look; turning the stamp off leaves the photo underneath untouched.",
+    "alt_before": "{subject}, with an orange date stamp in the corner",
+    "alt_after": "{subject}, the same edit with the date stamp turned off"
+  }
+}

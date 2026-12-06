@@ -2,17 +2,17 @@
   "priority": 15,
   "keyword": "make iphone photos look like film without app",
   "ct": "noapp",
-  "keywords": "make iphone photos look like film without app, film look iphone photos app settings, iphone photo edit settings for film look, make iphone photos look like film free, vintage edit iphone photos app, film filter iphone free",
+  "keywords": "make iphone photos look like film without app, film look iphone photos app settings, iphone photo edit settings for film look, photos app film settings, make iphone photos look like film free, vintage edit iphone photos app",
   "title": "Make iPhone Photos Look Like Film Without an App (Settings)",
-  "description": "Make iPhone photos look like film in the built-in Photos app: slider settings for warm film, disposable and faded-print looks, plus what Photos cannot do.",
+  "description": "Photos app settings that make iPhone photos look like film without an app: slider values for warm film, disposable and faded-print looks, and their limits.",
   "h1": "How to make iPhone photos look like film without an app",
   "eyebrow": "Free, built-in",
   "card_title": "Film look without an app",
-  "card_summary": "Photos-app slider settings for warm film, disposable and faded looks, and their limits.",
+  "card_summary": "Exact Photos-app slider values for warm film, disposable and faded looks, and their limits.",
   "quick_answer": "Open the photo in Photos, tap Edit, then Adjust. For a film look, lower Contrast and Highlights, raise Warmth, add a little Vignette and lower Saturation slightly. Below are starting values for three looks. Photos cannot add grain, light leaks or lens softness, so the result is a warm, soft photo rather than a true film print.",
   "intro": [
     "You do not need to install anything to get closer to film on iPhone. The Photos app has enough sliders to change the color and contrast the way film does.",
-    "Here are slider settings that work as starting points, how to copy them to other photos, and where the built-in editor stops."
+    "Here are slider settings that work as starting points, how to copy them to other photos, and where the built-in editor stops. This page covers only the built-in Photos app; for what makes a photo read as film and which film look to pick, see the main guide on making iPhone photos look like film."
   ],
   "screenshot": {
     "src": "/img/screenshots/3.webp",
@@ -181,7 +181,7 @@
     "apply-the-same-filter-to-multiple-photos-on-iphone"
   ],
   "published": "2026-11-21",
-  "updated": "2026-11-26",
+  "updated": "2026-12-07",
   "before_after": {
     "subject": "Newlyweds walking down a city street"
   }
