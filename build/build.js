@@ -1000,8 +1000,24 @@ function inlinePartials(template, depth = 0) {
     });
 }
 
+/**
+ * Localized App Store screenshots: a page of another language shows img/screenshots/<lang>/N.webp instead of
+ * img/screenshots/N.webp wherever that localized file exists (`npm run screenshots` downloads them).
+ * `label` is the language code or `guide:<lang>:<slug>` / `guides-hub:<lang>`.
+ */
+function localizeScreenshots(html, label) {
+    const parts = String(label).split(':');
+    const lang = parts.length > 1 ? parts[1] : parts[0];
+    if (!lang || lang === DEFAULT_LANGUAGE) {
+        return html;
+    }
+    return html.replace(/\/img\/screenshots\/(\d+(?:@2x)?\.webp)/g, (full, file) =>
+        fs.existsSync(path.join(ROOT_DIR, 'img', 'screenshots', lang, file)) ? `/img/screenshots/${lang}/${file}` : full
+    );
+}
+
 function renderTemplate(template, data, lang) {
-    return cleanupJsonArtifacts(renderBlocks(inlinePartials(template), data, lang));
+    return localizeScreenshots(cleanupJsonArtifacts(renderBlocks(inlinePartials(template), data, lang)), lang);
 }
 
 /* ------------------------------------------------------------------ */

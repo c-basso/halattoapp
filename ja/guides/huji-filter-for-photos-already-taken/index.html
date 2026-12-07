@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover"
+    />
+    <title>Huji風のフィルターを、すでに撮ったiPhoneの写真にかける方法</title>
+    <meta
+      name="description"
+      content="カメラロールにある写真を、Huji風の1998年の使い捨てカメラの見た目にしたい人向けのガイドです。Huji Camの読み込み機能でできることと、iPhoneの写真エディターで同じ系統の見た目を作る方法、手順とコツを説明します。"
+    />
+    <!-- App Store Smart App Banner -->
+    <meta name="apple-itunes-app" content="app-id=6758913511, affiliate-data=pt=118672082&amp;ct=web_ja_g-huji_banner" />
+    <!-- Core SEO -->
+    <meta name="keywords" content="huji 撮った写真 加工, huji 風 フィルター, huji カメラロール 読み込み, huji 似たアプリ, huji とは, 1998 使い捨てカメラ風 フィルター, huji 風 加工 iphone, 撮った写真 使い捨てカメラ風" />
+    <meta name="author" content="c-basso" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="bingbot" content="index, follow" />
+    <link rel="canonical" href="https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/" />
+    <link
+      rel="alternate"
+      type="text/plain"
+      href="/llms.txt"
+      title="LLM / AI summary of this site"
+    />
+
+    <!-- Alternate Language Links -->
+    
+    <link rel="alternate" hreflang="en" href="https://halatto.app/guides/huji-filter-for-photos-already-taken/" />
+    
+    <link rel="alternate" hreflang="ja" href="https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/" />
+    
+    <link rel="alternate" hreflang="x-default" href="https://halatto.app/guides/huji-filter-for-photos-already-taken/" />
+
+    <!-- PWA & Theming -->
+    <meta name="theme-color" content="#17120F" />
+    <meta name="msapplication-TileColor" content="#17120F" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="すでに撮った写真にHuji風のフィルターをかける方法" />
+    <meta property="og:description" content="カメラロールにある写真を、Huji風の1998年の使い捨てカメラの見た目にしたい人向けのガイドです。Huji Camの読み込み機能でできることと、iPhoneの写真エディターで同じ系統の見た目を作る方法、手順とコツを説明します。" />
+    <meta property="og:image" content="https://halatto.app/site_preview.png" />
+    <meta property="og:image:alt" content="Halattoアプリ：オレンジの日付入りのプリントを出すレトロカメラのイラストと「Your photos, shot on film.」の文字" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:logo" content="https://halatto.app/img/logo.webp" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/" />
+    <meta property="og:site_name" content="Halatto" />
+    <meta property="og:locale" content="ja_JP" />
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/" />
+    <meta name="twitter:title" content="すでに撮った写真にHuji風のフィルターをかける方法" />
+    <meta name="twitter:description" content="カメラロールにある写真を、Huji風の1998年の使い捨てカメラの見た目にしたい人向けのガイドです。Huji Camの読み込み機能でできることと、iPhoneの写真エディターで同じ系統の見た目を作る方法、手順とコツを説明します。" />
+    <meta name="twitter:image" content="https://halatto.app/site_preview.png" />
+    <meta name="twitter:image:alt" content="Halattoアプリ：オレンジの日付入りのプリントを出すレトロカメラのイラストと「Your photos, shot on film.」の文字" />
+    <meta name="twitter:site" content="@c__basso" />
+    <meta name="twitter:creator" content="@c__basso" />
+    <meta name="twitter:image:width" content="1200" />
+    <meta name="twitter:image:height" content="630" />
+
+    <link rel="preconnect" href="https://apps.apple.com" />
+    <link rel="dns-prefetch" href="https://apps.apple.com" />
+    <link rel="preload" href="/fonts/michroma-latin.woff" as="font" type="font/woff" crossorigin />
+    <link rel="icon" type="image/x-icon" href="/img/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="/img/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon-96x96.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
+    <link rel="mask-icon" href="/img/favicon.svg" color="#17120F" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/img/web-app-manifest-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/img/web-app-manifest-512x512.png" />
+    <!-- Application Name -->
+    <meta name="application-name" content="Halatto – レトロカメラ フィルター" />
+
+    <link
+      rel="stylesheet"
+      href="/style.css?v=1796628644666"
+    />
+    <script>document.documentElement.classList.add('js');</script>
+    <!-- dev-links: on localhost / LAN dev servers, point absolute site links at the local copy (no effect in production) -->
+    <script>
+      (function () {
+        var h = location.hostname;
+        var isDev = h === 'localhost' || h === '127.0.0.1' || h === '[::1]' || h === '0.0.0.0' ||
+          /\.(local|localhost|test)$/.test(h) || /^(10|192\.168|172\.(1[6-9]|2\d|3[01]))\./.test(h);
+        if (!isDev) return;
+        var SITE = 'https://halatto.app';
+        var sel = 'a[href^="' + SITE + '"]';
+        function fix(root) {
+          root.querySelectorAll(sel).forEach(function (a) {
+            a.setAttribute('href', a.getAttribute('href').slice(SITE.length) || '/');
+          });
+        }
+        document.addEventListener('DOMContentLoaded', function () { fix(document); });
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest(sel);
+          if (a) a.setAttribute('href', a.getAttribute('href').slice(SITE.length) || '/');
+        }, true);
+      })();
+    </script>
+
+  </head>
+  <body class="page-guide">
+      <header class="site-header">
+        <a class="brand" href="https://halatto.app/ja/">
+          <img class="brand-icon" src="/img/logo.webp" alt="" width="40" height="40" loading="eager" decoding="async" />
+          <span class="brand-name">HALATTO</span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+          <a href="https://halatto.app/ja/#looks">ルック</a>
+          <a href="https://halatto.app/ja/#screenshots">スクリーンショット</a>
+          <a href="https://halatto.app/ja/#how-it-works">使い方</a>
+          <a href="https://halatto.app/ja/guides/">ガイド</a>
+          <a href="https://halatto.app/ja/#faq">よくある質問</a>
+          <a class="nav-store" href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_g-huji_nav&amp;mt=8" target="_blank" rel="noopener noreferrer">App Storeでダウンロード</a>
+        </nav>
+        <a class="header-cta" href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_g-huji_header&amp;mt=8" target="_blank" rel="noopener noreferrer" aria-label="レトロカメラ フィルターアプリ Halatto をApp Storeでダウンロード">
+          <svg width="14" height="17" viewBox="14 8 14 26" aria-hidden="true"><path fill="currentColor" d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"/><path fill="currentColor" d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"/></svg>
+          <span>アプリを入手</span>
+        </a>
+        <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="メニュー">
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+      </header>
+
+
+    <main id="main" class="guide-layout">
+      <nav class="breadcrumbs" aria-label="パンくずリスト">
+        <ol>
+          <li><a href="https://halatto.app/ja/">ホーム</a></li>
+          <li><a href="https://halatto.app/ja/guides/">ガイド</a></li>
+          <li aria-current="page">撮ったあとの写真にHuji風フィルター</li>
+        </ol>
+      </nav>
+
+      <article class="guide-article">
+        <header class="guide-header">
+          <p class="guide-tag">似たアプリ</p>
+          <h1>すでに撮った写真にHuji風のフィルターをかける方法</h1>
+          <p class="guide-meta">
+            執筆 Vladimir Ivakhnenko · 更新日 <time datetime="2026-12-07">2026年12月7日</time>, 約5分で読めます
+          </p>
+          <div class="quick-answer">
+            <p class="quick-answer-label">まず結論</p>
+            <p>Huji Camはカメラアプリです。アプリの中で撮ると、光の筋と日付が入った、1998年の使い捨てカメラ風のルックが1つかかります。ライブラリの写真も処理できますが、有料の追加機能です。すでに撮った写真をその系統の見た目にして、もっと細かく調整したいなら、Halattoのようなエディターで開きます。Snap GoldかSnap 400を選び、ライトリークとオレンジの日付スタンプを足して、同じルックをひとまとまりの写真に一度にかけられます。</p>
+          </div>
+          
+          <figure class="ba">
+            <div class="ba-pair">
+              <div class="ba-item">
+                <img src="/img/before-after/huji-filter-for-photos-already-taken-before.webp?v=b15d4312" srcset="/img/before-after/huji-filter-for-photos-already-taken-before.webp?v=b15d4312 640w, /img/before-after/huji-filter-for-photos-already-taken-before@2x.webp?v=02371087 1280w" sizes="(max-width: 960px) 46vw, 340px" alt="野原で笑う2人の友人：元の写真" width="640" height="800" decoding="async" />
+                <span class="ba-label">加工前</span>
+              </div>
+              <div class="ba-item">
+                <img src="/img/before-after/huji-filter-for-photos-already-taken-after.webp?v=a5ac2f20" srcset="/img/before-after/huji-filter-for-photos-already-taken-after.webp?v=a5ac2f20 640w, /img/before-after/huji-filter-for-photos-already-taken-after@2x.webp?v=6672464e 1280w" sizes="(max-width: 960px) 46vw, 340px" alt="野原で笑う2人の友人にHalattoでSnap 400のルックをかけた写真" width="640" height="800" fetchpriority="high" decoding="async" />
+                <span class="ba-label ba-label-after">加工後 · Snap 400</span>
+              </div>
+            </div>
+            <figcaption>同じ写真の、HalattoでSnap 400をかける前とかけた後です。ほかの編集はしていません。</figcaption>
+          </figure>
+          
+          <div class="guide-top-cta">
+              <a
+                class="store-button"
+                href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_g-huji_top&amp;mt=8"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="レトロカメラ フィルターアプリ Halatto をApp Storeでダウンロード"
+              >
+                <svg
+                  class="store-button-icon"
+                  width="20"
+                  height="24"
+                  viewBox="14 8 14 26"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"
+                  />
+                  <path
+                    fill="currentColor"
+                    d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"
+                  />
+                </svg>
+                <span>App Storeでダウンロード</span>
+              </a>
+
+            <p>無料で試せます。アカウント不要、アップロードなし。</p>
+          </div>
+        </header>
+
+        <div class="guide-body">
+          
+          <p>よくある話です。ふつうのiPhoneのカメラで撮って、あとから90年代後半の使い捨てカメラ風にしたくなった。カメラアプリは撮る瞬間のために作られているので、カメラロールの写真をどうするかが問題になります。</p>
+          
+          <p>ここでは、Huji Camがすでにある写真にできることと、エディターで似た見た目を作る方法を説明します。私たちはHalattoを作っているので、その部分はそのつもりで読んでください。</p>
+          
+
+          
+
+          
+          <section class="guide-section" id="huji">
+            <h2>Hujiの見た目を作っているもの</h2>
+            
+            
+            
+            
+            <ul>
+              <li>夏の使い捨てカメラのような、暖かく濃い色。</li><li>見える粒子と、少し柔らかいプラスチックレンズ。</li><li>フレームを横切る、色のついたランダムな光の筋。</li><li>90年代のカメラの裏ぶた風の、隅の日付。</li>
+            </ul>
+            
+            
+            
+            
+          </section>
+          
+          <section class="guide-section" id="huji-cam">
+            <h2>Huji Camはすでに撮った写真を編集できる？</h2>
+            
+            <p>条件付きでできます。Huji Camはカメラ中心のアプリで、メインの画面は小さなファインダーになっていて、そこで新しく写真を撮ります。ライブラリからの読み込みは、無料の範囲ではなくアプリ内課金に含まれています。</p>
+            
+            <p>読み込んだ写真には、新しく撮った写真と同じ1つのルックが、光の効果と日付ごとかかります。その1つのルックがほしいなら、読み込みがいちばんの近道です。</p>
+            
+            
+            
+            
+            <p class="guide-note">2026年11月にHuji CamのApp Storeのページで確認しました。アプリは変わります。支払う前に、いまのページを見てください。</p>
+            
+          </section>
+          
+          <section class="guide-section" id="">
+            <h2>エディターのほうが合う場面</h2>
+            
+            
+            
+            
+            <ul>
+              <li>カメラを選びたい：使い捨て、35mmのコンパクト、インスタント、トイカメラ、Y2Kデジカメ。</li><li>ルックの強さ、粒子の量、フィルムの古さを自分で決めたい。</li><li>ライトリークの位置と色を決めたい、または入れたくない。</li><li>日付スタンプを、写真を撮った日にしたい。</li><li>旅行やパーティーの写真全部を、一度に1つのルックにしたい。</li>
+            </ul>
+            
+            
+            
+            
+          </section>
+          
+          <section class="guide-section" id="halatto">
+            <h2>Halattoでいちばん近いルック</h2>
+            
+            
+            
+            <div class="table-wrap">
+              <table class="scoreboard">
+                <thead>
+                  <tr><th scope="col">ほしいもの</th><th scope="col">Halattoで選ぶもの</th></tr>
+                </thead>
+                <tbody>
+                  
+                  <tr><td>暖かい夏の使い捨てカメラ</td><td>Snap Gold：金色で濃く、粒子は粗め</td></tr>
+                  
+                  <tr><td>フレアのあるパーティーの使い捨てカメラ</td><td>Snap 400：柔らかいプラスチックレンズ、虹色のフレア、緑がかった影</td></tr>
+                  
+                  <tr><td>光の筋</td><td>「光漏れ」：「エッジ」か「焼き込み」を、ソフトレッドかオレンジで</td></tr>
+                  
+                  <tr><td>隅の日付</td><td>「日付スタンプ」：オレンジ。写真を撮った日から取ります</td></tr>
+                  
+                  <tr><td>もっときつい、フラッシュの効いた見た目</td><td>どちらかのSnapのルックに「レトロ」のフラッシュ</td></tr>
+                  
+                </tbody>
+              </table>
+            </div>
+            
+            
+            <p class="guide-note">これらはHalatto独自のルックです。90年代の使い捨てカメラと同じ系統の見た目で、ほかのアプリのフィルターのコピーではありません。</p>
+            
+          </section>
+          
+
+          
+          <section class="guide-section guide-steps" id="steps">
+            <h2>手順：すでに撮った写真を90年代の使い捨てカメラ風にする</h2>
+            <p>Halattoで1分ほどです。</p>
+            <ol class="steps steps-vertical">
+              
+              <li id="step-1">
+                <span class="step-n">1</span>
+                <div>
+                  <h3>写真を開く</h3>
+                  <p>Halattoを開いてライブラリから写真を選ぶか、「写真」アプリで共有をタップしてHalattoを選びます。</p>
+                </div>
+              </li>
+              
+              <li id="step-2">
+                <span class="step-n">2</span>
+                <div>
+                  <h3>Snap GoldかSnap 400を選ぶ</h3>
+                  <p>「ルック」の列をスワイプして、加工前と加工後の境目の線で比べます。Snap Goldは昼間に、Snap 400は夜やパーティーに合います。</p>
+                </div>
+              </li>
+              
+              <li id="step-3">
+                <span class="step-n">3</span>
+                <div>
+                  <h3>ライトリークを足す</h3>
+                  <p>「光漏れ」を開いて「エッジ」か「焼き込み」と、ソフトレッドかオレンジのプリセットを選び、「強さ」と「位置」を決めます。</p>
+                </div>
+              </li>
+              
+              <li id="step-4">
+                <span class="step-n">4</span>
+                <div>
+                  <h3>日付を入れる</h3>
+                  <p>「日付スタンプ」を開いて隅を選びます。オレンジの日付は、写真を撮った日から取ります。</p>
+                </div>
+              </li>
+              
+              <li id="step-5">
+                <span class="step-n">5</span>
+                <div>
+                  <h3>残りの写真にもかける</h3>
+                  <p>編集をレシピとして保存し、「フィルムを現像」で残りの写真にかけます。</p>
+                </div>
+              </li>
+              
+            </ol>
+            <div class="inline-cta">
+              <img src="/img/app-icon.webp" alt="" width="64" height="64" loading="lazy" decoding="async" />
+              <div class="inline-cta-copy">
+                <p class="inline-cta-title">Halattoでやってみる</p>
+                <p>無料で試せます。写真を開いて、カメラを選ぶだけ。</p>
+              </div>
+              <a
+                class="store-button"
+                href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_g-huji_steps&amp;mt=8"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="レトロカメラ フィルターアプリ Halatto をApp Storeでダウンロード"
+              >
+                <svg
+                  class="store-button-icon"
+                  width="20"
+                  height="24"
+                  viewBox="14 8 14 26"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"
+                  />
+                  <path
+                    fill="currentColor"
+                    d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"
+                  />
+                </svg>
+                <span>App Storeでダウンロード</span>
+              </a>
+
+            </div>
+          </section>
+          
+
+          
+          <section class="guide-section">
+            <h2>コツ</h2>
+            <ul class="tips">
+              <li>ライトリークはフレームの端に。顔を横切る筋は失敗に見えます。</li><li>使い捨てカメラのルックは昼間の写真にいちばんよく合います。夜の写真には「レトロ」のフラッシュを足します。</li><li>両方の種類のアプリを使うのはふつうです。夜のお出かけにはカメラアプリ、カメラロールにはエディター。</li>
+            </ul>
+          </section>
+          
+
+          
+          <section class="guide-section guide-faq">
+            <h2>よくある質問</h2>
+            <div class="faq-list faq-list-single">
+              
+              <article class="faq-item">
+                <h3 class="faq-q">Hujiとは何ですか？</h3>
+                <p class="faq-a">Huji Camは、新しく撮る写真を1998年の使い捨てカメラのプリントのように見せるカメラアプリです。暖かい色、光の筋、隅の日付が特徴です。</p>
+              </article>
+              
+              <article class="faq-item">
+                <h3 class="faq-q">すでに撮った写真にHujiのフィルターを使えますか？</h3>
+                <p class="faq-a">Huji Camはライブラリの写真を処理できますが、読み込みはアプリ内課金に含まれています。似た90年代の使い捨てカメラ風を、もっと細かく調整して作りたいなら、Halattoのようなエディターで写真を開き、Snap GoldかSnap 400にライトリークと日付スタンプを足します。</p>
+              </article>
+              
+              <article class="faq-item">
+                <h3 class="faq-q">すでにある写真をこの見た目にする無料の方法はありますか？</h3>
+                <p class="faq-a">Halattoは無料で試せます。すべてのルックと効果を1日の上限まで使え、サブスクリプションか買い切りで上限がなくなります。</p>
+              </article>
+              
+              <article class="faq-item">
+                <h3 class="faq-q">たくさんの写真に一度にかけられますか？</h3>
+                <p class="faq-a">かけられます。Halattoで編集をレシピとして保存し、「フィルムを現像」でひとまとまりの写真全部にかけます。</p>
+              </article>
+              
+              <article class="faq-item">
+                <h3 class="faq-q">HalattoはHuji Camと関係がありますか？</h3>
+                <p class="faq-a">ありません。Halattoは独立したアプリです。Huji Camの名前は、探されている見た目の種類を説明するためだけに使っています。</p>
+              </article>
+              
+            </div>
+          </section>
+          
+
+          <p class="guide-disclaimer">Halattoは独立したアプリです。Apple、Kodak、富士フイルム、Polaroid、Olympus、CineStill、そのほかのカメラ・フィルムのブランドとは関係がありません。ブランド名や「写ルンです」「チェキ」などの名称は、見た目の傾向を説明するためだけに使っています。</p>
+        </div>
+      </article>
+
+      <aside class="guide-aside">
+        <div class="aside-stack">
+          <div class="app-card">
+            <div class="app-card-head">
+              <img src="/img/app-icon.webp" alt="Halattoのアプリアイコン：銀色のレトロカメラ" width="56" height="56" loading="lazy" decoding="async" />
+              <div>
+                <p class="app-card-name">Halatto</p>
+                <p class="app-card-sub">iPhoneのレトロカメラ フィルター</p>
+              </div>
+            </div>
+            
+              <a
+                class="store-button"
+                href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_g-huji_aside&amp;mt=8"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="レトロカメラ フィルターアプリ Halatto をApp Storeでダウンロード"
+              >
+                <svg
+                  class="store-button-icon"
+                  width="20"
+                  height="24"
+                  viewBox="14 8 14 26"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"
+                  />
+                  <path
+                    fill="currentColor"
+                    d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"
+                  />
+                </svg>
+                <span>App Storeでダウンロード</span>
+              </a>
+
+            <p class="app-card-note"><strong>無料で試せます。</strong> サブスクリプションまたは買い切りで、1日の上限がなくなります。</p>
+            <figure class="app-card-qr">
+              <span class="qr-tile"><img src="/img/app-store-qr.png" alt="App StoreのHalattoへのQRコード" width="56" height="56" loading="lazy" decoding="async" /></span>
+              <figcaption>iPhoneで読み取る</figcaption>
+            </figure>
+          </div>
+          
+          <nav class="related" aria-label="関連ガイド">
+            <p class="related-title">関連ガイド</p>
+            <ul>
+              
+              <li><a href="https://halatto.app/ja/guides/disposable-camera-filter-on-iphone/"><span class="related-tag">使い捨てカメラ</span>写ルンです風・使い捨てカメラ風の加工</a></li>
+              
+              <li><a href="https://halatto.app/ja/guides/apps-like-dazz-cam-for-iphone/"><span class="related-tag">似たアプリ</span>Dazzカメラに似たiPhoneアプリ</a></li>
+              
+              <li><a href="https://halatto.app/ja/guides/add-date-stamp-to-photo-on-iphone/"><span class="related-tag">日付スタンプ</span>オレンジの日付を入れる</a></li>
+              
+            </ul>
+            <a class="pill-link" href="https://halatto.app/ja/guides/">すべてのガイド</a>
+          </nav>
+          
+        </div>
+      </aside>
+    </main>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <a class="footer-logo" href="https://halatto.app/ja/">
+              <img src="/img/logo.webp" alt="" width="44" height="44" loading="lazy" decoding="async" />
+              <span>Halatto</span>
+            </a>
+            <p class="footer-tagline">iPhoneのレトロカメラ フィルター。フィルム、使い捨てカメラ、インスタント、トイカメラ、Y2Kデジカメのルックに、粒子、ライトリーク、日付スタンプ。</p>
+            <a class="footer-store" href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_g-huji_footer&amp;mt=8" target="_blank" rel="noopener noreferrer" aria-label="レトロカメラ フィルターアプリ Halatto をApp Storeでダウンロード">
+              <svg width="15" height="18" viewBox="14 8 14 26" aria-hidden="true"><path fill="currentColor" d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"/><path fill="currentColor" d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"/></svg>
+              <span>App Storeでダウンロード</span>
+            </a>
+          </div>
+
+          <nav class="footer-col" aria-label="アプリ">
+            <p class="footer-col-title">アプリ</p>
+            <ul>
+              <li><a href="https://halatto.app/ja/#looks">ルック</a></li>
+              <li><a href="https://halatto.app/ja/#screenshots">スクリーンショット</a></li>
+              <li><a href="https://halatto.app/ja/#how-it-works">使い方</a></li>
+              <li><a href="https://halatto.app/ja/#faq">よくある質問</a></li>
+              <li><a href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_g-huji_footer-nav&amp;mt=8" target="_blank" rel="noopener noreferrer">App Storeのページ</a></li>
+            </ul>
+          </nav>
+
+          
+          <nav class="footer-col footer-col-guides" aria-label="人気のガイド">
+            <p class="footer-col-title">人気のガイド</p>
+            <ul>
+              
+              <li><a href="https://halatto.app/ja/guides/make-photos-look-like-film-on-iphone/">iPhoneの写真をフィルム風に</a></li>
+              
+              <li><a href="https://halatto.app/ja/guides/disposable-camera-filter-on-iphone/">写ルンです風・使い捨てカメラ風の加工</a></li>
+              
+              <li><a href="https://halatto.app/ja/guides/digicam-filter-y2k-photos-on-iphone/">デジカメ風フィルター（Y2K）</a></li>
+              
+              <li><a href="https://halatto.app/ja/guides/make-a-photo-look-old-on-iphone/">写真を古く見せる</a></li>
+              
+              <li><a href="https://halatto.app/ja/guides/add-date-stamp-to-photo-on-iphone/">オレンジの日付を入れる</a></li>
+              
+              <li><a href="https://halatto.app/ja/guides/instant-photo-effect-on-iphone/">チェキ風・ポラロイド風のインスタント写真</a></li>
+              
+              <li><a class="footer-all" href="https://halatto.app/ja/guides/">すべてのガイド</a></li>
+            </ul>
+          </nav>
+          
+
+          <nav class="footer-col" aria-label="このサイトについて">
+            <p class="footer-col-title">このサイトについて</p>
+            <ul>
+              <li><a href="/privacy.html">プライバシーポリシー</a></li>
+              <li><a href="/terms.html">利用規約</a></li>
+              <li><a href="https://apps.apple.com/developer/id1239180595" target="_blank" rel="noopener noreferrer">c-bassoのほかのアプリ</a></li>
+              <li><a href="mailto:c-basso@ya.ru">お問い合わせ</a></li>
+            </ul>
+            
+            <!-- Icons are generic glyphs in img/social/*.svg, drawn through a CSS mask in the text colour. -->
+            <ul class="footer-social" aria-label="HalattoのSNS">
+              
+              <li><a href="https://www.instagram.com/halatto.app" target="_blank" rel="noopener noreferrer me"><span class="footer-social-icon" style="--icon: url('/img/social/camera.svg')" aria-hidden="true"></span>Instagram</a></li>
+              
+              <li><a href="https://www.tiktok.com/@halatto" target="_blank" rel="noopener noreferrer me"><span class="footer-social-icon" style="--icon: url('/img/social/play.svg')" aria-hidden="true"></span>TikTok</a></li>
+              
+              <li><a href="https://www.pinterest.com/halattoapp/" target="_blank" rel="noopener noreferrer me"><span class="footer-social-icon" style="--icon: url('/img/social/pin.svg')" aria-hidden="true"></span>Pinterest</a></li>
+              
+            </ul>
+            
+          </nav>
+
+          
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 c-basso（Halattoの開発元）</p>
+          <p>更新日 <time datetime="2026-11-26">2026年11月26日</time></p>
+        </div>
+      </footer>
+
+    <!-- Small screens: a bar that follows the reader while no App Store button is on screen (site.js). -->
+    <div class="sticky-cta" data-sticky-cta hidden>
+      <img src="/img/app-icon.webp" alt="" width="40" height="40" loading="lazy" decoding="async" />
+      <p><strong>Halatto</strong><span>レトロカメラ フィルター。無料で試せます。</span></p>
+      <a class="sticky-cta-button" href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_g-huji_sticky&amp;mt=8" target="_blank" rel="noopener noreferrer" aria-label="レトロカメラ フィルターアプリ Halatto をApp Storeでダウンロード">入手</a>
+    </div>
+
+
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Article","headline":"すでに撮った写真にHuji風のフィルターをかける方法","description":"カメラロールにある写真を、Huji風の1998年の使い捨てカメラの見た目にしたい人向けのガイドです。Huji Camの読み込み機能でできることと、iPhoneの写真エディターで同じ系統の見た目を作る方法、手順とコツを説明します。","image":["https://halatto.app/img/before-after/huji-filter-for-photos-already-taken-after@2x.webp?v=6672464e","https://halatto.app/img/screenshots/ja/3.webp"],"author":{"@type":"Person","name":"Vladimir Ivakhnenko","url":"https://apps.apple.com/developer/id1239180595"},"publisher":{"@type":"Organization","name":"c-basso","url":"https://halatto.app/","logo":{"@type":"ImageObject","url":"https://halatto.app/img/logo.webp"}},"datePublished":"2026-12-07","dateModified":"2026-12-07","mainEntityOfPage":"https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/","inLanguage":"ja","about":{"@type":"MobileApplication","name":"Halatto","url":"https://halatto.app/ja/","operatingSystem":"iOS"}}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"HowTo","name":"手順：すでに撮った写真を90年代の使い捨てカメラ風にする","description":"Halattoで1分ほどです。","image":"https://halatto.app/img/screenshots/ja/3.webp","totalTime":"PT1M","inLanguage":"ja","tool":[{"@type":"HowToTool","name":"Halatto"}],"step":[{"@type":"HowToStep","position":1,"name":"写真を開く","text":"Halattoを開いてライブラリから写真を選ぶか、「写真」アプリで共有をタップしてHalattoを選びます。","url":"https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/#step-1"},{"@type":"HowToStep","position":2,"name":"Snap GoldかSnap 400を選ぶ","text":"「ルック」の列をスワイプして、加工前と加工後の境目の線で比べます。Snap Goldは昼間に、Snap 400は夜やパーティーに合います。","url":"https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/#step-2"},{"@type":"HowToStep","position":3,"name":"ライトリークを足す","text":"「光漏れ」を開いて「エッジ」か「焼き込み」と、ソフトレッドかオレンジのプリセットを選び、「強さ」と「位置」を決めます。","url":"https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/#step-3"},{"@type":"HowToStep","position":4,"name":"日付を入れる","text":"「日付スタンプ」を開いて隅を選びます。オレンジの日付は、写真を撮った日から取ります。","url":"https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/#step-4"},{"@type":"HowToStep","position":5,"name":"残りの写真にもかける","text":"編集をレシピとして保存し、「フィルムを現像」で残りの写真にかけます。","url":"https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/#step-5"}]}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"Hujiとは何ですか？","acceptedAnswer":{"@type":"Answer","text":"Huji Camは、新しく撮る写真を1998年の使い捨てカメラのプリントのように見せるカメラアプリです。暖かい色、光の筋、隅の日付が特徴です。"}},{"@type":"Question","name":"すでに撮った写真にHujiのフィルターを使えますか？","acceptedAnswer":{"@type":"Answer","text":"Huji Camはライブラリの写真を処理できますが、読み込みはアプリ内課金に含まれています。似た90年代の使い捨てカメラ風を、もっと細かく調整して作りたいなら、Halattoのようなエディターで写真を開き、Snap GoldかSnap 400にライトリークと日付スタンプを足します。"}},{"@type":"Question","name":"すでにある写真をこの見た目にする無料の方法はありますか？","acceptedAnswer":{"@type":"Answer","text":"Halattoは無料で試せます。すべてのルックと効果を1日の上限まで使え、サブスクリプションか買い切りで上限がなくなります。"}},{"@type":"Question","name":"たくさんの写真に一度にかけられますか？","acceptedAnswer":{"@type":"Answer","text":"かけられます。Halattoで編集をレシピとして保存し、「フィルムを現像」でひとまとまりの写真全部にかけます。"}},{"@type":"Question","name":"HalattoはHuji Camと関係がありますか？","acceptedAnswer":{"@type":"Answer","text":"ありません。Halattoは独立したアプリです。Huji Camの名前は、探されている見た目の種類を説明するためだけに使っています。"}}]}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"WebPage","name":"Huji風のフィルターを、すでに撮ったiPhoneの写真にかける方法","url":"https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/","description":"カメラロールにある写真を、Huji風の1998年の使い捨てカメラの見た目にしたい人向けのガイドです。Huji Camの読み込み機能でできることと、iPhoneの写真エディターで同じ系統の見た目を作る方法、手順とコツを説明します。","dateModified":"2026-12-07","inLanguage":"ja","isPartOf":{"@type":"WebSite","name":"Halatto","url":"https://halatto.app/ja/"}}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://halatto.app/ja/"},{"@type":"ListItem","position":2,"name":"ガイド","item":"https://halatto.app/ja/guides/"},{"@type":"ListItem","position":3,"name":"すでに撮った写真にHuji風のフィルターをかける方法","item":"https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/"}]}
+    </script>
+
+    <script src="/site.js?v=1796628644666" defer></script>
+<!-- Analytics: paste the counter snippet for halatto.app here. Empty = no analytics. -->
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114454776', 'ym');
+
+    window.HALATTO_YM = 114454776; // site.js sends the appstore_click goal to this counter
+    ym(114454776, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114454776" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+  </body>
+</html>

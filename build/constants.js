@@ -17,6 +17,7 @@ const DEFAULT_LANGUAGE = 'en';
  */
 const LANGUAGES = [
     DEFAULT_LANGUAGE,
+    'ja',
 ];
 
 const URLS = LANGUAGES.map((code) => ({
@@ -40,6 +41,7 @@ const PROJECT_ROOT_DIR = path.join(__dirname, '..');
 const GUIDE_LOCALE_CONFIG = {
     en: { dir: GUIDES_DIR, segment: GUIDES_PATH_SEGMENT },
     // Localized guide sets: add e.g. `de: { dir: path.join(GUIDES_DIR, 'de'), segment: 'de/anleitungen' }`
+    ja: { dir: path.join(GUIDES_DIR, 'ja'), segment: 'ja/guides' },
 };
 
 function listJsonSlugs(dir) {

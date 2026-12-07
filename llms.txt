@@ -34,6 +34,30 @@ Halatto (App Store name "Vintage Photo Filter – Halatto") is an iPhone photo e
 - [How to add a Polaroid-style frame to a photo on iPhone](https://halatto.app/guides/add-polaroid-frame-to-photo-on-iphone/): Add a Polaroid-style frame to an iPhone photo: the white instant card with the wide bottom edge, mini and wide cards, tilt, shadow and backdrop. Steps inside.
 - [Fujifilm-style filter for iPhone photos](https://halatto.app/guides/fujifilm-style-filter-on-iphone/): Get a Fujifilm-style film look on iPhone photos: cool green shadows and warm highlights of 90s consumer film, a disposable and a mini instant look. With steps.
 
+## Guides (日本語)
+
+- [日本語 guides](https://halatto.app/ja/guides/): All guides in this language
+- [iPhoneの写真をフィルム風に加工する方法](https://halatto.app/ja/guides/make-photos-look-like-film-on-iphone/): iPhoneの写真をフィルム風に加工する方法を説明します。フィルムらしさを作る4つの要素（色、粒子、レンズ、経年）、標準の「写真」アプリで無料でできる編集、古いカメラのルックを1タップでかけるやり方まで。すでに撮った写真にも使えます。
+- [撮ったあとのiPhone写真を、写ルンです風（使い捨てカメラ風）に加工する方法](https://halatto.app/ja/guides/disposable-camera-filter-on-iphone/): すでに撮ったiPhoneの写真を、写ルンです風の使い捨てカメラの見た目に加工する方法です。暖かい色、粒子、柔らかいプラスチックレンズ、強いフラッシュ、オレンジの日付を足す手順と、カメラアプリとの違いを説明します。まとめて加工することもできます。
+- [iPhoneの写真をデジカメ風（Y2Kのオールドコンデジ風）に加工する方法](https://halatto.app/ja/guides/digicam-filter-y2k-photos-on-iphone/): iPhoneの写真を、2000年代のコンパクトデジカメ（オールドコンデジ）で撮ったように加工する方法です。CCDの色、センサーのノイズ、青みのある白、強いフラッシュを足す3つのルックと手順を説明します。すでに撮った写真にも使えます。
+- [iPhoneで写真を古く見せる方法](https://halatto.app/ja/guides/make-a-photo-look-old-on-iphone/): iPhoneで写真を古く見せる方法です。退色、黄ばみ、ほこり、シミ、折り目、ライトリークを足して、新しい写真を何年も靴箱にしまってあったプリントのように加工します。変える設定と、かける順番を、年代ごとの選び方とあわせて説明します。
+- [iPhoneで写真に日付を入れる方法（撮ったあとの写真にも）](https://halatto.app/ja/guides/add-date-stamp-to-photo-on-iphone/): iPhoneの標準機能では、写真の上に日付を入れられません。これから撮る写真にも、すでに撮った写真にも、フィルムカメラのようなオレンジの日付スタンプを入れる方法を、手順どおりに説明します。位置、向き、色、サイズの決め方も紹介します。
+- [iPhoneの写真をチェキ風・ポラロイド風のインスタント写真にする方法](https://halatto.app/ja/guides/instant-photo-effect-on-iphone/): iPhoneの写真を、チェキ風・ポラロイド風のインスタント写真に加工する方法です。柔らかい色、ガラスのような影、パステルのハイライト。折りたたみ式、正方形、ミニの3つのルックの違いと、フレームの付け方、手順とコツを説明します。
+- [iPhoneで写真にフィルムの粒子を足す方法](https://halatto.app/ja/guides/add-film-grain-to-a-photo-on-iphone/): iPhoneの写真に、本物のフィルムのような粒子（グレイン）を足す方法です。「写真」アプリに粒子のスライダーがない理由、ポートレート、ストリート、夜景に合う粒子の量、いちばん早いやり方を説明します。ざらざらした写真にしたいときに。
+- [90年代風の写真加工：iPhoneでコンパクトフィルムカメラの見た目にする](https://halatto.app/ja/guides/90s-photo-filter-on-iphone/): iPhoneの写真を、90年代のコンパクトフィルムカメラで撮ったように加工する方法です。35mmフィルムの色、フラッシュ、粒子、オレンジの日付スタンプ。写真に合うルックの選び方と、かけ方の手順を説明します。Y2Kのデジカメ風との違いも。
+- [iPhoneで写真にライトリーク（光漏れ）の効果を足す方法](https://halatto.app/ja/guides/add-light-leaks-to-a-photo-on-iphone/): iPhoneの写真に、フィルムのライトリーク（光漏れ）を足す方法です。エッジ、窓、焼き込みの3種類を、ソフトレッド、オレンジ、ゴールデンで。最初から光が漏れるトイカメラのルックと、色、強さ、位置の決め方も、手順とあわせて説明します。
+- [iPhoneで複数の写真に同じフィルターをかける方法](https://halatto.app/ja/guides/apply-the-same-filter-to-multiple-photos-on-iphone/): iPhoneで写真をまとめて加工する方法です。「写真」アプリの「編集内容をコピー」「編集内容をペースト」と、Halattoのレシピと「フィルムを現像」で旅行の写真全部に同じフィルムのルックを一度にかける手順を説明します。それぞれが向いている場面も。
+- [iPhoneのフィルムカメラ風アプリのおすすめと選び方](https://halatto.app/ja/guides/best-vintage-camera-apps-for-iphone/): Huji、Dazz、Dispo、VSCO、Halatto。iPhoneのフィルムカメラ風アプリは何が違うのかを比べます。撮るためのカメラアプリか写真エディターか、フィルムかデジカメか、プライバシーと料金、それぞれが向いている人をまとめました。
+- [iPhoneで写真のビフォーアフター動画を作る方法](https://halatto.app/ja/guides/make-a-before-and-after-photo-video-on-iphone/): 写真の加工を、iPhoneでビフォーアフターの動画にする方法です。ストーリー、リール、TikTokに合うサイズ（9:16、4:5、1:1）で書き出すいちばん早いやり方と、動画編集アプリで手作業でやる場合との違い、見てもらえるコツを説明します。
+- [ハレーションとは：iPhoneでフィルムの光のにじみを出す方法](https://halatto.app/ja/guides/night-film-halation-glow-on-iphone/): 夜のシネマフィルムで光のまわりに出る赤いにじみ「ハレーション」を、iPhoneの写真に足す方法です。ハレーションが起きる理由、合う夜の写真と合わない写真、Tungsten 800のルックでのかけ方を、手順とコツとあわせて説明します。
+- [Dazzカメラに似たiPhoneアプリ（すでに撮った写真を加工したい人向け）](https://halatto.app/ja/guides/apps-like-dazz-cam-for-iphone/): iPhoneでDazzカメラに似たアプリを探している人向けのガイドです。撮るためのカメラアプリと写真エディターの違い、すでに撮った写真に向いているのはどちらか、古いカメラの見た目にする手順を説明します。Dazz Camとは何かも。
+- [アプリなしでiPhoneの写真をフィルム風にする方法](https://halatto.app/ja/guides/make-iphone-photos-look-like-film-without-an-app/): iPhone標準の「写真」アプリだけで、写真をフィルム風にする設定を紹介します。暖かいフィルム、使い捨てカメラ風、色あせたプリント風の3つのスライダーの数値と、ほかの写真へのコピーのしかた、標準アプリではできないことを説明します。
+- [すでに撮った写真にHuji風のフィルターをかける方法](https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/): カメラロールにある写真を、Huji風の1998年の使い捨てカメラの見た目にしたい人向けのガイドです。Huji Camの読み込み機能でできることと、iPhoneの写真エディターで同じ系統の見た目を作る方法、手順とコツを説明します。
+- [iPhoneで写真に入った日付を消す方法](https://halatto.app/ja/guides/remove-date-stamp-from-photo-on-iphone/): iPhoneで写真に入った日付を消す方法です。切り取りで外す、「写真」アプリのクリーンアップで消す、日付を入れたアプリでオフにする。3つのやり方それぞれの手順と、うまくいく写真、うまくいきにくい写真を、順番にくわしく説明します。
+- [Mood CameraとDazz Camの比較：iPhoneのフィルムカメラアプリはどちらを使う？](https://halatto.app/ja/guides/mood-camera-vs-dazz-cam/): iPhoneのフィルムカメラアプリ、Mood CameraとDazz Camを比較します。撮り方の違い、料金、すでに撮った写真を読み込めるかどうか、どんな人に向いているか。カメラロールの写真を加工したいときに使うエディターも紹介します。
+- [iPhoneの写真にチェキ風・ポラロイド風のフレームを付ける方法](https://halatto.app/ja/guides/add-polaroid-frame-to-photo-on-iphone/): iPhoneの写真に、チェキ風・ポラロイド風のフレームを付ける方法です。下の余白が広い白いインスタントのカード、ミニとワイドのカード、傾き、影、背景の決め方まで。フレームの前に色を合わせる理由と、手順とコツを説明します。
+- [iPhoneの写真にフジフイルム風のフィルターをかける方法](https://halatto.app/ja/guides/fujifilm-style-filter-on-iphone/): iPhoneの写真を、フジフイルム風のフィルムの見た目にする方法です。90年代の一般向けフィルムの、冷たい緑の影と暖かいハイライト。35mm、使い捨てカメラ、ミニのインスタントの3つのルックと、かけ方の手順を説明します。
+
 ## Frequently asked questions
 
 - [How do I make my iPhone photos look like film?](https://halatto.app/guides/make-photos-look-like-film-on-iphone/): Open the photo in Halatto, pick a film look such as Titan 38 or Tungsten 800, and raise grain and film age a little. Film color, grain and the softness of an old lens are what make a photo read as film; a color filter alone does not.

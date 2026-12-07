@@ -25,16 +25,35 @@ const SHOTS = [
     'PurpleSource211/v4/77/ce/90/77ce901e-c10b-4710-f360-ddfe4394ab6d/09_recipe_12_framed.png',
     'PurpleSource221/v4/a5/cd/a0/a5cda0ce-f343-71f0-9f26-0fe31660538a/10_video_12_framed.png'
 ];
+/**
+ * Localized listings, in store order: written to img/screenshots/<lang>/ and used by the pages of that language
+ * (build/build.js → localizeScreenshots). URLs come from https://itunes.apple.com/lookup?id=6758913511&country=<cc>
+ * → screenshotUrls. Japan (country=jp) as of 2026-12-07.
+ */
+const LOCALIZED_SHOTS = {
+    ja: [
+        'PurpleSource211/v4/be/64/b5/be64b5ad-c4c9-14af-e19d-3b3e2c74e3cb/01_hero_12_framed.png',
+        'PurpleSource221/v4/86/94/d1/8694d193-3da1-be38-d7a1-6a2c0a74b1c2/02_camera_12_framed.png',
+        'PurpleSource211/v4/aa/ae/7e/aaae7e64-eb98-5bf9-9bf2-e4bb488e7389/03_cameras_12_framed.png',
+        'PurpleSource221/v4/97/6a/55/976a557d-65ce-b409-49bb-e7cb6339f9f3/04_digital_12_framed.png',
+        'PurpleSource211/v4/4e/39/15/4e391563-2efa-924a-3d57-55506d9fc166/05_disposable_12_framed.png',
+        'PurpleSource211/v4/02/7f/64/027f6472-70a1-95e9-39a0-f50ac8698d6c/06_aging_12_framed.png',
+        'PurpleSource221/v4/8d/0b/d6/8d0bd6b1-61ab-a7bd-3994-9e4f73c1c4dc/07_roll_12_framed.png',
+        'PurpleSource221/v4/03/d0/f1/03d0f1a3-ecb7-82c4-98b0-c62f69fcd8ab/08_datestamp_12_framed.png',
+        'PurpleSource221/v4/45/a3/8a/45a38abf-eb70-47b0-35db-be9c2630501e/09_recipe_12_framed.png',
+        'PurpleSource221/v4/2a/cc/5c/2acc5c8f-1f87-d03e-e52f-3f6e31e21c1e/10_video_12_framed.png'
+    ]
+};
 const OUT_DIR = path.join(__dirname, '..', 'img', 'screenshots');
 const SIZES = [
     { suffix: '', width: 460, height: 995 },
     { suffix: '@2x', width: 920, height: 1990 }
 ];
 
-async function main() {
+async function fetchSet(shots, outDir, label) {
     const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'halatto-shots-'));
-    fs.mkdirSync(OUT_DIR, { recursive: true });
-    for (const [index, shot] of SHOTS.entries()) {
+    fs.mkdirSync(outDir, { recursive: true });
+    for (const [index, shot] of shots.entries()) {
         const source = path.join(tmp, `${index + 1}.png`);
         const response = await fetch(`${CDN}${shot}/1290x2796bb.png`);
         if (!response.ok) {
@@ -42,16 +61,29 @@ async function main() {
         }
         fs.writeFileSync(source, Buffer.from(await response.arrayBuffer()));
         for (const { suffix, width, height } of SIZES) {
-            const output = path.join(OUT_DIR, `${index + 1}${suffix}.webp`);
+            const output = path.join(outDir, `${index + 1}${suffix}.webp`);
             execFileSync('ffmpeg', [
                 '-v', 'error', '-y', '-i', source, '-vf', `scale=${width}:${height}:flags=lanczos`,
                 '-frames:v', '1', '-c:v', 'libwebp', '-quality', '84', output
             ]);
         }
-        console.log(`✅ ${index + 1}: ${path.basename(shot)}`);
+        console.log(`✅ ${label} ${index + 1}: ${path.basename(shot)}`);
     }
     fs.rmSync(tmp, { recursive: true, force: true });
-    console.log(`📁 ${OUT_DIR}`);
+    console.log(`📁 ${outDir}`);
+}
+
+/** `npm run screenshots` fetches every set; `node build/fetch-screenshots.js ja` only that language. */
+async function main() {
+    const only = process.argv[2];
+    if (!only || only === 'en') {
+        await fetchSet(SHOTS, OUT_DIR, 'en');
+    }
+    for (const [lang, shots] of Object.entries(LOCALIZED_SHOTS)) {
+        if (!only || only === lang) {
+            await fetchSet(shots, path.join(OUT_DIR, lang), lang);
+        }
+    }
 }
 
 main().catch((error) => {

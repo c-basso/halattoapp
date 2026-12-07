@@ -201,3 +201,31 @@ film camera app, analog filter, retro filter, vintage camera app, old film look,
 - Subtitle (30): `Film Grain & Old Camera Editor` (keep; covers film, grain, old camera, editor).
 - Keyword field (100): `disposable,digicam,y2k,retro,instant,analog,90s,ccd,date,stamp,light,leak,cam,aesthetic,35mm,lomo` (97 chars; no words that are already in the title/subtitle; no trademarks).
 - Do not put "Polaroid", "Kodak", "Fuji", "CineStill", "Huji" or "Dazz" in metadata. The website may mention competitor app names only in the comparison guides (best-vintage-camera-apps-for-iphone, apps-like-dazz-cam-for-iphone, huji-filter-for-photos-already-taken, mood-camera-vs-dazz-cam), factually and without claiming affiliation.
+
+---
+
+# Japanese site (`/ja/`), added 2026-12-07
+
+Homepage copy: `build/ja.json`. Guides: `build/guides/ja/<slug>.json`, same slugs as English, linked with `en_slug`. Register: です・ます. Look names stay in Latin letters.
+
+Keyword basis (Google Trends, Japan, 12 months): 写ルンです風 加工 / アプリ, フィルムカメラ風 アプリ おすすめ (rising), チェキ風 加工 アプリ, 写真に日付を入れる方法, エモい 写真 加工. 「写ルンです」 and 「チェキ」 are Fujifilm trademarks: use them only as "〜風", never as the product name, and keep the disclaimer.
+
+## Glossary: use the app's own Japanese UI labels (from the xcstrings)
+
+| English | Japanese in the app |
+|---|---|
+| Looks | ルック |
+| Strength / Grain / Film Age | 強さ / グレイン / フィルムの年数 |
+| Aging (Fade, Sunlight, Yellowing, Unevenness) | 経年劣化（退色、日焼け、黄ばみ、ムラ） |
+| Aging presets Shoebox / Faded print / 70s Magenta | 靴箱の写真 / 色あせたプリント / 70年代マゼンタ |
+| Light Leak (Edge, Window, Burn; Color, Amount, Position) | 光漏れ（エッジ、窓、焼き込み；カラー、強さ、位置）。In running text ライトリーク |
+| Light leak presets | ソフトレッド / オレンジ / ゴールデン |
+| Flash (None, Retro, Digital, Tanning; Intensity) | フラッシュ（なし、レトロ、デジタル、タンニング；強度） |
+| Date stamp (Direction, Color, Size) | 日付スタンプ（方向、カラー、サイズ） |
+| Frame: Instant / Mini / Wide / Print / Deckle / Aged / Matte / Gate / Sprocket / Booth / No frame | フレーム：ポラロイド / ミニ / ワイド / プリント / デッキル / 経年 / マット / ゲート / パーフォレーション / フォトブース / フレームなし |
+| Frame controls Border / Tilt / Shadow / Backdrop | 枠 / 傾き / シャドウ / 背景 |
+| Develop the Roll / Develop all | フィルムを現像 / すべて現像 |
+| Save as Recipe / Recipe | レシピとして保存 / レシピ |
+| Export / Share video | 書き出す / ビデオを共有 |
+| Photos app: Edit, Adjust, Crop, Clean Up, Revert, Copy Edits, Paste Edits | 「写真」アプリ：編集、調整、切り取り、クリーンアップ、元に戻す、編集内容をコピー、編集内容をペースト |
+| lifetime purchase | 買い切り |

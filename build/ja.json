@@ -1,0 +1,592 @@
+{
+  "meta": {
+    "lang": "ja",
+    "title": "レトロカメラ フィルター 写真加工アプリ Halatto｜フィルム風・写ルンです風",
+    "description": "iPhoneの写真をフィルム風に加工するレトロカメラ フィルターアプリ。撮ったあとの写真を、使い捨てカメラ（写ルンです風）、チェキ風のインスタント、90年代のコンパクトカメラ、Y2Kデジカメの見た目に。粒子、ライトリーク、オレンジの日付も入れられます。",
+    "keywords": "レトロカメラ フィルター, 写真加工, フィルム風 アプリ, フィルムカメラ風 アプリ, 写ルンです風 加工, チェキ風 加工, エモい 写真 加工, デジカメ風 フィルター, オールドコンデジ風, 写真 日付 入れる, ライトリーク, グレイン, ヴィンテージ 写真",
+    "canonical": "https://halatto.app/ja/",
+    "og_title": "Halatto｜レトロカメラ フィルター：いつもの写真を、フィルムで撮ったように",
+    "og_description": "iPhoneにある写真を、14種類の古いカメラの見た目に。使い捨てカメラ、インスタント、トイカメラ、90年代のコンパクトカメラ、Y2Kデジカメ。粒子、ライトリーク、オレンジの日付スタンプも足せるフィルム風の写真加工アプリです。無料で試せます。",
+    "og_image_alt": "Halattoアプリ：オレンジの日付入りのプリントを出すレトロカメラのイラストと「Your photos, shot on film.」の文字",
+    "og_url": "https://halatto.app/ja/",
+    "og_locale": "ja_JP",
+    "twitter_url": "https://halatto.app/ja/",
+    "twitter_title": "Halatto｜レトロカメラ フィルター：いつもの写真を、フィルムで撮ったように",
+    "twitter_description": "iPhoneにある写真を、14種類の古いカメラの見た目に。使い捨てカメラ、インスタント、トイカメラ、90年代のコンパクトカメラ、Y2Kデジカメ。粒子、ライトリーク、オレンジの日付スタンプも足せるフィルム風の写真加工アプリです。無料で試せます。",
+    "twitter_image_alt": "Halattoアプリ：オレンジの日付入りのプリントを出すレトロカメラのイラストと「Your photos, shot on film.」の文字"
+  },
+  "header": {
+    "app_name_suffix": "レトロカメラ フィルター",
+    "logo_alt": "Halattoのアプリアイコン：銀色のレトロカメラ",
+    "app_name": "Halatto",
+    "brand_name": "HALATTO",
+    "brand_subtitle": "iPhoneのレトロカメラ フィルター",
+    "download_text": "App Storeでダウンロード",
+    "download_aria_label": "レトロカメラ フィルターアプリ Halatto をApp Storeでダウンロード"
+  },
+  "nav": {
+    "aria": "メインナビゲーション",
+    "looks": "ルック",
+    "how_it_works": "使い方",
+    "screenshots": "スクリーンショット",
+    "guides": "ガイド",
+    "faq": "よくある質問",
+    "download": "アプリを入手",
+    "menu_label": "メニュー"
+  },
+  "hero": {
+    "eyebrow": "レトロカメラ フィルター · iPhone",
+    "title_prefix": "iPhoneのレトロカメラ フィルター",
+    "title_highlight": "いつもの写真を、フィルムで撮ったように。",
+    "subtitle": "iPhoneにある写真を、あとからフィルム風に。使い捨てカメラ、インスタント、トイカメラ、90年代のコンパクトカメラ、Y2Kデジカメの見た目にして、粒子、ライトリーク、オレンジの日付を足せます。",
+    "cta_secondary_link": "14種類のルックを見る",
+    "proof": [
+      "無料で試せる",
+      "アカウント不要",
+      "アップロードなし"
+    ],
+    "intent_link": {
+      "guide": "make-photos-look-like-film-on-iphone",
+      "text": "手順で見る：iPhoneの写真をフィルム風にする方法"
+    }
+  },
+  "demo": {
+    "aria": "レトロカメラがフラッシュを光らせ、オレンジの日付が入ったプリントを出して、絵が浮かび上がる",
+    "alt": "現像中のプリントを出すHalattoのレトロカメラのイラスト",
+    "date": "'26 11 21",
+    "caption": "カメラを選ぶと、そのフィルム、レンズ、日付でプリントが出てきます。"
+  },
+  "geo": {
+    "summary_aria": "Halattoとは",
+    "summary_lead": "まとめ：Halatto（App Storeでの名前は「レトロカメラ フィルター 写真加工 – Halatto」）は、すでにある写真をフィルムや古いカメラで撮ったように見せるiPhoneの写真加工アプリです。14種類のカメラのルック、フィルムの粒子、経年劣化、ライトリーク、フラッシュ、日付スタンプがあります。",
+    "summary_body": "2026年11月にVladimir Ivakhnenko（c-basso）がApple App Storeの「グラフィック／デザイン」で公開しました。ルックは色味だけでなく、フィルムやセンサー、レンズまで含めたカメラ全体を再現します。写真はiPhoneの中で編集し、アカウントもアップロードも不要です。1日の上限まで無料で使え、サブスクリプションで上限がなくなります。",
+    "stats_title": "ひと目でわかるHalatto",
+    "stats": [
+      {
+        "value": "14ルック",
+        "label": "35mmフィルム、使い捨て、インスタント、トイカメラ、Y2Kデジカメ。それぞれにフィルムとレンズがあります。"
+      },
+      {
+        "value": "5つの効果",
+        "label": "粒子とフィルムの年数、経年劣化、ライトリーク、フラッシュ、日付スタンプ。切り抜きと色の調整もできます。"
+      },
+      {
+        "value": "1タップ",
+        "label": "「フィルムを現像」で、1つのルックをまとまった写真に一度にかけられます。"
+      },
+      {
+        "value": "端末内で編集",
+        "label": "アカウント不要。写真はiPhoneの中で編集し、どこにもアップロードしません。"
+      }
+    ],
+    "compare_title": "色フィルター、カメラアプリ、Halattoの違い",
+    "compare_intro": "iPhoneでフィルム風にする方法は主に3つあります。それぞれが写真に何をするかを比べました。",
+    "compare_col_topic": "項目",
+    "compare_col_a": "色フィルター・プリセット",
+    "compare_col_b": "フィルムカメラ風アプリ",
+    "compare_col_app": "Halatto",
+    "compare_rows": [
+      {
+        "topic": "すでに撮った写真",
+        "a": "使えます。",
+        "b": "多くは新しく撮る写真だけ。読み込みができても選べることが少なめです。",
+        "app": "そのためのアプリです。ライブラリや共有シートから、どの写真でも開けます。"
+      },
+      {
+        "topic": "ルックが変えるもの",
+        "a": "色とコントラスト。",
+        "b": "色と粒子。ライトリークや日付が付くこともあります。",
+        "app": "カメラ全体：フィルムの色、粒子やセンサーのノイズ、レンズの柔らかさ、ビネット、フレア、ライトリーク。"
+      },
+      {
+        "topic": "古く見せる",
+        "a": "退色と粒子のスライダーがある程度。",
+        "b": "ランダムなホコリや、決まった日付。",
+        "app": "経年劣化（退色、日焼け、黄ばみ）、ほこり、シミ、折り目、フィルムの年数、撮影日から取る日付スタンプ。"
+      },
+      {
+        "topic": "旅行やパーティーの写真をまとめて",
+        "a": "編集を1枚ずつコピーします。",
+        "b": "最初からそのアプリで撮っておく必要があります。",
+        "app": "レシピを保存して「フィルムを現像」を使えば、全部の写真に一度にかかります。"
+      }
+    ],
+    "faq_section_title": "レトロカメラ フィルターのよくある質問"
+  },
+  "download": {
+    "title": "HalattoをApp Storeで入手",
+    "subtitle": "レトロカメラ フィルター：フィルムの粒子と古いカメラの見た目を足すiPhoneの写真加工アプリ。",
+    "price": "無料で試せます。",
+    "price_note": "サブスクリプションまたは買い切りで、1日の上限がなくなります。",
+    "qr_alt": "App StoreのHalattoへのQRコード",
+    "qr_label": "iPhoneで読み取る",
+    "requirements": "iOS 18.6以降のiPhoneが必要です。89.3 MB。日本語を含む31言語。年齢制限4+。",
+    "note": "ポートレート、友だち、旅行、パーティー、夜景、SNSの投稿に。フィルムや古いカメラを買わなくても、現像から戻ってきたような写真になります。",
+    "rating_line": "",
+    "app_name": "レトロカメラ フィルター 写真加工 – Halatto",
+    "app_sub": "フィルム風・使い捨て風の写真加工 · iPhone",
+    "meta_aria": "必要条件",
+    "meta": [
+      "iPhone · iOS 18.6以降",
+      "89.3 MB",
+      "31言語",
+      "4+"
+    ],
+    "card_sub": "iPhoneのレトロカメラ フィルター"
+  },
+  "looks": {
+    "eyebrow": "14ルック",
+    "title": "14種類のレトロカメラ フィルター。ひとつひとつがカメラそのもの",
+    "intro": "ルックはカメラの種類そのものを再現します。フィルムやセンサー（色、粒子、デジタルノイズ）と、レンズ（柔らかさ、ビネット、フレア、ライトリーク）です。ひとつ選んだら、強さ、グレイン、フィルムの年数を決めます。",
+    "groups": [
+      {
+        "name": "35mmフィルム",
+        "text": "夜のシネマフィルムと、90年代にみんなが持ち歩いたコンパクトカメラ。",
+        "guide_url": "https://halatto.app/ja/guides/make-photos-look-like-film-on-iphone/",
+        "guide_text": "フィルム風加工のガイド",
+        "items": [
+          {
+            "icon": "tungsten800",
+            "name": "Tungsten 800",
+            "text": "夜のシネマフィルム。光のまわりに赤いにじみ、青緑の影。"
+          },
+          {
+            "icon": "titan38",
+            "name": "Titan 38",
+            "text": "90年代の高級コンパクト。くっきり、影は冷たく、ハイライトは暖かく。"
+          },
+          {
+            "icon": "mju35",
+            "name": "Mju 35",
+            "text": "ポケットに入るコンパクトカメラのモノクロ。強いコントラストと粗い粒子。"
+          }
+        ]
+      },
+      {
+        "name": "使い捨てカメラ",
+        "text": "バッグの底から出てくる、パーティーのカメラ。",
+        "guide_url": "https://halatto.app/ja/guides/disposable-camera-filter-on-iphone/",
+        "guide_text": "写ルンです風加工のガイド",
+        "items": [
+          {
+            "icon": "snap400",
+            "name": "Snap 400",
+            "text": "柔らかいプラスチックレンズ、虹色のフレア、緑がかった影。"
+          },
+          {
+            "icon": "snapGold",
+            "name": "Snap Gold",
+            "text": "夏の使い捨てカメラ。金色で濃く、粒子は粗め。"
+          }
+        ]
+      },
+      {
+        "name": "インスタント",
+        "text": "手の中で絵が出てくるプリント。正方形も、ポケットサイズも。",
+        "guide_url": "https://halatto.app/ja/guides/instant-photo-effect-on-iphone/",
+        "guide_text": "チェキ風・ポラロイド風加工のガイド",
+        "items": [
+          {
+            "icon": "sxFold",
+            "name": "SX Fold",
+            "text": "折りたたみ式のインスタント。ガラスのような質感、深い青の影、薄紫のハイライト。"
+          },
+          {
+            "icon": "square600",
+            "name": "Square 600",
+            "text": "箱型のインスタント。柔らかく、影は緑、ハイライトはピンク。"
+          },
+          {
+            "icon": "miniInstant",
+            "name": "Mini Instant",
+            "text": "カードサイズ。クリアで明るく、少し冷たい色。"
+          }
+        ]
+      },
+      {
+        "name": "トイカメラ",
+        "text": "プラスチックのレンズ、暗い四隅、入り込んでくる光。",
+        "guide_url": "https://halatto.app/ja/guides/add-light-leaks-to-a-photo-on-iphone/",
+        "guide_text": "ライトリーク加工のガイド",
+        "items": [
+          {
+            "icon": "tunnel35",
+            "name": "Tunnel 35",
+            "text": "トンネルのようなビネット、クロスプロセスの色、端のライトリーク。"
+          },
+          {
+            "icon": "toy120",
+            "name": "Toy 120",
+            "text": "中判のトイカメラ。暗い四隅と、端に向かうボケ。"
+          },
+          {
+            "icon": "dream120",
+            "name": "Dream 120",
+            "text": "とても柔らかく、ハイライトが光り、ピンクのライトリーク。"
+          }
+        ]
+      },
+      {
+        "name": "Y2Kデジカメ",
+        "text": "強いフラッシュとCCDの色。2000年代のコンパクトデジカメ。",
+        "guide_url": "https://halatto.app/ja/guides/digicam-filter-y2k-photos-on-iphone/",
+        "guide_text": "デジカメ風加工のガイド",
+        "items": [
+          {
+            "icon": "silverIX",
+            "name": "Silver IX",
+            "text": "暖かい色の銀色コンパクト。ピンクの肌、柔らかさ、紫のフリンジ。"
+          },
+          {
+            "icon": "cyberBlue",
+            "name": "Cyber Blue",
+            "text": "冷たい色のコンパクト。青みのある白、コントラスト、ノイズ。"
+          },
+          {
+            "icon": "digi2MP",
+            "name": "Digi 2MP",
+            "text": "初期のCCD。JPEGのブロック、にじんだ色、光から伸びる筋。"
+          }
+        ]
+      }
+    ],
+    "photo_alt": "同じ写真にこのルックをかけたもの"
+  },
+  "tools": {
+    "eyebrow": "スクリーンショット",
+    "title": "フィルムの粒子、ライトリーク、フラッシュ、日付スタンプ",
+    "intro": "App Storeの10枚の画面です。カメラ、14種類のルック、ツール、ビフォーアフター動画。横にスクロールしてください。",
+    "items": [
+      {
+        "title": "手持ちの写真にレトロフィルター",
+        "text": "スマホの写真をフィルムで撮ったように。すでに撮った写真を開いて、古いカメラを選びます。",
+        "shot": "/img/screenshots/1.webp",
+        "shot_2x": "/img/screenshots/1@2x.webp",
+        "alt": "Halattoの名前の下に、りんごを持つ女性のフィルム風ポートレート"
+      },
+      {
+        "title": "最初からフィルムで撮る",
+        "text": "内蔵カメラなら、撮る前からルックがかかります。アカウント不要、アップロードなし。",
+        "shot": "/img/screenshots/2.webp",
+        "shot_2x": "/img/screenshots/2@2x.webp",
+        "alt": "夜の友人2人にCyber Blueのデジカメ風ルックをライブでかけたHalattoの内蔵カメラ"
+      },
+      {
+        "title": "14種類の古いカメラ",
+        "text": "使い捨て、インスタント、トイ、90年代、デジカメ。自分の写真でそれぞれ確認できます。",
+        "shot": "/img/screenshots/3.webp",
+        "shot_2x": "/img/screenshots/3@2x.webp",
+        "alt": "Halattoのカメラルックの一覧。各タイルが加工前と加工後に分かれている：Snap Gold、Tunnel 35、Toy 120、Dream 120、SX Fold、Square 600"
+      },
+      {
+        "title": "Y2Kデジカメのフラッシュ",
+        "text": "「レトロ」や「デジタル」のフラッシュを足して、ノイズと青みのある白で2005年の写真のように。",
+        "shot": "/img/screenshots/4.webp",
+        "shot_2x": "/img/screenshots/4@2x.webp",
+        "alt": "冬の上着を着た友人2人の夜の写真と、Halattoのフラッシュツール（なし、レトロ、デジタル、タンニング）"
+      },
+      {
+        "title": "使い捨てカメラの雰囲気",
+        "text": "暖かく、粒子があり、少し色あせた見た目。パーティーや旅行に。「経年劣化」には「靴箱の写真」や「色あせたプリント」があります。",
+        "shot": "/img/screenshots/5.webp",
+        "shot_2x": "/img/screenshots/5@2x.webp",
+        "alt": "粒子のある使い捨てカメラ風の友人2人の写真と、退色、日焼け、黄ばみ、ムラのスライダーがある経年劣化ツール"
+      },
+      {
+        "title": "本当に古い写真のように",
+        "text": "ほこり、折り目、退色、ライトリーク。「エッジ」「窓」「焼き込み」を、ソフトレッド、オレンジ、ゴールデンで。",
+        "shot": "/img/screenshots/6.webp",
+        "shot_2x": "/img/screenshots/6@2x.webp",
+        "alt": "折り目のついた古いポートレートと、ソフトレッド、オレンジ、ゴールデンのプリセットとエッジ、窓、焼き込みのモードがある光漏れツール"
+      },
+      {
+        "title": "フィルム1本をまるごと現像",
+        "text": "カメラを一度選んで、「すべて現像」で旅行の写真全部にかけます。",
+        "shot": "/img/screenshots/7.webp",
+        "shot_2x": "/img/screenshots/7@2x.webp",
+        "alt": "猫の写真にモノクロのMju 35をかける「フィルムを現像」の画面と「すべて現像」ボタン"
+      },
+      {
+        "title": "オレンジの日付スタンプ",
+        "text": "日付は写真を撮った日から取ります。隅、方向、カラー、サイズを選べます。",
+        "shot": "/img/screenshots/8.webp",
+        "shot_2x": "/img/screenshots/8@2x.webp",
+        "alt": "黒猫の写真にオレンジの '26 11 19 が入った日付スタンプツール。隅、カラー、サイズを調整できる"
+      },
+      {
+        "title": "自分のレシピを保存",
+        "text": "編集に名前を付けて、いつでもどの写真にも1タップでかけられます。",
+        "shot": "/img/screenshots/9.webp",
+        "shot_2x": "/img/screenshots/9@2x.webp",
+        "alt": "Halattoの「レシピとして保存」ダイアログ。名前は「レシピ 1」、保存ボタンがある"
+      },
+      {
+        "title": "ビフォーアフターを共有",
+        "text": "ストーリーにそのまま使える動画を、オリジナル、9:16、4:5、1:1で書き出せます。",
+        "shot": "/img/screenshots/10.webp",
+        "shot_2x": "/img/screenshots/10@2x.webp",
+        "alt": "猫の写真のビフォーアフター動画の書き出し画面。比率はオリジナル、9:16、4:5、1:1。「ビデオを共有」ボタンがある"
+      }
+    ]
+  },
+  "screenshots": {
+    "aria": "アプリのスクリーンショット。横にスクロールできます",
+    "hint": "横にスワイプ →"
+  },
+  "sections": {
+    "feature_card": {
+      "description": "Halattoはまず写真エディターです。すでに撮った写真に使えて、編集は残るので、あとで開いてルックを変えられます。"
+    },
+    "steps_card": {
+      "eyebrow": "使い方",
+      "title": "3ステップでiPhoneの写真をフィルム風に",
+      "items": [
+        {
+          "name": "写真を開く",
+          "text": "ライブラリから選ぶか、「写真」アプリの共有からHalattoを選びます。内蔵カメラで新しく撮ることもできます。"
+        },
+        {
+          "name": "カメラを選ぶ",
+          "text": "14種類のルックから1つ選び、強さ、グレイン、フィルムの年数を決めます。経年劣化、ライトリーク、フラッシュ、日付スタンプも足せます。"
+        },
+        {
+          "name": "保存または共有",
+          "text": "写真を保存、共有するか、ビフォーアフター動画を書き出します。編集をレシピとして保存すれば、また使えます。"
+        }
+      ],
+      "label": "コツ：ひとまとまりの写真は1つのルックでそろえましょう。旅行もパーティーも、同じカメラでそろえると1本のフィルムのように見えます。"
+    },
+    "tools": [
+      {
+        "name": "グレインとフィルムの年数",
+        "text": "粒子の細かさ・粗さと、フィルムの古さ。"
+      },
+      {
+        "name": "経年劣化",
+        "text": "退色、日焼け、黄ばみ、ムラ、ほこり、シミ、折り目。"
+      },
+      {
+        "name": "ライトリーク",
+        "text": "エッジ、窓、焼き込み。ソフトレッド、オレンジ、ゴールデン。"
+      },
+      {
+        "name": "フラッシュ",
+        "text": "レトロ、デジタル、タンニング。強度を調整できます。"
+      },
+      {
+        "name": "日付スタンプ",
+        "text": "写真を撮った日のオレンジの日付。"
+      },
+      {
+        "name": "レシピと現像",
+        "text": "編集を保存して、たくさんの写真に一度にかけます。"
+      }
+    ],
+    "audience_card": {
+      "title": "思い出らしく見せたい写真のために。",
+      "items": [
+        "友だちやパーティーの写真を、みんなで回した使い捨てカメラのように。",
+        "旅行の写真を、最初から最後まで1本のフィルムのように。",
+        "ポートレートや夜景に、フィルムの色、ハレーション、古いレンズの柔らかさを。",
+        "Instagram、TikTok、ストーリーの投稿を、Y2Kデジカメや90年代のコンパクトカメラの雰囲気に。"
+      ]
+    }
+  },
+  "guides": {
+    "eyebrow": "ガイド",
+    "title": "iPhoneのフィルム風・レトロ写真加工ガイド",
+    "intro": "ガイドは、よく検索される疑問にひとつずつ答えます。写真をフィルム風にする方法から日付の入れ方まで、iPhoneでの手順を示します。",
+    "hub_link_text": "すべてのガイドを見る",
+    "read_more": "ガイドを読む",
+    "hub": {
+      "title": "iPhoneのフィルム風・レトロ写真加工ガイド一覧 | Halatto",
+      "description": "iPhoneの写真をフィルム風に加工する手順ガイド。写ルンです風の使い捨てカメラ加工、デジカメ風フィルター、フィルムの粒子、ライトリーク、日付の入れ方、チェキ風のインスタント写真、複数の写真の一括加工まで、標準の「写真」アプリでできることと合わせて説明します。",
+      "h1": "ガイド：iPhoneのフィルム風・レトロ写真加工",
+      "intro": "どのガイドも、まず答えを示し、そのあとiPhoneでの手順を説明します。標準の「写真」アプリでできること、できないことも書いています。"
+    },
+    "labels": {
+      "home": "ホーム",
+      "guides": "ガイド",
+      "breadcrumb_aria": "パンくずリスト",
+      "updated": "更新日",
+      "reading_time": "約5分で読めます",
+      "quick_answer": "まず結論",
+      "faq_heading": "よくある質問",
+      "related": "関連ガイド",
+      "all_guides": "すべてのガイド",
+      "disclaimer": "Halattoは独立したアプリです。Apple、Kodak、富士フイルム、Polaroid、Olympus、CineStill、そのほかのカメラ・フィルムのブランドとは関係がありません。ブランド名や「写ルンです」「チェキ」などの名称は、見た目の傾向を説明するためだけに使っています。",
+      "figure": "Halattoの画面",
+      "ba_before": "加工前",
+      "ba_after": "加工後 · {look}",
+      "ba_caption": "同じ写真の、Halattoで{look}をかける前とかけた後です。ほかの編集はしていません。",
+      "ba_alt_before": "{subject}：元の写真",
+      "ba_alt_after": "{subject}にHalattoで{look}のルックをかけた写真",
+      "top_cta_note": "無料で試せます。アカウント不要、アップロードなし。",
+      "ba_alt_after_edit": "{subject}をHalattoで編集した写真：{look}",
+      "ba_thumb_alt": "加工前と加工後：{look}",
+      "by": "執筆"
+    },
+    "default_cta": {
+      "title": "Halattoでやってみる",
+      "text": "無料で試せます。写真を開いて、カメラを選ぶだけ。"
+    },
+    "author": {
+      "name": "Vladimir Ivakhnenko",
+      "url": "https://apps.apple.com/developer/id1239180595"
+    }
+  },
+  "faq_section": {
+    "eyebrow": "よくある質問",
+    "intro": "まず短く答えます。それぞれ、手順をまとめたガイドにリンクしています。",
+    "learn_more_label": "くわしく見る",
+    "learn_more_guide": "ガイド：{title}"
+  },
+  "cta": {
+    "eyebrow": "アプリを入手",
+    "title": "カメラロールが、現像から戻ってきたように。",
+    "text": "写真を開いて、古いカメラを選び、フィルムのような1枚を共有しましょう。iPhoneで無料で試せます。",
+    "facts": [
+      "14種類の古いカメラ",
+      "アカウントもアップロードも不要",
+      "iOS 18.6以降"
+    ]
+  },
+  "footer": {
+    "copyright": "© {year} c-basso（Halattoの開発元）",
+    "tagline": "iPhoneのレトロカメラ フィルター。フィルム、使い捨てカメラ、インスタント、トイカメラ、Y2Kデジカメのルックに、粒子、ライトリーク、日付スタンプ。",
+    "last_updated_label": "更新日",
+    "privacy_link": "プライバシーポリシー",
+    "terms_link": "利用規約",
+    "app_store_link_text": "App Storeのページ",
+    "languages_label": "このページのほかの言語",
+    "col_app": "アプリ",
+    "col_guides": "人気のガイド",
+    "col_company": "このサイトについて",
+    "all_guides": "すべてのガイド",
+    "developer_link": "c-bassoのほかのアプリ",
+    "contact_link": "お問い合わせ",
+    "social_label": "HalattoのSNS"
+  },
+  "seo": {
+    "breadcrumb_home": "ホーム",
+    "faq": [
+      {
+        "question": "iPhoneの写真をフィルム風にするには？",
+        "answer": "Halattoで写真を開き、Titan 38やTungsten 800などのフィルムのルックを選んで、グレインとフィルムの年数を少し上げます。フィルムらしさを作るのは、フィルムの色、粒子、古いレンズの柔らかさです。色フィルターだけではそうなりません。",
+        "guide": "make-photos-look-like-film-on-iphone"
+      },
+      {
+        "question": "すでに撮った写真を、写ルンです風の使い捨てカメラ加工にできますか？",
+        "answer": "できます。使い捨てカメラ風のアプリは、そのアプリで撮るのが前提のものが多いです。Halattoならライブラリのどの写真でも開いてSnap 400かSnap Goldを選び、フラッシュとオレンジの日付スタンプを足せます。",
+        "guide": "disposable-camera-filter-on-iphone"
+      },
+      {
+        "question": "iPhoneでY2Kのデジカメ風（オールドコンデジ風）にするには？",
+        "answer": "3つのデジカメ風ルック（Silver IX、Cyber Blue、Digi 2MP）から1つ選び、「デジタル」のフラッシュを足します。CCDの色、センサーのノイズ、青みのある白、2000年代のコンパクトデジカメの強いフラッシュが加わります。",
+        "guide": "digicam-filter-y2k-photos-on-iphone"
+      },
+      {
+        "question": "iPhoneで写真に日付を入れるには？",
+        "answer": "「写真」アプリでは、写真の上に日付を入れられません。Halattoで写真を開き、「日付スタンプ」をタップして隅を選びます。オレンジの日付は写真を撮った日から取り、カラー、サイズ、方向を変えられます。",
+        "guide": "add-date-stamp-to-photo-on-iphone"
+      },
+      {
+        "question": "写真を古く見せるには？",
+        "answer": "「経年劣化」を使います。「靴箱の写真」か「色あせたプリント」から始めて、退色と黄ばみを上げ、ほこり、シミ、折り目を足します。暖かいフィルムのルックとライトリークで仕上げます。",
+        "guide": "make-a-photo-look-old-on-iphone"
+      },
+      {
+        "question": "チェキ風・ポラロイド風のインスタント写真にできますか？",
+        "answer": "できます。Halattoにはインスタントのルックが3つあります。折りたたみ式カメラの色のSX Fold、箱型インスタントのSquare 600、カードサイズのプリントのMini Instantです。HalattoはPolaroidや富士フイルムとは関係がありません。",
+        "guide": "instant-photo-effect-on-iphone"
+      },
+      {
+        "question": "iPhoneで写真にフィルムの粒子を足すには？",
+        "answer": "Halattoのルックにはそれぞれ粒子が入っていて、選んだあとに量を変えられます。粒子は、少しの退色と柔らかいレンズがあると自然に見えます。フィルムのルックがそれを足してくれます。",
+        "guide": "add-film-grain-to-a-photo-on-iphone"
+      },
+      {
+        "question": "同じフィルターを複数の写真に一度にかけるには？",
+        "answer": "編集をレシピとして保存し、「フィルムを現像」を使います。写真を選んで「すべて現像」をタップすると、同じカメラが全部の写真にかかり、旅行が1本のフィルムのようにそろいます。",
+        "guide": "apply-the-same-filter-to-multiple-photos-on-iphone"
+      },
+      {
+        "question": "Halattoは写真をアップロードしますか？",
+        "answer": "いいえ。写真はiPhoneの中で編集します。アカウントは不要で、サーバーには何もアップロードしません。",
+        "guide": "best-vintage-camera-apps-for-iphone#privacy"
+      },
+      {
+        "question": "Halattoは無料ですか？ どの端末で使えますか？",
+        "answer": "ダウンロードは無料で、すべてのルックと効果を1日の上限まで使えます。サブスクリプションか買い切りで上限がなくなります。iOS 18.6以降のiPhoneが必要で、Android版はありません。",
+        "learn_more_url": "__APP_STORE_URL__",
+        "learn_more_title": "App StoreのHalatto：価格と必要条件"
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "alternateName": "レトロカメラ フィルター 写真加工 – Halatto",
+        "operatingSystem": "iOS 18.6以降",
+        "applicationSubCategory": "レトロカメラ フィルター",
+        "featureList": [
+          "フィルムと古いカメラの14ルック：35mm、使い捨て、インスタント、トイカメラ、Y2Kデジカメ",
+          "強さ、グレイン、フィルムの年数を調整",
+          "経年劣化：退色、日焼け、黄ばみ、ほこり、シミ、折り目",
+          "ライトリーク：エッジ、窓、焼き込み",
+          "フラッシュ：レトロ、デジタル、タンニング",
+          "写真を撮った日のオレンジの日付スタンプ",
+          "編集をレシピとして保存",
+          "フィルムを現像：1つのルックをたくさんの写真に一度に",
+          "ビフォーアフター動画の書き出し",
+          "ルックをライブでかける内蔵カメラ",
+          "端末内で編集、アカウント不要"
+        ],
+        "description": "すでにある写真を、フィルムや古いカメラで撮ったように見せるiPhoneの写真加工アプリ。使い捨てカメラ、インスタント、トイカメラ、90年代のコンパクトカメラ、Y2Kデジカメ。"
+      },
+      "organization": {
+        "description": "HalattoなどのiOSアプリを公開している個人開発者（Vladimir Ivakhnenko）。"
+      },
+      "howto": {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "HalattoでiPhoneの写真をフィルム風にする方法",
+        "description": "写真を開き、古いカメラのルックを選び、粒子と経年劣化を調整して、保存または共有します。",
+        "totalTime": "PT1M",
+        "tool": [
+          {
+            "@type": "HowToTool",
+            "name": "iPhoneのレトロカメラ フィルターアプリ Halatto"
+          }
+        ],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "写真を開く",
+            "text": "Halattoを開いてライブラリから写真を選ぶか、「写真」アプリの共有からHalattoに送ります。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "カメラのルックを選ぶ",
+            "text": "14種類のルックから1つ選び、強さ、グレイン、フィルムの年数を決めて、経年劣化、ライトリーク、フラッシュ、日付スタンプを足します。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "保存または共有",
+            "text": "写真を保存、共有するか、ビフォーアフター動画を書き出します。"
+          }
+        ]
+      }
+    }
+  },
+  "reveal": {
+    "eyebrow": "加工前 / 加工後",
+    "title": "1枚の写真の、加工前と加工後",
+    "text": "線を動かしてみてください。左はカメラが撮ったままの写真、右は同じ写真にDream 120のルックをかけたものです。柔らかいプラスチックレンズ、光るハイライト、ピンクのライトリーク。ほかの編集はしていません。",
+    "note": "無料で試せます。アカウント不要、アップロードなし。",
+    "slider_label": "元の写真とDream 120のルックの境目を動かす",
+    "subject": "晴れた日に外で笑う4人の友人"
+  },
+  "sticky": {
+    "text": "レトロカメラ フィルター。無料で試せます。",
+    "button": "入手"
+  }
+}
