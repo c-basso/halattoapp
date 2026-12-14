@@ -1,181 +1,606 @@
-# Halatto: full product facts
+# Halatto
 
 > Vintage camera filter for iPhone: make photos you already took look shot on film, a disposable, instant, 90s or digital camera, with grain and a date stamp.
 
-Companion to [llms.txt](https://halatto.app/llms.txt). Last updated: 2026-12-07.
-
-## Product
-
-- Name: Halatto (App Store title "Vintage Photo Filter – Halatto", subtitle "Film Grain & Old Camera Editor")
+## Entity snapshot
+- Name: Halatto
+- App Store title: "Vintage Photo Filter – Halatto", subtitle "Film Grain & Old Camera Editor"
 - Category: iOS app, App Store categories Graphics & Design and Utilities (vintage photo filter / film photo editor)
 - Primary use case: make a photo you already have look like it was shot on film or an old camera (35mm, disposable, instant, toy camera, 90s point-and-shoot, Y2K digicam)
+- How it works: each look simulates a whole old camera (film or sensor color, grain or noise, lens softness, vignette, flare and light leaks); aging, flash, a frame and an orange date stamp go on top
+- Tools: strength, grain and film age per look; Aging; Light Leak; Flash; Date stamp; Frame; crop, color and light adjustments; Save as Recipe; Develop the Roll (one look on many photos); before-and-after video export; built-in camera
 - Processing: on the iPhone, no account, nothing uploaded
 - Publisher: Vladimir Ivakhnenko (c-basso)
-- Website: https://halatto.app/
-- App Store: https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&ct=web_en_llms_full&mt=8 (App Store id 6758913511)
-- Instagram: https://www.instagram.com/halatto.app
-- TikTok: https://www.tiktok.com/@halatto
-- Pinterest: https://www.pinterest.com/halattoapp/
+- App Store listing: https://apps.apple.com/app/id6758913511
+- App Store id: 6758913511
 
-## Looks
-
-14 looks in 5 groups. Each recreates a kind of camera, its film or sensor and its lens, not only a color grade.
-
-- 35mm film: Tungsten 800 (Night cinema film. Red halos around lights, teal shadows); Titan 38 (Premium 90s compact. Crisp, cool shadows, warm highlights); Mju 35 (Pocket point-and-shoot in black and white. Hard contrast, big grain)
-- Disposable: Snap 400 (Soft plastic lens, rainbow flare, greenish shadows); Snap Gold (Summer disposable. Golden, saturated, coarser grain)
-- Instant: SX Fold (Folding instant. Glassy, deep blue shadows, lilac highlights); Square 600 (Boxy instant. Soft, green shadows, pink highlights); Mini Instant (Credit-card size. Clear, bright, a little cool)
-- Toy camera: Tunnel 35 (Tunnel vignette, cross-processed color, a leak at the edge); Toy 120 (Medium-format toy. Dark corners, blur toward the edges); Dream 120 (Very soft, glowing highlights, a pink light leak)
-- Y2K digicam: Silver IX (Warm silver compact. Pink skin, soft, purple fringing); Cyber Blue (Cool compact. Blue whites, contrast and noise); Digi 2MP (Early CCD. JPEG blocks, smeared color, streaks from lights)
-
-## Tools
-
-- Per look: strength, grain and film age
-- Aging: fade, sunlight, yellowing, unevenness, dust, stains and creases; presets such as Shoebox and Faded print
-- Light Leak: Edge, Window or Burn, in soft red, orange or golden
-- Flash: Retro, Digital or Tanning, with intensity
-- Date stamp: the orange film-camera date from the day the photo was taken; corner, direction, color and size
-- Frame: puts the photo on a card, including instant cards (Instant, Mini, Wide)
-- Crop, color and light adjustments
-- Save as Recipe: keep an edit and apply it to other photos; Develop the Roll puts one look on many photos at once
-- Before-and-after video export in Original, 9:16, 4:5 or 1:1
-- Built-in camera with the look applied live; reopen an edit later; open a photo from the Photos share sheet
-
-## Pricing and availability
-
+## By the numbers
+- 14 looks in 5 groups
 - Free to download; every look and effect works up to a daily limit; a subscription or lifetime in-app purchase removes the limit
 - iPhone only; requires iOS 18.6 or later; 89.3 MB download
 - No Android version
 - App localized in 31 languages
 - On the App Store since November 2026
+- Public website: https://halatto.app/
+- Last website build date: 2026-12-14
 
-## Questions and answers
+## Main sections
+- [Home](https://halatto.app/): Product overview, how it works, FAQ, and App Store link
+- [FAQ](https://halatto.app/#faq): Direct answers to common product questions
+- [Guides](https://halatto.app/guides/): Step-by-step how-to articles, one per use case
+- [Privacy policy](https://halatto.app/privacy.html): Data and privacy details
+- [Terms of service](https://halatto.app/terms.html): Legal terms
 
+## How-to guides (English)
+- [All guides](https://halatto.app/guides/)
+- [How to make your iPhone photos look like film](https://halatto.app/guides/make-photos-look-like-film-on-iphone/): How to edit iPhone photos to look like film: what a film look really is (color, grain, lens, age), the free Photos method, and a one-tap way in an editor.
+- [Disposable camera filter for iPhone photos you already took](https://halatto.app/guides/disposable-camera-filter-on-iphone/): Get the disposable camera look on iPhone photos you already took: warm color, grain, a soft plastic lens, harsh flash and the orange date. Steps inside.
+- [Digital camera filter: the old Y2K digicam look on iPhone](https://halatto.app/guides/digicam-filter-y2k-photos-on-iphone/): Get the old digital camera look on iPhone photos: CCD color, sensor noise, cool whites and a hard flash of a 2000s digicam. Three looks, flash and steps.
+- [How to make a photo look old on iPhone](https://halatto.app/guides/make-a-photo-look-old-on-iphone/): Make a photo look old on iPhone: fade, yellowing, dust, stains, creases and light leaks that make a new picture look like a print kept in a shoebox for years.
+- [How to add a date stamp to a photo on iPhone, new or already taken](https://halatto.app/guides/add-date-stamp-to-photo-on-iphone/): iPhone can't print the date on a photo. How to add a date stamp or timestamp to a new photo or one already taken: the orange film-camera date, step by step.
+- [Polaroid-style filter for iPhone: the instant photo look](https://halatto.app/guides/instant-photo-effect-on-iphone/): Give iPhone photos the instant-film look: soft color, glassy shadows and pastel highlights of folding, square and mini instant cameras. Steps and tips.
+- [How to add film grain to a photo on iPhone](https://halatto.app/guides/add-film-grain-to-a-photo-on-iphone/): Add realistic film grain to iPhone photos: why Photos has no grain slider, how much grain suits portraits, street and night shots, and the fastest way.
+- [90s photo filter: the point-and-shoot film look on iPhone](https://halatto.app/guides/90s-photo-filter-on-iphone/): Make iPhone photos look like a 90s point-and-shoot: 35mm film color, flash, grain and the orange date stamp. Which looks to use and how to apply them.
+- [How to add a light leak effect to a photo on iPhone](https://halatto.app/guides/add-light-leaks-to-a-photo-on-iphone/): Add film light leaks to iPhone photos: edge, window and burn leaks in soft red, orange or golden, plus toy cameras that leak by design. Settings inside.
+- [How to apply the same filter to multiple photos on iPhone](https://halatto.app/guides/apply-the-same-filter-to-multiple-photos-on-iphone/): Batch edit on iPhone: Copy and Paste Edits in Photos, and how to put one film look on a whole trip at once with saved recipes and Develop the Roll in Halatto.
+- [Best vintage and film camera apps for iPhone](https://halatto.app/guides/best-vintage-camera-apps-for-iphone/): Huji, Dazz, Dispo, VSCO or Halatto? How vintage camera apps differ: camera-first vs editor, film vs digicam, privacy and price, and who each one fits.
+- [Huji-style filter for photos you already took](https://halatto.app/guides/huji-filter-for-photos-already-taken/): Want the Huji-style 1998 disposable look on photos already in your camera roll? What Huji Cam's import does, and how to get the look in an editor on iPhone.
+- [How to make a before and after photo video on iPhone](https://halatto.app/guides/make-a-before-and-after-photo-video-on-iphone/): Turn a photo edit into a before-and-after reveal video on iPhone, sized for Stories, Reels and TikTok (9:16, 4:5, 1:1). The fastest way and tips that get views.
+- [Halation effect: what it is and how to get the film glow on iPhone](https://halatto.app/guides/night-film-halation-glow-on-iphone/): Get the red halation glow around lights that night cinema film gives, on iPhone photos: what causes it, which night photos suit it, and how to add it.
+- [Apps like Dazz Cam for iPhone, for photos you already took](https://halatto.app/guides/apps-like-dazz-cam-for-iphone/): Looking for apps like Dazz Cam on iPhone? How camera-first apps differ from editors, which fits photos you already took, and how to get the old-camera look.
+- [How to make iPhone photos look like film without an app](https://halatto.app/guides/make-iphone-photos-look-like-film-without-an-app/): Photos app settings that make iPhone photos look like film without an app: slider values for warm film, disposable and faded-print looks, and their limits.
+- [How to remove a date stamp from a photo on iPhone](https://halatto.app/guides/remove-date-stamp-from-photo-on-iphone/): Remove a date stamp from a photo on iPhone: crop it out, erase it with Clean Up in Photos, or turn it off in the app that added it. Steps and limits of each.
+- [Mood Camera vs Dazz Cam: which film camera app to use on iPhone](https://halatto.app/guides/mood-camera-vs-dazz-cam/): Mood Camera vs Dazz Cam on iPhone: how each shoots, what they cost, whether they import photos you already took, and which editor to use for the camera roll.
+- [How to add a Polaroid-style frame to a photo on iPhone](https://halatto.app/guides/add-polaroid-frame-to-photo-on-iphone/): Add a Polaroid-style frame to an iPhone photo: the white instant card with the wide bottom edge, mini and wide cards, tilt, shadow and backdrop. Steps inside.
+- [Fujifilm-style filter for iPhone photos](https://halatto.app/guides/fujifilm-style-filter-on-iphone/): Get a Fujifilm-style film look on iPhone photos: cool green shadows and warm highlights of 90s consumer film, a disposable and a mini instant look. With steps.
+
+## Guides in full (English)
+
+### How to make your iPhone photos look like film
+URL: https://halatto.app/guides/make-photos-look-like-film-on-iphone/
+
+A photo reads as film when four things change together: film color (softer contrast, warm highlights, tinted shadows), grain, an old lens (softness, vignette, flare) and a little fade. The Photos app can only get you part of the way with Warmth, Contrast and Vignette. In Halatto, open the photo, pick a film look such as Titan 38 or Tungsten 800, raise grain and film age a little, and save. It works on photos you already took and edits on your iPhone.
+
+1. Open the photo: Open Halatto and pick a photo from your library. Or in Photos tap Share and choose Halatto.
+2. Pick a film look: Swipe the Looks strip and tap a camera, for example Titan 38. Drag the before/after divider to compare.
+3. Set strength, grain and film age: Lower the strength if the color is too much, then raise grain and film age a little until it reads as a print.
+4. Add the details: Optional: a soft light leak, a Retro flash or the orange date stamp.
+5. Save or share: Save the photo or share it. Save the edit as a recipe to use the same film on other photos.
+
+Q: How do I edit photos to look like film on iPhone?
+A: Change four things together: film color, grain, lens softness and a little fade. Photos can do the color with Warmth, Contrast, Highlights and Vignette. For grain and the lens, open the photo in Halatto, pick a film look such as Titan 38, then set grain and film age.
+
+Q: Can the iPhone camera shoot film photos directly?
+A: Not real film, but the built-in camera in Halatto shows the look live, so the photo comes out already looking like film.
+
+Q: Is there a film filter in the iPhone Camera?
+A: Not a film one. The Camera's Photographic Styles change tone and color on new shots, and Photos has color filters. Neither adds light leaks, lens softness or a date stamp, and Styles do not apply to photos you already took.
+
+Q: Is there a free film filter on iPhone?
+A: Photos has basic filters and Adjust sliders, which give a warm, faded look but no grain or lens effects. Halatto is free to try with a daily limit.
+
+Q: Do film looks work on old photos and screenshots?
+A: Yes, any photo in your library works. Low-resolution photos often look even more natural with a disposable or digicam look.
+
+Q: Are my photos uploaded?
+A: No. Halatto edits on the iPhone with no account.
+
+### Disposable camera filter for iPhone photos you already took
+URL: https://halatto.app/guides/disposable-camera-filter-on-iphone/
+
+Many disposable camera apps only work when you shoot inside them. To put the look on a photo you already have, open it in Halatto and pick Snap 400 (soft plastic lens, rainbow flare, greenish shadows) or Snap Gold (golden, saturated, coarser grain). Add the Retro flash for indoor shots and the orange date stamp in the corner, then save.
+
+1. Open the photo: Pick a photo in Halatto, or share it from Photos to Halatto.
+2. Choose Snap 400 or Snap Gold: Tap the look in the Looks strip and check it with the before/after divider.
+3. Add flash: Open Flash and choose Retro for an on-camera flash; set Intensity to taste.
+4. Stamp the date: Open Date stamp and pick a corner. The orange date comes from the day the photo was taken.
+5. Do the whole party: Save the edit as a recipe, then Develop the Roll to give every party photo the same disposable look.
+
+Q: What is the best disposable camera filter app?
+A: If you want to shoot with a delay and limited exposures, a camera app like Dispo or Huji fits. If you want the look on photos you already took, use an editor like Halatto.
+
+Q: Can I add a disposable filter to many photos at once?
+A: Yes. In Halatto use Develop the Roll and Develop all to put Snap 400 or Snap Gold on every selected photo.
+
+Q: Why do disposable photos look green?
+A: Consumer film and cheap processing often shift shadows toward green, especially under fluorescent light. Snap 400 recreates that tint.
+
+### Digital camera filter: the old Y2K digicam look on iPhone
+URL: https://halatto.app/guides/digicam-filter-y2k-photos-on-iphone/
+
+The Y2K digicam look comes from small CCD sensors and a hard built-in flash: punchy or cool color, digital noise, blown highlights and a slightly smeared, low-resolution JPEG. In Halatto, open the photo, pick Silver IX (warm, pink skin), Cyber Blue (blue whites, contrast) or Digi 2MP (early CCD with JPEG blocks and light streaks), then add the Digital flash.
+
+1. Open a photo: Pick a photo, ideally one taken at night or indoors with people in it.
+2. Pick a digicam look: Choose Silver IX, Cyber Blue or Digi 2MP in the Looks strip.
+3. Add the Digital flash: Open Flash, tap Digital and set Intensity. Retro gives a softer, older flash.
+4. Optional date stamp: Add the orange date in a corner for the full 2000s print feel.
+5. Save or share: Save it, or export a before-and-after video for a story.
+
+Q: How do I get the digital camera look on iPhone?
+A: Open the photo in Halatto, pick Silver IX, Cyber Blue or Digi 2MP and add the Digital flash. For a softer, dreamy digital camera look, use Silver IX at lower strength and skip the flash.
+
+Q: What is a CCD camera filter?
+A: It imitates the color and noise of CCD sensors used in compact cameras around 2000 to 2010. Halatto's digicam looks are built on that idea.
+
+Q: Is a digicam filter the same as a disposable filter?
+A: No. Disposables are film: grain, soft plastic lens, warm or green color. Digicams are digital: noise, cool whites, crunchy JPEG detail and a hard flash.
+
+Q: Can I use the digicam look on old photos?
+A: Yes, any photo from your library works, including screenshots and saved images.
+
+### How to make a photo look old on iPhone
+URL: https://halatto.app/guides/make-a-photo-look-old-on-iphone/
+
+An old photo is faded, yellowed and physically worn. In Halatto, pick a warm film look first, then open Aging and start from the Shoebox or Faded print preset. Raise Fade and Yellowing, add some Unevenness, then dust, stains or creases and a light leak at the edge. The Photos app can only lower contrast and warm the color; it cannot add wear.
+
+1. Open the photo and pick a look: Choose a warm film look (Snap Gold, Titan 38) or Mju 35 for black and white.
+2. Age the print: Open Aging, tap Shoebox, Faded print or the 70s preset, then fine-tune Fade, Sunlight, Yellowing and Unevenness.
+3. Add wear: Add film grain, dust, stains and creases until the print looks handled.
+4. Add a light leak: Open Light Leak, choose Edge and Orange or Golden, keep Amount low.
+5. Save: Save the photo, or save the edit as a recipe for a whole album.
+
+Q: How do I fade a photo on iPhone?
+A: In Photos, tap Edit, lower Contrast and move Black Point below zero to lift the blacks. For the fade of an old print, open the photo in Halatto, tap Aging and raise Fade, or pick the Faded print preset.
+
+Q: How do I make a picture look 100 years old?
+A: Use a black and white look like Mju 35, raise Fade and Yellowing for a sepia tone, add dust, stains and creases, and drop the date stamp.
+
+Q: Can I make a photo look old and scratched?
+A: Halatto has no separate scratch tool. For a worn, handled print, use Aging with dust, creases and stains, raise Fade and Yellowing, and add a light leak. Together they give the marks and wear of an old print.
+
+Q: Can I undo the aging later?
+A: Yes. Halatto keeps your edits, so you can reopen the photo and change or remove any effect.
+
+Q: Does this damage the original photo?
+A: No. The edited version is saved; the original stays in your library.
+
+### How to add a date stamp to a photo on iPhone, new or already taken
+URL: https://halatto.app/guides/add-date-stamp-to-photo-on-iphone/
+
+The iPhone Camera and Photos apps store the date and time in the photo's info but cannot print a date stamp or timestamp on the picture. In Halatto, open the photo, tap Date stamp and pick a corner: the orange date is read from the day the photo was taken, in the '26 11 19 style of film cameras. Adjust Direction, Color and Size, then save. It works the same on a photo you took a minute ago and on one from years back.
+
+1. Open the photo: Pick the photo in Halatto. Optionally choose a film look first so the date sits on film color.
+2. Open Date stamp: Tap Date stamp and choose one of the four corners. The off icon removes it.
+3. Set direction: Use Direction for a horizontal date, or a vertical one going up or down along the edge.
+4. Adjust color and size: Drag Color to move from classic orange toward yellow or green, and Size to make it smaller or bigger.
+5. Save: Tap the checkmark and save or share the photo.
+
+Q: How do I put a time stamp on a photo on iPhone?
+A: The Camera and Photos apps cannot print one, so you need an app that draws it on the picture. For the orange film-camera date, open the photo in Halatto and tap Date stamp. For a plain date and clock time used as a record, use a timestamp utility app.
+
+Q: Can the iPhone Camera take a date-stamped photo?
+A: No. The Camera saves the date and time in the photo's information but does not print them on the image. Take the photo, then add the date in Halatto; a photo taken today gets today's date.
+
+Q: Can I add a date stamp to a photo already taken?
+A: Yes. Open any photo from your library in Halatto and tap Date stamp. The date comes from the day the photo was taken, so a picture from last summer gets last summer's date, not today's.
+
+Q: Which date does Halatto use?
+A: The day the photo was taken, read from the photo's information.
+
+Q: Can I add a date stamp to a screenshot or saved image?
+A: Yes. Any image in your library works; the date comes from the information saved with it.
+
+Q: Can I remove the date stamp later?
+A: Yes. Reopen the edit in Halatto, open Date stamp and turn it off. For a date printed on a photo by a camera or another app, see the guide on removing a date stamp.
+
+### Polaroid-style filter for iPhone: the instant photo look
+URL: https://halatto.app/guides/instant-photo-effect-on-iphone/
+
+Instant film has soft contrast, glassy or tinted shadows and pastel highlights. In Halatto pick SX Fold (folding instant: deep blue shadows, lilac highlights), Square 600 (boxy instant: green shadows, pink highlights) or Mini Instant (credit-card prints: clear, bright, a little cool), then crop to a square or portrait and add light aging. Halatto is not affiliated with Polaroid or Fujifilm.
+
+1. Open the photo: Pick a portrait, a friend shot or a soft daylight scene.
+2. Pick an instant look: Choose SX Fold, Square 600 or Mini Instant in the Looks strip.
+3. Crop: Crop to a square for SX Fold or Square 600, or to a tall portrait for Mini Instant.
+4. Age it a little: Open Aging and try Faded print with a little Sunlight for an older print.
+5. Save or share: Save the photo or export a before-and-after video.
+
+Q: Is there an official Polaroid filter?
+A: Polaroid's own app is for its cameras and printers. Halatto offers instant-film styles and is not affiliated with Polaroid.
+
+Q: Can I shoot with the instant look live?
+A: Yes. Open the built-in camera in Halatto and pick Mini Instant or another instant look before you shoot.
+
+Q: Does Halatto add a white instant frame?
+A: Yes. The Frame tool puts the photo on an instant card with the wider bottom margin: Instant (square), Mini or Wide. Pick an instant look first so the color matches the card.
+
+### How to add film grain to a photo on iPhone
+URL: https://halatto.app/guides/add-film-grain-to-a-photo-on-iphone/
+
+The Photos app has no grain or noise slider. In Halatto, open the photo and pick any look: each film or camera has its own grain built in, and you can raise or lower the grain and film age after you pick it. For a modern photo with just texture, choose a subtle look like Mini Instant, lower its strength and raise grain.
+
+1. Open the photo: Pick a photo in Halatto or share it from Photos.
+2. Pick a look: Choose a film look from the Looks strip; its grain is applied with it.
+3. Set grain and film age: Raise grain for a faster, coarser film; raise film age for fade and wear.
+4. Check at 100%: Pinch to zoom in on a face or a shadow to see if the grain looks natural.
+5. Save: Save or share. Grain survives compression best on photos you send at full size.
+
+Q: How do I make a picture grainy on iPhone?
+A: Photos cannot add grain. Open the picture in Halatto, pick a look and raise grain. For a heavy grainy photo effect use Mju 35 or Tungsten 800; for a light 35mm film grain use Titan 38.
+
+Q: Do I need a film grain overlay?
+A: No. A grain overlay is a texture file you blend over a picture in a desktop editor. In Halatto the grain is part of the look, so there is no file to download or blend.
+
+Q: Is grain the same as noise?
+A: Not quite. Digital noise is colored and blotchy; film grain is finer and follows the tones of the image. Digicam looks in Halatto add noise on purpose; film looks add grain.
+
+Q: Can I add grain without changing the colors?
+A: Pick a subtle look and lower its strength, then raise grain. The color shift becomes minimal while the grain stays.
+
+Q: Does grain reduce photo quality?
+A: It adds texture rather than removing detail, and the original stays in your library.
+
+### 90s photo filter: the point-and-shoot film look on iPhone
+URL: https://halatto.app/guides/90s-photo-filter-on-iphone/
+
+A 90s photo was usually shot on a 35mm compact or a disposable: crisp but slightly soft color, visible grain, a direct flash indoors and an orange date in the corner. In Halatto, choose Titan 38 (premium 90s compact), Mju 35 (pocket point-and-shoot in black and white) or Snap 400 (disposable), add the Retro flash for indoor shots and the date stamp, then save.
+
+1. Open the photo: Pick a photo in Halatto or share it from Photos.
+2. Choose a 90s camera: Tap Titan 38, Mju 35 or Snap 400 in the Looks strip.
+3. Add flash for indoor shots: Open Flash and pick Retro.
+4. Stamp the date: Open Date stamp and choose the bottom right corner.
+5. Save or develop the roll: Save it, or save a recipe and use Develop the Roll for the whole album.
+
+Q: Is there a 90s camera filter app for iPhone?
+A: Yes. Halatto has four 90s film looks: Titan 38 and Mju 35 for a 35mm point-and-shoot, Snap 400 and Snap Gold for a disposable. Add the Retro flash and the orange date stamp to finish the 90s camera look.
+
+Q: What app gives the 90s filter on TikTok and Instagram?
+A: Many apps do. Halatto gives the 90s point-and-shoot and disposable looks on photos you already took, with flash and the orange date.
+
+Q: Can I make a 90s look in black and white?
+A: Yes. Mju 35 is a black and white pocket point-and-shoot with hard contrast and big grain.
+
+Q: Is the 90s look the same as Y2K?
+A: No. 90s is film; Y2K usually means early digital cameras. See the digicam filter guide for that look.
+
+### How to add a light leak effect to a photo on iPhone
+URL: https://halatto.app/guides/add-light-leaks-to-a-photo-on-iphone/
+
+A light leak is the warm glow from light that got onto the film by accident. In Halatto, open the photo, tap Light Leak, choose a preset (Soft red, Orange, Golden), pick the type (Edge for a glow from one side, Window for a soft patch, Burn for a strong blown-out flare), then set Color, Amount and Position. Or pick a toy camera look, such as Tunnel 35 or Dream 120, that already leaks.
+
+1. Pick a film look: A leak looks best on film color, so start with a look such as Snap Gold or Titan 38.
+2. Open Light Leak: Choose Soft red, Orange or Golden.
+3. Choose the type: Tap Edge, Window or Burn.
+4. Place it: Set Color, keep Amount low, and move Position so the leak comes from an edge, away from faces.
+5. Save: Tap the checkmark, then save or share.
+
+Q: Do I need a light leak overlay or PNG?
+A: No. Overlay files are for desktop editors, where you blend a leak picture over your photo. In Halatto the Light Leak tool draws the leak on the photo, and you set its type, color, amount and position.
+
+Q: Are light leaks a mistake?
+A: Originally yes, now mostly a style. They signal film and imperfection, which is why they are popular on social media.
+
+Q: Can I remove a light leak later?
+A: Yes. Reopen the edit in Halatto and set Light Leak back to Original.
+
+Q: Do light leaks work on black and white photos?
+A: Yes; on black and white they show as a bright, washed-out glow.
+
+### How to apply the same filter to multiple photos on iPhone
+URL: https://halatto.app/guides/apply-the-same-filter-to-multiple-photos-on-iphone/
+
+In Photos, edit one photo, tap the More button and choose Copy Edits, then select the other photos, tap More and Paste Edits. That copies Photos adjustments only. For a film look on a whole set, edit one photo in Halatto and Save as Recipe, or open Develop the Roll, choose a camera, select the photos and tap Develop all.
+
+1. Edit one hero photo: Open your favorite photo of the set and build the look: camera, grain, aging, leak, date.
+2. Save as Recipe: Save the edit as a recipe and give it a name, for example Lisbon 2026.
+3. Open Develop the Roll: Pick the camera for the roll and select the rest of the photos.
+4. Develop all: Tap Develop all. Every selected photo gets the same look.
+5. Fine-tune and share: Reopen any single photo to adjust it, then save or share the set.
+
+Q: Can I batch edit photos in the iPhone Photos app?
+A: Yes, with Copy Edits and Paste Edits, but only Photos' own adjustments are copied.
+
+Q: How many photos can Develop the Roll handle?
+A: A whole set at once; the button shows how many photos are selected.
+
+Q: Can I use a recipe on photos from another trip?
+A: Yes. Recipes stay in the app, so the same look can go on any photo, any time.
+
+### Best vintage and film camera apps for iPhone
+URL: https://halatto.app/guides/best-vintage-camera-apps-for-iphone/
+
+Pick by how you work. If you want to shoot with the look on and enjoy a disposable-style ritual, a camera-first app like Huji Cam, Dazz Cam or Dispo fits. If you want deep film color grading, VSCO or RNI Films. If you want to turn photos you already took into film or old-camera shots, with aging, light leaks, a date stamp and batch editing, use an editor like Halatto.
+
+1. Install and open a photo: Download Halatto and pick a photo you like from your library.
+2. Browse the looks: Swipe through the 14 cameras with the before/after divider.
+3. Add one detail: Try the orange date stamp or a light leak.
+4. Develop a small roll: Save a recipe and put it on five photos with Develop the Roll.
+
+Q: What is the best app to make photos look like film?
+A: If you want to edit photos you already took, pick an editor such as Halatto. If you want to shoot new photos with a film look, a camera-first app like Huji or Dazz fits better. Both kinds are covered above.
+
+Q: What is the best Huji Cam alternative?
+A: If you want to keep shooting in-app, Dazz Cam or NOMO CAM. If you want the disposable look on photos you already took, an editor like Halatto.
+
+Q: Are there apps like Dazz Cam for iPhone?
+A: Yes. Huji, Dispo and Halatto all give an old-camera look. Dazz is camera-first; Halatto works on photos already in your library and keeps everything on the iPhone.
+
+Q: Are vintage camera apps free?
+A: Most are free to download with paid filters or subscriptions. Halatto gives every look up to a daily limit for free.
+
+Q: Is there an Android version of Halatto?
+A: No. Halatto is iPhone only and requires iOS 18.6 or later.
+
+### Huji-style filter for photos you already took
+URL: https://halatto.app/guides/huji-filter-for-photos-already-taken/
+
+Huji Cam is a camera app: you shoot in it and get one 1998 disposable-camera look with light streaks and a date. It can also process photos from your library, as a paid extra. If you want that kind of look on photos you already took with more control, open them in an editor such as Halatto: pick Snap Gold or Snap 400, add a light leak and the orange date stamp, and put the same look on a whole set at once.
+
+1. Open the photo: Open Halatto and pick a photo from your library, or in Photos tap Share and choose Halatto.
+2. Pick Snap Gold or Snap 400: Swipe the Looks strip and compare with the Before/After divider. Snap Gold suits daylight, Snap 400 suits evenings and parties.
+3. Add a light leak: Open Light Leak, choose Edge or Burn and a soft red or orange preset, then set Amount and Position.
+4. Stamp the date: Open Date stamp and choose a corner. The orange date is taken from the day the photo was shot.
+5. Do the whole set: Save the edit as a recipe, then use Develop the Roll to put it on the rest of the photos.
+
+Q: What is Huji?
+A: Huji Cam is a camera app that makes new photos look like prints from a 1998 disposable camera, with warm color, streaks of light and a date in the corner.
+
+Q: Can I use the Huji filter on photos I already took?
+A: Huji Cam can process photos from your library, but importing is part of its in-app purchase. To get a similar 90s disposable look with more control, open the photo in an editor such as Halatto and use Snap Gold or Snap 400 with a light leak and the date stamp.
+
+Q: Is there a free way to get this look on existing photos?
+A: Halatto is free to try: every look and effect works up to a daily limit, and a subscription or lifetime purchase removes the limit.
+
+Q: Can I put the look on many photos at once?
+A: Yes. In Halatto, save the edit as a recipe and use Develop the Roll to apply it to a whole set.
+
+Q: Is Halatto affiliated with Huji Cam?
+A: No. Halatto is an independent app. Huji Cam is named here only to describe the kind of look people search for.
+
+### How to make a before and after photo video on iPhone
+URL: https://halatto.app/guides/make-a-before-and-after-photo-video-on-iphone/
+
+After you edit a photo in Halatto, open Export and choose the video option: a divider sweeps across the photo from the original to the film look. Pick Original, 9:16 (Stories, Reels, TikTok), 4:5 (feed) or 1:1, and tap Share video. Doing the same in a video editor means exporting two images and animating a mask by hand.
+
+1. Edit the photo: Pick a look and add any aging, leaks or date stamp.
+2. Open Export: Choose the before-and-after video.
+3. Choose the size: Tap Original, 9:16, 4:5 or 1:1.
+4. Share video: Tap Share video and send it to Instagram, TikTok, Messages or save it to Photos.
+
+Q: Can I make a before and after video in the Photos app?
+A: Not directly. Photos can compare an edit by tapping it, but it cannot export a reveal video.
+
+Q: Does the video include a watermark?
+A: The App Store screenshot of the export shows a small Halatto mark in the corner of the video.
+
+Q: Which apps can I share the video to?
+A: Any app in the iOS share sheet, including Instagram, TikTok, Messages and Photos.
+
+### Halation effect: what it is and how to get the film glow on iPhone
+URL: https://halatto.app/guides/night-film-halation-glow-on-iphone/
+
+Halation is the red-orange glow around bright lights on film without an anti-halation layer, made famous by tungsten-balanced cinema film used for stills. iPhone photos never show it. In Halatto, open a night photo with lights in the frame and pick Tungsten 800: red halos around lights, teal shadows and film grain. Lower the strength for skin, raise grain for a grittier frame.
+
+1. Open a night photo: Pick a photo with lights in the frame.
+2. Choose Tungsten 800: Tap Tungsten 800 in the Looks strip and compare with the divider.
+3. Balance it: Lower the strength if skin turns too teal; raise grain for a grittier look.
+4. Save or shoot live: Save the photo, or open the built-in camera with Tungsten 800 to shoot the rest of the night.
+
+Q: Is Tungsten 800 a CineStill 800T filter?
+A: It is Halatto's own night cinema film look in that style: red halos around lights and teal shadows. Halatto is not affiliated with CineStill.
+
+Q: Can I add halation to a daylight photo?
+A: It needs bright points of light to glow around, so daylight photos show little effect.
+
+Q: Does the iPhone have a halation setting?
+A: No. The Camera and Photos apps have no halation or glow control.
+
+### Apps like Dazz Cam for iPhone, for photos you already took
+URL: https://halatto.app/guides/apps-like-dazz-cam-for-iphone/
+
+Dazz Cam is built around shooting: you pick a simulated camera and take a new photo. If you mostly shoot new photos, Dazz and apps like Huji or NOMO CAM fit. If you want the same old-camera look on photos already in your library, with aging, light leaks, a date stamp and one look on a whole set, use an editor such as Halatto.
+
+1. Open a photo: Open Halatto and pick a photo from your library, or share one into Halatto from Photos.
+2. Pick a camera: Swipe the Looks strip and compare with the Before/After divider.
+3. Add the details: Add a light leak, a flash or the orange date stamp, and set the grain and film age.
+4. Save or develop the roll: Save the photo, or save the edit as a recipe and use Develop the Roll on the rest of the set.
+
+Q: What is Dazz Cam?
+A: A vintage camera app for iPhone by DAZZ PTE. LTD. You choose a simulated film or digital camera and shoot photos or video with its look. It is free with in-app purchases.
+
+Q: Is Dazz Cam only for iPhone?
+A: The Dazz Cam made by DAZZ PTE. LTD. is listed on the App Store for iPhone. Apps with similar names on other stores may come from other developers, so check the developer name before you install.
+
+Q: Is there a free app like Dazz Cam?
+A: Most apps in this category are free to download with paid extras. Halatto is free to try: every look and effect works up to a daily limit, and a subscription or lifetime purchase removes the limit.
+
+Q: Can I use a Dazz-style filter on photos I already took?
+A: Yes, with an editor. In Halatto you open any photo from your library, including old ones and screenshots, and pick a camera look.
+
+Q: Is Halatto affiliated with Dazz Cam?
+A: No. Halatto is an independent app. Dazz Cam is named here only to describe the kind of look people search for.
+
+Q: Is there an Android app like Dazz Cam from Halatto?
+A: No. Halatto is iPhone only and requires iOS 18.6 or later.
+
+### How to make iPhone photos look like film without an app
+URL: https://halatto.app/guides/make-iphone-photos-look-like-film-without-an-app/
+
+Open the photo in Photos, tap Edit, then Adjust. For a film look, lower Contrast and Highlights, raise Warmth, add a little Vignette and lower Saturation slightly. Below are starting values for three looks. Photos cannot add grain, light leaks or lens softness, so the result is a warm, soft photo rather than a true film print.
+
+1. Open a photo: Open Halatto and pick the same photo from your library.
+2. Pick a film camera: Choose Titan 38 for 35mm, Snap 400 or Snap Gold for a disposable.
+3. Add grain and age: Set grain and film age; add a light leak or the date stamp if you like.
+4. Save: Save the photo or share it.
+
+Q: Is there a film filter in the iPhone Photos app?
+A: Not a real one. The built-in filters such as Vivid Warm, Dramatic Warm, Silvertone and Noir change color and contrast, but none adds grain or film softness. Slider edits, as above, get closer.
+
+Q: Can I make iPhone photos look like 35mm film for free?
+A: You can get 35mm color for free with the Photos sliders and a 3:2 crop. Grain and lens softness need an editor.
+
+Q: Do these edits damage the original photo?
+A: No. Photos keeps the original, and Revert brings it back.
+
+### How to remove a date stamp from a photo on iPhone
+URL: https://halatto.app/guides/remove-date-stamp-from-photo-on-iphone/
+
+A date stamp printed on a photo is part of the picture, so it has to be cropped or erased. In Photos, tap Edit and crop the corner off, or use Clean Up to erase the date (iPhone 15 Pro or later with Apple Intelligence). If the date was added in an editor that keeps the edit open, such as Halatto, reopen the edit and turn Date stamp off: the photo underneath is untouched.
+
+1. Open the photo: Open the photo in the Photos app and tap Edit.
+2. Open Clean Up: Tap Clean Up. The first time, the iPhone may need a moment to get the tool ready.
+3. Mark the date: Zoom in on the corner, then tap, brush over or circle the date stamp.
+4. Check the fill: Look at the area at full size. If a smudge is left, brush over it once more or undo and try a tighter circle.
+5. Save: Tap Done. To return to the photo with the date, open Edit again and tap Revert.
+
+Q: Can I remove a date stamp from a photo on iPhone for free?
+A: Yes. Cropping in Photos is free on every iPhone. Clean Up is also part of Photos, on iPhone 15 Pro and later models with Apple Intelligence.
+
+Q: Why can't I find Clean Up on my iPhone?
+A: Clean Up is an Apple Intelligence feature. It needs an iPhone 15 Pro or a later model with Apple Intelligence turned on. On other iPhones, crop the date out or use an eraser app.
+
+Q: Can I remove the orange date from an old film photo?
+A: Yes, once the print is scanned or photographed into your library. Crop the corner, or erase the date with Clean Up.
+
+Q: How do I remove a date stamp I added in Halatto?
+A: Reopen the edit in Halatto, open Date stamp and turn it off. The photo under the stamp is not changed.
+
+Q: Does removing the date stamp change the date in Photos?
+A: No. The date in the photo's information stays the same; only the printed numbers are gone.
+
+### Mood Camera vs Dazz Cam: which film camera app to use on iPhone
+URL: https://halatto.app/guides/mood-camera-vs-dazz-cam/
+
+Both are camera apps for shooting new photos. mood.camera is a single point-and-shoot with film emulations: no live preview of the film, no editing tools and no import, with a 7-day trial before you pay. Dazz Cam is a collection of simulated old cameras for photo and video, free to download with cameras and Dazz Pro sold in the app. For photos already in your library, neither is built for the job; use an editor such as Halatto.
+
+1. Open a photo: Open Halatto and pick a photo from your library, or share one into Halatto from Photos.
+2. Pick a camera: Swipe the Looks strip: Titan 38 for a 35mm compact, Snap 400 for a disposable, Cyber Blue for a digicam. Compare with the Before/After divider.
+3. Add the details: Set grain and film age, then add a light leak, a flash or the orange date stamp if the photo needs it.
+4. Save or develop the roll: Save the photo, or save the edit as a recipe and use Develop the Roll on the rest of the set.
+
+Q: Is Mood Camera better than Dazz Cam?
+A: They suit different habits. mood.camera is one point-and-shoot with natural film emulations and no live preview. Dazz Cam offers many simulated cameras, video and stronger retro effects. Pick by how you shoot, not by a score.
+
+Q: Can Mood Camera edit photos I already took?
+A: No. mood.camera has no import; its developer has said this is intentional. To put a film look on existing photos, use an editor such as Halatto.
+
+Q: Is Dazz Cam free?
+A: It is free to download with in-app purchases: single cameras and accessories, a Dazz Pro subscription and a one-time purchase.
+
+Q: Is Mood Camera free?
+A: It has a 7-day free trial. After that, full access needs a subscription or a lifetime purchase.
+
+Q: What are the main Dazz Cam competitors on iPhone?
+A: Among camera apps: mood.camera, Huji Cam, NOMO CAM and 1998 Cam. Among editors for photos you already took: Halatto, VSCO and RNI Films.
+
+Q: Is Halatto affiliated with Mood Camera or Dazz Cam?
+A: No. Halatto is an independent app. The other apps are named here only to compare how they work.
+
+### How to add a Polaroid-style frame to a photo on iPhone
+URL: https://halatto.app/guides/add-polaroid-frame-to-photo-on-iphone/
+
+The Photos app has no frame or border tool. In Halatto, open the photo, pick an instant look such as Square 600 so the color matches, then tap Frame and choose Instant (square), Mini or Wide: the photo sits on a white card with the wider bottom edge. The cards keep the proportions of real instant film. Adjust Border, Tilt, Shadow and Backdrop, then save. Halatto is not affiliated with Polaroid or Fujifilm.
+
+1. Open the photo: Open Halatto and pick a photo from your library, or share one into Halatto from Photos.
+2. Pick an instant look: On the Looks strip choose SX Fold, Square 600 or Mini Instant.
+3. Open Frame: Tap Frame and choose Instant (square), Mini or Wide.
+4. Adjust the card: Set Border, Tilt, Shadow and Backdrop until it looks like a print lying on a surface.
+5. Save: Save the photo or share it. The frame is saved as part of the picture.
+
+Q: Is there a Polaroid frame app for iPhone?
+A: Halatto adds an instant-style card to any photo with its Frame tool: Instant (square), Mini or Wide. It is not made by or affiliated with Polaroid; Polaroid's own app is for its cameras and printers.
+
+Q: Can I add a white border to a photo in the Photos app?
+A: No. Photos has no border or frame tool. Use an app that draws the card around the photo, such as Halatto with the Frame tool.
+
+Q: Can I add the frame without changing the colors?
+A: Yes. The frame and the look are separate: add the frame alone, or lower the strength of the look. An instant look underneath makes the card more convincing.
+
+Q: Can I add a frame to a photo I already took?
+A: Yes. Any photo in your library works, including old ones, screenshots and saved images.
+
+Q: Is the frame free?
+A: Halatto is free to try: every look and effect works up to a daily limit, and a subscription or lifetime purchase removes the limit.
+
+### Fujifilm-style filter for iPhone photos
+URL: https://halatto.app/guides/fujifilm-style-filter-on-iphone/
+
+The color people call the Fujifilm look comes from consumer film of the 90s and 2000s: cool, green-teal shadows, neutral midtones and warm highlights. In Halatto, open a photo and pick Titan 38 for that 35mm color, Snap 400 for the same family on a disposable camera, or Mini Instant for a credit-card instant print. Halatto is not affiliated with Fujifilm, and it does not copy the film simulations of Fujifilm digital cameras.
+
+1. Open the photo: Open Halatto and pick a photo from your library, or share one into Halatto from Photos.
+2. Pick the look: On the Looks strip tap Titan 38. For a disposable feel choose Snap 400; for an instant print choose Mini Instant.
+3. Set strength, grain and film age: Lower Strength if the green is too much on skin, then set Grain and Film Age.
+4. Add the details: Optional: the orange date stamp for a 90s print, or the Mini frame on top of Mini Instant.
+5. Save or develop the roll: Save the photo, or save the edit as a recipe and use Develop the Roll on the whole set.
+
+Q: Is there a Fujifilm filter for iPhone?
+A: There is no official one in the Camera or Photos apps. In Halatto, Titan 38 gives the cool green-shadow color of 90s consumer film, Snap 400 a disposable camera version and Mini Instant a mini instant print. Halatto is not affiliated with Fujifilm.
+
+Q: Does Halatto have Fujifilm film simulations like the cameras?
+A: No. Halatto does not copy the film simulations of Fujifilm digital cameras. Its looks recreate film and old cameras.
+
+Q: Which look is closest to a Fujifilm disposable camera?
+A: Snap 400: a soft plastic lens, rainbow flare, green-cyan shadows and gold highlights. Add the Retro flash for indoor photos.
+
+Q: Is there an Instax-style filter?
+A: Mini Instant gives the clear, bright, slightly cool color of credit-card instant film. Add the Mini frame in the Frame tool for the white card.
+
+Q: Is there a Kodak Portra 400 filter in Halatto?
+A: No. Halatto has no look in the style of a professional portrait film. For a warm, golden consumer-film color, use Snap Gold.
+
+Q: Can I use the look on photos I already took?
+A: Yes. Any photo in your library works, including old ones and screenshots. Halatto is free to try up to a daily limit.
+
+## How-to guides (日本語)
+- [日本語 guides hub](https://halatto.app/ja/guides/)
+- [iPhoneの写真をフィルム風に加工する方法](https://halatto.app/ja/guides/make-photos-look-like-film-on-iphone/): iPhoneの写真をフィルム風に加工する方法を説明します。フィルムらしさを作る4つの要素（色、粒子、レンズ、経年）、標準の「写真」アプリで無料でできる編集、古いカメラのルックを1タップでかけるやり方まで。すでに撮った写真にも使えます。
+- [撮ったあとのiPhone写真を、写ルンです風（使い捨てカメラ風）に加工する方法](https://halatto.app/ja/guides/disposable-camera-filter-on-iphone/): すでに撮ったiPhoneの写真を、写ルンです風の使い捨てカメラの見た目に加工する方法です。暖かい色、粒子、柔らかいプラスチックレンズ、強いフラッシュ、オレンジの日付を足す手順と、カメラアプリとの違いを説明します。まとめて加工することもできます。
+- [iPhoneの写真をデジカメ風（Y2Kのオールドコンデジ風）に加工する方法](https://halatto.app/ja/guides/digicam-filter-y2k-photos-on-iphone/): iPhoneの写真を、2000年代のコンパクトデジカメ（オールドコンデジ）で撮ったように加工する方法です。CCDの色、センサーのノイズ、青みのある白、強いフラッシュを足す3つのルックと手順を説明します。すでに撮った写真にも使えます。
+- [iPhoneで写真を古く見せる方法](https://halatto.app/ja/guides/make-a-photo-look-old-on-iphone/): iPhoneで写真を古く見せる方法です。退色、黄ばみ、ほこり、シミ、折り目、ライトリークを足して、新しい写真を何年も靴箱にしまってあったプリントのように加工します。変える設定と、かける順番を、年代ごとの選び方とあわせて説明します。
+- [iPhoneで写真に日付を入れる方法（撮ったあとの写真にも）](https://halatto.app/ja/guides/add-date-stamp-to-photo-on-iphone/): iPhoneの標準機能では、写真の上に日付を入れられません。これから撮る写真にも、すでに撮った写真にも、フィルムカメラのようなオレンジの日付スタンプを入れる方法を、手順どおりに説明します。位置、向き、色、サイズの決め方も紹介します。
+- [iPhoneの写真をチェキ風・ポラロイド風のインスタント写真にする方法](https://halatto.app/ja/guides/instant-photo-effect-on-iphone/): iPhoneの写真を、チェキ風・ポラロイド風のインスタント写真に加工する方法です。柔らかい色、ガラスのような影、パステルのハイライト。折りたたみ式、正方形、ミニの3つのルックの違いと、フレームの付け方、手順とコツを説明します。
+- [iPhoneで写真にフィルムの粒子を足す方法](https://halatto.app/ja/guides/add-film-grain-to-a-photo-on-iphone/): iPhoneの写真に、本物のフィルムのような粒子（グレイン）を足す方法です。「写真」アプリに粒子のスライダーがない理由、ポートレート、ストリート、夜景に合う粒子の量、いちばん早いやり方を説明します。ざらざらした写真にしたいときに。
+- [90年代風の写真加工：iPhoneでコンパクトフィルムカメラの見た目にする](https://halatto.app/ja/guides/90s-photo-filter-on-iphone/): iPhoneの写真を、90年代のコンパクトフィルムカメラで撮ったように加工する方法です。35mmフィルムの色、フラッシュ、粒子、オレンジの日付スタンプ。写真に合うルックの選び方と、かけ方の手順を説明します。Y2Kのデジカメ風との違いも。
+- [iPhoneで写真にライトリーク（光漏れ）の効果を足す方法](https://halatto.app/ja/guides/add-light-leaks-to-a-photo-on-iphone/): iPhoneの写真に、フィルムのライトリーク（光漏れ）を足す方法です。エッジ、窓、焼き込みの3種類を、ソフトレッド、オレンジ、ゴールデンで。最初から光が漏れるトイカメラのルックと、色、強さ、位置の決め方も、手順とあわせて説明します。
+- [iPhoneで複数の写真に同じフィルターをかける方法](https://halatto.app/ja/guides/apply-the-same-filter-to-multiple-photos-on-iphone/): iPhoneで写真をまとめて加工する方法です。「写真」アプリの「編集内容をコピー」「編集内容をペースト」と、Halattoのレシピと「フィルムを現像」で旅行の写真全部に同じフィルムのルックを一度にかける手順を説明します。それぞれが向いている場面も。
+- [iPhoneのフィルムカメラ風アプリのおすすめと選び方](https://halatto.app/ja/guides/best-vintage-camera-apps-for-iphone/): Huji、Dazz、Dispo、VSCO、Halatto。iPhoneのフィルムカメラ風アプリは何が違うのかを比べます。撮るためのカメラアプリか写真エディターか、フィルムかデジカメか、プライバシーと料金、それぞれが向いている人をまとめました。
+- [iPhoneで写真のビフォーアフター動画を作る方法](https://halatto.app/ja/guides/make-a-before-and-after-photo-video-on-iphone/): 写真の加工を、iPhoneでビフォーアフターの動画にする方法です。ストーリー、リール、TikTokに合うサイズ（9:16、4:5、1:1）で書き出すいちばん早いやり方と、動画編集アプリで手作業でやる場合との違い、見てもらえるコツを説明します。
+- [ハレーションとは：iPhoneでフィルムの光のにじみを出す方法](https://halatto.app/ja/guides/night-film-halation-glow-on-iphone/): 夜のシネマフィルムで光のまわりに出る赤いにじみ「ハレーション」を、iPhoneの写真に足す方法です。ハレーションが起きる理由、合う夜の写真と合わない写真、Tungsten 800のルックでのかけ方を、手順とコツとあわせて説明します。
+- [Dazzカメラに似たiPhoneアプリ（すでに撮った写真を加工したい人向け）](https://halatto.app/ja/guides/apps-like-dazz-cam-for-iphone/): iPhoneでDazzカメラに似たアプリを探している人向けのガイドです。撮るためのカメラアプリと写真エディターの違い、すでに撮った写真に向いているのはどちらか、古いカメラの見た目にする手順を説明します。Dazz Camとは何かも。
+- [アプリなしでiPhoneの写真をフィルム風にする方法](https://halatto.app/ja/guides/make-iphone-photos-look-like-film-without-an-app/): iPhone標準の「写真」アプリだけで、写真をフィルム風にする設定を紹介します。暖かいフィルム、使い捨てカメラ風、色あせたプリント風の3つのスライダーの数値と、ほかの写真へのコピーのしかた、標準アプリではできないことを説明します。
+- [すでに撮った写真にHuji風のフィルターをかける方法](https://halatto.app/ja/guides/huji-filter-for-photos-already-taken/): カメラロールにある写真を、Huji風の1998年の使い捨てカメラの見た目にしたい人向けのガイドです。Huji Camの読み込み機能でできることと、iPhoneの写真エディターで同じ系統の見た目を作る方法、手順とコツを説明します。
+- [iPhoneで写真に入った日付を消す方法](https://halatto.app/ja/guides/remove-date-stamp-from-photo-on-iphone/): iPhoneで写真に入った日付を消す方法です。切り取りで外す、「写真」アプリのクリーンアップで消す、日付を入れたアプリでオフにする。3つのやり方それぞれの手順と、うまくいく写真、うまくいきにくい写真を、順番にくわしく説明します。
+- [Mood CameraとDazz Camの比較：iPhoneのフィルムカメラアプリはどちらを使う？](https://halatto.app/ja/guides/mood-camera-vs-dazz-cam/): iPhoneのフィルムカメラアプリ、Mood CameraとDazz Camを比較します。撮り方の違い、料金、すでに撮った写真を読み込めるかどうか、どんな人に向いているか。カメラロールの写真を加工したいときに使うエディターも紹介します。
+- [iPhoneの写真にチェキ風・ポラロイド風のフレームを付ける方法](https://halatto.app/ja/guides/add-polaroid-frame-to-photo-on-iphone/): iPhoneの写真に、チェキ風・ポラロイド風のフレームを付ける方法です。下の余白が広い白いインスタントのカード、ミニとワイドのカード、傾き、影、背景の決め方まで。フレームの前に色を合わせる理由と、手順とコツを説明します。
+- [iPhoneの写真にフジフイルム風のフィルターをかける方法](https://halatto.app/ja/guides/fujifilm-style-filter-on-iphone/): iPhoneの写真を、フジフイルム風のフィルムの見た目にする方法です。90年代の一般向けフィルムの、冷たい緑の影と暖かいハイライト。35mm、使い捨てカメラ、ミニのインスタントの3つのルックと、かけ方の手順を説明します。
+
+## Language pages
+- [en](https://halatto.app/)
+- [ja](https://halatto.app/ja/)
+
+## LLM-ready Q&A facts
 ### How do I make my iPhone photos look like film?
 Open the photo in Halatto, pick a film look such as Titan 38 or Tungsten 800, and raise grain and film age a little. Film color, grain and the softness of an old lens are what make a photo read as film; a color filter alone does not.
-More: https://halatto.app/guides/make-photos-look-like-film-on-iphone/
 
 ### Is there a disposable camera filter for photos I already took?
 Yes. Many disposable camera apps only work when you shoot in them. In Halatto you open any photo from your library and choose Snap 400 or Snap Gold, then add the flash and the orange date stamp.
-More: https://halatto.app/guides/disposable-camera-filter-on-iphone/
 
 ### How do I get the Y2K digicam look on iPhone?
 Pick one of the three digicam looks (Silver IX, Cyber Blue or Digi 2MP) and add the Digital flash. They add CCD color, sensor noise, cool whites and the hard flash of a 2000s compact camera.
-More: https://halatto.app/guides/digicam-filter-y2k-photos-on-iphone/
 
 ### How do I add a date stamp to a photo on iPhone?
 The Photos app cannot print a date on a picture. In Halatto open the photo, tap Date stamp and choose a corner: the orange date is taken from the day the photo was shot, and you can change its color, size and direction.
-More: https://halatto.app/guides/add-date-stamp-to-photo-on-iphone/
 
 ### How can I make a photo look old?
 Use Aging: start with the Shoebox or Faded print preset, then raise Fade and Yellowing and add dust, stains or creases. A warm film look and a light leak finish the effect.
-More: https://halatto.app/guides/make-a-photo-look-old-on-iphone/
 
 ### Can I get a Polaroid-style instant photo look?
 Yes. Halatto has three instant looks: SX Fold for the classic folding-camera color, Square 600 for the boxy instant look and Mini Instant for credit-card prints. Halatto is not affiliated with Polaroid or Fujifilm.
-More: https://halatto.app/guides/instant-photo-effect-on-iphone/
 
 ### How do I add film grain to a photo on iPhone?
 Every Halatto look has its own grain, and you can set the amount after you pick it. Grain looks most natural with a little fade and a softer lens, which the film looks add for you.
-More: https://halatto.app/guides/add-film-grain-to-a-photo-on-iphone/
 
 ### How do I put the same filter on many photos at once?
 Save your edit as a recipe, then use Develop the Roll: select the photos and tap Develop all to put the same camera on every one, so a trip looks like one roll of film.
-More: https://halatto.app/guides/apply-the-same-filter-to-multiple-photos-on-iphone/
 
 ### Does Halatto upload my photos?
 No. Photos are edited on your iPhone, there is no account, and nothing is uploaded to a server.
-More: https://halatto.app/guides/best-vintage-camera-apps-for-iphone/#privacy
 
 ### Is Halatto free, and which devices does it run on?
 It is free to download, and every look and effect works up to a daily limit. A subscription or a lifetime purchase removes the limit. It requires iOS 18.6 or later on iPhone; there is no Android version.
-More: https://halatto.app/#faq
 
-### Is there an Android version?
-No. Halatto is published for iPhone on the Apple App Store only.
-
-## Guides
-
-### How to make your iPhone photos look like film
-A photo reads as film when four things change together: film color (softer contrast, warm highlights, tinted shadows), grain, an old lens (softness, vignette, flare) and a little fade. The Photos app can only get you part of the way with Warmth, Contrast and Vignette. In Halatto, open the photo, pick a film look such as Titan 38 or Tungsten 800, raise grain and film age a little, and save. It works on photos you already took and edits on your iPhone.
-Guide: https://halatto.app/guides/make-photos-look-like-film-on-iphone/
-
-### Disposable camera filter for iPhone photos you already took
-Many disposable camera apps only work when you shoot inside them. To put the look on a photo you already have, open it in Halatto and pick Snap 400 (soft plastic lens, rainbow flare, greenish shadows) or Snap Gold (golden, saturated, coarser grain). Add the Retro flash for indoor shots and the orange date stamp in the corner, then save.
-Guide: https://halatto.app/guides/disposable-camera-filter-on-iphone/
-
-### Digital camera filter: the old Y2K digicam look on iPhone
-The Y2K digicam look comes from small CCD sensors and a hard built-in flash: punchy or cool color, digital noise, blown highlights and a slightly smeared, low-resolution JPEG. In Halatto, open the photo, pick Silver IX (warm, pink skin), Cyber Blue (blue whites, contrast) or Digi 2MP (early CCD with JPEG blocks and light streaks), then add the Digital flash.
-Guide: https://halatto.app/guides/digicam-filter-y2k-photos-on-iphone/
-
-### How to make a photo look old on iPhone
-An old photo is faded, yellowed and physically worn. In Halatto, pick a warm film look first, then open Aging and start from the Shoebox or Faded print preset. Raise Fade and Yellowing, add some Unevenness, then dust, stains or creases and a light leak at the edge. The Photos app can only lower contrast and warm the color; it cannot add wear.
-Guide: https://halatto.app/guides/make-a-photo-look-old-on-iphone/
-
-### How to add a date stamp to a photo on iPhone, new or already taken
-The iPhone Camera and Photos apps store the date and time in the photo's info but cannot print a date stamp or timestamp on the picture. In Halatto, open the photo, tap Date stamp and pick a corner: the orange date is read from the day the photo was taken, in the '26 11 19 style of film cameras. Adjust Direction, Color and Size, then save. It works the same on a photo you took a minute ago and on one from years back.
-Guide: https://halatto.app/guides/add-date-stamp-to-photo-on-iphone/
-
-### Polaroid-style filter for iPhone: the instant photo look
-Instant film has soft contrast, glassy or tinted shadows and pastel highlights. In Halatto pick SX Fold (folding instant: deep blue shadows, lilac highlights), Square 600 (boxy instant: green shadows, pink highlights) or Mini Instant (credit-card prints: clear, bright, a little cool), then crop to a square or portrait and add light aging. Halatto is not affiliated with Polaroid or Fujifilm.
-Guide: https://halatto.app/guides/instant-photo-effect-on-iphone/
-
-### How to add film grain to a photo on iPhone
-The Photos app has no grain or noise slider. In Halatto, open the photo and pick any look: each film or camera has its own grain built in, and you can raise or lower the grain and film age after you pick it. For a modern photo with just texture, choose a subtle look like Mini Instant, lower its strength and raise grain.
-Guide: https://halatto.app/guides/add-film-grain-to-a-photo-on-iphone/
-
-### 90s photo filter: the point-and-shoot film look on iPhone
-A 90s photo was usually shot on a 35mm compact or a disposable: crisp but slightly soft color, visible grain, a direct flash indoors and an orange date in the corner. In Halatto, choose Titan 38 (premium 90s compact), Mju 35 (pocket point-and-shoot in black and white) or Snap 400 (disposable), add the Retro flash for indoor shots and the date stamp, then save.
-Guide: https://halatto.app/guides/90s-photo-filter-on-iphone/
-
-### How to add a light leak effect to a photo on iPhone
-A light leak is the warm glow from light that got onto the film by accident. In Halatto, open the photo, tap Light Leak, choose a preset (Soft red, Orange, Golden), pick the type (Edge for a glow from one side, Window for a soft patch, Burn for a strong blown-out flare), then set Color, Amount and Position. Or pick a toy camera look, such as Tunnel 35 or Dream 120, that already leaks.
-Guide: https://halatto.app/guides/add-light-leaks-to-a-photo-on-iphone/
-
-### How to apply the same filter to multiple photos on iPhone
-In Photos, edit one photo, tap the More button and choose Copy Edits, then select the other photos, tap More and Paste Edits. That copies Photos adjustments only. For a film look on a whole set, edit one photo in Halatto and Save as Recipe, or open Develop the Roll, choose a camera, select the photos and tap Develop all.
-Guide: https://halatto.app/guides/apply-the-same-filter-to-multiple-photos-on-iphone/
-
-### Best vintage and film camera apps for iPhone
-Pick by how you work. If you want to shoot with the look on and enjoy a disposable-style ritual, a camera-first app like Huji Cam, Dazz Cam or Dispo fits. If you want deep film color grading, VSCO or RNI Films. If you want to turn photos you already took into film or old-camera shots, with aging, light leaks, a date stamp and batch editing, use an editor like Halatto.
-Guide: https://halatto.app/guides/best-vintage-camera-apps-for-iphone/
-
-### Huji-style filter for photos you already took
-Huji Cam is a camera app: you shoot in it and get one 1998 disposable-camera look with light streaks and a date. It can also process photos from your library, as a paid extra. If you want that kind of look on photos you already took with more control, open them in an editor such as Halatto: pick Snap Gold or Snap 400, add a light leak and the orange date stamp, and put the same look on a whole set at once.
-Guide: https://halatto.app/guides/huji-filter-for-photos-already-taken/
-
-### How to make a before and after photo video on iPhone
-After you edit a photo in Halatto, open Export and choose the video option: a divider sweeps across the photo from the original to the film look. Pick Original, 9:16 (Stories, Reels, TikTok), 4:5 (feed) or 1:1, and tap Share video. Doing the same in a video editor means exporting two images and animating a mask by hand.
-Guide: https://halatto.app/guides/make-a-before-and-after-photo-video-on-iphone/
-
-### Halation effect: what it is and how to get the film glow on iPhone
-Halation is the red-orange glow around bright lights on film without an anti-halation layer, made famous by tungsten-balanced cinema film used for stills. iPhone photos never show it. In Halatto, open a night photo with lights in the frame and pick Tungsten 800: red halos around lights, teal shadows and film grain. Lower the strength for skin, raise grain for a grittier frame.
-Guide: https://halatto.app/guides/night-film-halation-glow-on-iphone/
-
-### Apps like Dazz Cam for iPhone, for photos you already took
-Dazz Cam is built around shooting: you pick a simulated camera and take a new photo. If you mostly shoot new photos, Dazz and apps like Huji or NOMO CAM fit. If you want the same old-camera look on photos already in your library, with aging, light leaks, a date stamp and one look on a whole set, use an editor such as Halatto.
-Guide: https://halatto.app/guides/apps-like-dazz-cam-for-iphone/
-
-### How to make iPhone photos look like film without an app
-Open the photo in Photos, tap Edit, then Adjust. For a film look, lower Contrast and Highlights, raise Warmth, add a little Vignette and lower Saturation slightly. Below are starting values for three looks. Photos cannot add grain, light leaks or lens softness, so the result is a warm, soft photo rather than a true film print.
-Guide: https://halatto.app/guides/make-iphone-photos-look-like-film-without-an-app/
-
-### How to remove a date stamp from a photo on iPhone
-A date stamp printed on a photo is part of the picture, so it has to be cropped or erased. In Photos, tap Edit and crop the corner off, or use Clean Up to erase the date (iPhone 15 Pro or later with Apple Intelligence). If the date was added in an editor that keeps the edit open, such as Halatto, reopen the edit and turn Date stamp off: the photo underneath is untouched.
-Guide: https://halatto.app/guides/remove-date-stamp-from-photo-on-iphone/
-
-### Mood Camera vs Dazz Cam: which film camera app to use on iPhone
-Both are camera apps for shooting new photos. mood.camera is a single point-and-shoot with film emulations: no live preview of the film, no editing tools and no import, with a 7-day trial before you pay. Dazz Cam is a collection of simulated old cameras for photo and video, free to download with cameras and Dazz Pro sold in the app. For photos already in your library, neither is built for the job; use an editor such as Halatto.
-Guide: https://halatto.app/guides/mood-camera-vs-dazz-cam/
-
-### How to add a Polaroid-style frame to a photo on iPhone
-The Photos app has no frame or border tool. In Halatto, open the photo, pick an instant look such as Square 600 so the color matches, then tap Frame and choose Instant (square), Mini or Wide: the photo sits on a white card with the wider bottom edge. The cards keep the proportions of real instant film. Adjust Border, Tilt, Shadow and Backdrop, then save. Halatto is not affiliated with Polaroid or Fujifilm.
-Guide: https://halatto.app/guides/add-polaroid-frame-to-photo-on-iphone/
-
-### Fujifilm-style filter for iPhone photos
-The color people call the Fujifilm look comes from consumer film of the 90s and 2000s: cool, green-teal shadows, neutral midtones and warm highlights. In Halatto, open a photo and pick Titan 38 for that 35mm color, Snap 400 for the same family on a disposable camera, or Mini Instant for a credit-card instant print. Halatto is not affiliated with Fujifilm, and it does not copy the film simulations of Fujifilm digital cameras.
-Guide: https://halatto.app/guides/fujifilm-style-filter-on-iphone/
-
-## Policies
-
+## Contact and policies
+- Website: https://halatto.app/
 - Privacy: https://halatto.app/privacy.html
 - Terms: https://halatto.app/terms.html
+
+Last updated: 2026-12-14

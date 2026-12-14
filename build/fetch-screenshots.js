@@ -27,7 +27,7 @@ const SHOTS = [
 ];
 /**
  * Localized listings, in store order: written to img/screenshots/<lang>/ and used by the pages of that language
- * (build/build.js → localizeScreenshots). URLs come from https://itunes.apple.com/lookup?id=6758913511&country=<cc>
+ * (build/hooks.js → localizeScreenshots). URLs come from https://itunes.apple.com/lookup?id=6758913511&country=<cc>
  * → screenshotUrls. Japan (country=jp) as of 2026-12-07.
  */
 const LOCALIZED_SHOTS = {

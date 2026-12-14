@@ -269,7 +269,7 @@
             <h3 class="faq-q">{{faq.question}}</h3>
             <p class="faq-a">{{faq.answer}}</p>
             {{#if faq.learn_more_url}}
-            <a class="faq-more" href="{{faq.learn_more_url|attr}}">{{faq.learn_more_text}}</a>
+            <a class="faq-more" href="{{faq.learn_more_url|fill:place=faq|attr}}">{{faq.learn_more_text}}</a>
             {{/if}}
           </article>
           {{/each}}

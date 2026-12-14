@@ -9,6 +9,13 @@ const APP_STORE_URL = `https://apps.apple.com/app/id${APP_ID}`;
  * Campaigns → Generate campaign link shows it as a number. Without it Apple does not attribute `ct=` campaigns.
  */
 const APP_STORE_PROVIDER_TOKEN = '118672082';
+/**
+ * The App Store link visitors click, with an App Analytics campaign: `ct=web_<locale>_<page>_<place>`
+ * (web_en_home_hero, web_en_disposable_sticky), so App Store Connect → Campaigns shows which locale, page and button
+ * brought the install. The build fills `{lang}`; templates fill the rest: `{{header.download_url|fill:place=hero|attr}}`
+ * (`{page_key}`: home, hub, or the guide's short `ct` code from its JSON). Apple limits `ct` to 40 characters.
+ */
+const APP_STORE_CAMPAIGN_URL = `https://apps.apple.com/app/apple-store/id${APP_ID}?pt=${APP_STORE_PROVIDER_TOKEN}&ct=web_{lang}_{page_key}_{place}&mt=8`;
 const DEFAULT_LANGUAGE = 'en';
 
 /**
@@ -201,6 +208,8 @@ const SITE_CONTENT_UPDATED_ISO = '2026-11-26';
 const SHARED_SITE_META = {
     author: 'c-basso',
     app_store_id: String(APP_ID),
+    // Smart App Banner; the campaign rides in `affiliate-data`. Printed as `{{meta.itunes_app|fill|attr}}`.
+    itunes_app: `app-id=${APP_ID}, affiliate-data=pt=${APP_STORE_PROVIDER_TOKEN}&ct=web_{lang}_{page_key}_banner`,
     theme_color: '#17120F',
     apple_mobile_web_app_status_bar_style: 'black-translucent',
     og_image_width: '1200',
@@ -212,22 +221,12 @@ const SHARED_SITE_META = {
     twitter_image_height: '630'
 };
 
-// https://www.indexnow.org/searchengines.json
-const INDEX_NOW_ENGINES = [
-    'indexnow.yep.com',
-    'search.seznam.cz',
-    'searchadvisor.naver.com',
-    'indexnow.amazonbot.amazon',
-    'api.indexnow.org',
-    'yandex.com',
-    'bing.com'
-];
-
 module.exports = {
     SITE_URL,
     APP_ID,
     APP_STORE_URL,
     APP_STORE_PROVIDER_TOKEN,
+    APP_STORE_CAMPAIGN_URL,
     URLS,
     DEFAULT_LANGUAGE,
     LANGUAGES,
@@ -248,7 +247,6 @@ module.exports = {
     getGuideSlugs,
     guideUrlForSlug,
     INDEX_NOW_KEY,
-    INDEX_NOW_ENGINES,
     ADDITIONAL_URLS,
     SHARED_SITE_META,
     FOOTER_PRIVACY_URL,

@@ -2,9 +2,9 @@
 node_modules
 .env
 service_account.json
-# Search Console exports (build/gsc-report.js) — never commit
+# Search Console exports (website-deploy gsc) — never commit
 gsc/
-# Google Indexing API daily rotation progress (build/gindexnow.js)
+# Google Indexing API daily rotation progress (website-deploy index:google)
 .index-google-state.json
 .index-google-state.json.tmp
 # Full-size renders for site examples (npm run before-after:render); the cut pictures in img/ are committed

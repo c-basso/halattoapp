@@ -8,7 +8,7 @@
  *   npm run before-after -- --only disposable-camera-filter-on-iphone
  *
  * Output: img/before-after/<slug>-{before,after}{,@2x}.webp, img/looks/photo/<look>.webp and
- * build/before-after.manifest.json (read by build/build.js).
+ * build/before-after.manifest.json (read by build/hooks.js).
  *
  * An entry may add tools on top of the look (or use them alone, without "look"): "extras": ["dateStamp"],
  * ["aging.shoebox"], ["grain.pushed"] — the names HalattoSiteExamplesTests (QutjoWukmp) knows. Those renders live in
