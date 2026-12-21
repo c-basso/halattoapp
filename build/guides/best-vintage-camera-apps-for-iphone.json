@@ -2,7 +2,7 @@
   "priority": 11,
   "keyword": "best vintage camera app iphone",
   "ct": "bestapps",
-  "keywords": "best vintage camera app iphone, best film camera app, huji cam alternative, retro camera app, vintage filter app, best app to make photos look like film, best app to make photos look like a digital camera",
+  "keywords": "best vintage camera app iphone, best film camera app, huji cam alternative, retro camera app, vintage filter app, best app to make photos look like film, best app to make photos look like a digital camera, vintage photo app free, free vintage photo app, vintage photo editing apps, old camera apps, vintage photo apps free",
   "title": "Best Vintage & Film Camera Apps for iPhone, Compared",
   "description": "Huji, Dazz, Dispo, VSCO or Halatto? How vintage camera apps differ: camera-first vs editor, film vs digicam, privacy and price, and who each one fits.",
   "h1": "Best vintage and film camera apps for iPhone",
@@ -61,6 +61,20 @@
         "What is free: a few filters, or everything with a limit?"
       ],
       "ordered": false
+    },
+    {
+      "heading": "Free vintage photo apps: what free usually means",
+      "paragraphs": [
+        "Almost every vintage photo app is free to download, but free rarely means everything. Before you edit a whole trip, check which of these limits the app uses:"
+      ],
+      "list": [
+        "A few free filters, the rest behind a subscription.",
+        "A free trial of a few days, then a paid plan.",
+        "A watermark or lower-resolution export on free saves.",
+        "Everything unlocked, but only a set number of photos per day."
+      ],
+      "ordered": false,
+      "note": "Halatto uses the last model: every look, filter and effect works for free up to a daily limit, with no watermark and no account. A subscription or a one-time lifetime purchase removes the limit."
     },
     {
       "id": "privacy",
@@ -122,6 +136,10 @@
       "answer": "Yes. Huji, Dispo and Halatto all give an old-camera look. Dazz is camera-first; Halatto works on photos already in your library and keeps everything on the iPhone."
     },
     {
+      "question": "What is the best free vintage photo app?",
+      "answer": "It depends on the limit you can live with. If you want every filter without paying, pick an app with a daily limit rather than locked filters. Halatto lets you use all 14 old-camera looks and every effect for free up to a daily limit."
+    },
+    {
       "question": "Are vintage camera apps free?",
       "answer": "Most are free to download with paid filters or subscriptions. Halatto gives every look up to a daily limit for free."
     },
@@ -136,7 +154,7 @@
     "digicam-filter-y2k-photos-on-iphone"
   ],
   "published": "2026-11-21",
-  "updated": "2026-11-26",
+  "updated": "2026-12-21",
   "before_after": {
     "subject": "A playground swing set under a blue sky"
   }

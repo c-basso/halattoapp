@@ -352,6 +352,23 @@
       "thumb": "/img/before-after/fujifilm-style-filter-on-iphone-thumb.webp?v=f2a5ccce",
       "thumb_width": 404,
       "thumb_height": 250
+    },
+    "what-is-halation": {
+      "look": "tungsten800",
+      "look_name": "Tungsten 800",
+      "extras": [],
+      "photo": "px-16101562",
+      "credit": "Photo by Ankit Rainloure on Pexels · https://www.pexels.com/photo/a-street-at-night-16101562/",
+      "rights": "stock",
+      "width": 640,
+      "height": 800,
+      "before": "/img/before-after/what-is-halation-before.webp?v=a12e8ec3",
+      "before_2x": "/img/before-after/what-is-halation-before@2x.webp?v=91d017f5",
+      "after": "/img/before-after/what-is-halation-after.webp?v=c590fe97",
+      "after_2x": "/img/before-after/what-is-halation-after@2x.webp?v=1b89e8c6",
+      "thumb": "/img/before-after/what-is-halation-thumb.webp?v=4048970f",
+      "thumb_width": 404,
+      "thumb_height": 250
     }
   },
   "looks": {

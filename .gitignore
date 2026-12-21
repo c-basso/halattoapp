@@ -10,3 +10,6 @@ gsc/
 # Full-size renders for site examples (npm run before-after:render); the cut pictures in img/ are committed
 build/before-after-renders/
 build/before-after.render-job.json
+
+# Keyword research and content plans — local only
+seo/

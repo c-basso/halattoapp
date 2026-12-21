@@ -1,13 +1,13 @@
 {
   "priority": 7,
-  "keyword": "add grain to photo iphone",
+  "keyword": "grain filter",
   "ct": "grain",
-  "keywords": "add grain to photo iphone, film grain filter, grainy photo effect, film grain app, add noise to photo iphone, 35mm film grain, film grain effect, grainy photo filter, how to make pictures grainy on iphone, film grain overlay",
-  "title": "How to Add Film Grain to a Photo on iPhone (Grainy Look)",
-  "description": "Add realistic film grain to iPhone photos: why Photos has no grain slider, how much grain suits portraits, street and night shots, and the fastest way.",
+  "keywords": "grain filter, camera grain, film grain filter, add grain to photo iphone, how to add grain to a photo iphone, grainy photo effect, film grain app, film grain effect, grainy photo filter, how to make pictures grainy on iphone, film grain overlay",
+  "title": "Grain Filter for iPhone: Add Film Grain to Any Photo",
+  "description": "A grain filter for iPhone photos: what camera and film grain are, why Photos has no grain slider, how much to add to portraits, street and night shots.",
   "h1": "How to add film grain to a photo on iPhone",
   "eyebrow": "Film grain",
-  "card_title": "Add film grain to a photo",
+  "card_title": "Grain filter for iPhone photos",
   "card_summary": "Natural, film-like grain on any iPhone photo, and how much to use.",
   "quick_answer": "The Photos app has no grain or noise slider. In Halatto, open the photo and pick any look: each film or camera has its own grain built in, and you can raise or lower the grain and film age after you pick it. For a modern photo with just texture, choose a subtle look like Mini Instant, lower its strength and raise grain.",
   "intro": [
@@ -20,6 +20,13 @@
     "caption": "Grain from the Snap Gold disposable look, with light aging."
   },
   "sections": [
+    {
+      "heading": "What is camera grain (and film grain)?",
+      "paragraphs": [
+        "Film grain is the fine, sand-like texture in a photo shot on film. The image is made of tiny light-sensitive crystals, and in the print you see them as a random speckle. Faster film (ISO 400, 800 and up) has bigger crystals, so its grain is coarser; slow film is smoother.",
+        "Camera grain on a digital camera or phone is a different thing: it is sensor noise, which shows up in dark scenes and at high ISO as colored blotches. iPhones remove most of it with noise reduction, which is why their photos look so smooth. A grain filter adds film-style grain back on purpose."
+      ]
+    },
     {
       "heading": "How much grain to use",
       "table": {
@@ -97,6 +104,10 @@
   },
   "faq": [
     {
+      "question": "What is the best grain filter for iPhone?",
+      "answer": "One that ties grain to a film look, so it is finer on slow film and coarser on fast film, and lets you set the amount. In Halatto every look has its own grain and a Grain slider; the Photos app has none."
+    },
+    {
       "question": "How do I make a picture grainy on iPhone?",
       "answer": "Photos cannot add grain. Open the picture in Halatto, pick a look and raise grain. For a heavy grainy photo effect use Mju 35 or Tungsten 800; for a light 35mm film grain use Titan 38."
     },
@@ -123,7 +134,7 @@
     "night-film-halation-glow-on-iphone"
   ],
   "published": "2026-11-21",
-  "updated": "2026-12-07",
+  "updated": "2026-12-21",
   "before_after": {
     "subject": "Two women laughing in a field at sunset",
     "caption": "The same photo before and after the Mju 35 look in Halatto: black and white with hard contrast and big grain. Nothing else was edited.",

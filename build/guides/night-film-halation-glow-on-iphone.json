@@ -2,10 +2,10 @@
   "priority": 13,
   "keyword": "halation effect",
   "ct": "halation",
-  "keywords": "halation effect, what is halation, halation film, halation filter iphone, red glow around lights, cinematic night photo filter, 800t look, night film look iphone",
-  "title": "What Is Halation? Get the Film Halation Effect on iPhone",
-  "description": "Get the red halation glow around lights that night cinema film gives, on iPhone photos: what causes it, which night photos suit it, and how to add it.",
-  "h1": "Halation effect: what it is and how to get the film glow on iPhone",
+  "keywords": "halation effect, halation filter iphone, add halation to photo, red glow around lights, cinematic night photo filter, 800t look, night film look iphone",
+  "title": "Halation Effect on iPhone: Add Film Glow to Night Photos",
+  "description": "Add the red halation glow of night cinema film to iPhone photos: which night photos suit it, the exact steps in Halatto, and tips for skin and grain.",
+  "h1": "Halation effect on iPhone: add the film glow to night photos",
   "eyebrow": "Night film",
   "card_title": "Halation glow for night photos",
   "card_summary": "The red glow around lights of tungsten cinema film, on your night photos.",
@@ -23,15 +23,8 @@
     {
       "heading": "What is halation?",
       "paragraphs": [
-        "Halation is the red or orange glow that spreads around bright lights in a photo shot on film. Light passes through the film, bounces off the back of the film base and exposes the red-sensitive layer a second time, so street lamps, neon and headlights get a soft red halo.",
-        "Digital sensors do not do this, which is why the same night scene from an iPhone looks clean and hard. A halation effect puts that glow back."
-      ]
-    },
-    {
-      "heading": "What causes halation",
-      "paragraphs": [
-        "Bright light passes through the film, reflects off the back of the base and exposes the red-sensitive layer again around the highlight. Most still films have a layer that stops this; cinema film with that layer removed does not, so every light gets a red halo.",
-        "Tungsten-balanced film also renders artificial light neutral and pushes shadows and daylight toward teal, which gives the classic night palette."
+        "Halation is the red-orange glow around bright lights on film: light bounces back through the film from behind and fogs a ring around each highlight. Cinema film with its anti-halation backing removed shows it strongly, and iPhone photos never do. The full explanation, including why it is red and how it differs from bloom, is in the guide on what halation is, linked below.",
+        "Tungsten-balanced cinema film also renders artificial light neutral and pushes shadows toward teal, which gives the classic night palette that the Tungsten 800 look recreates."
       ]
     },
     {
@@ -91,12 +84,13 @@
     }
   ],
   "related": [
+    "what-is-halation",
     "make-photos-look-like-film-on-iphone",
     "add-film-grain-to-a-photo-on-iphone",
     "add-light-leaks-to-a-photo-on-iphone"
   ],
   "published": "2026-11-21",
-  "updated": "2026-11-26",
+  "updated": "2026-12-21",
   "before_after": {
     "subject": "Red stage lights and lasers over a concert crowd"
   }

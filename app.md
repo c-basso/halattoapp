@@ -98,7 +98,7 @@ Open a photo, pick a vintage photo filter, and share it.
 ## Editor tools seen in the screenshots (use these exact labels in guides)
 
 - **Looks**: horizontal strip of cameras (Mju 35, Snap 400, Snap Gold, Tunnel 35, Toy 120, Dream 120 …); a Before/After divider on the photo.
-- **Aging**: presets Original, Shoebox, Faded print, 70s Mag…; sliders Fade, Sunlight, Yellowing, Unevenness. Plus dust, stains, creases.
+- **Aging**: presets Original, Shoebox, Faded print, 70s Mag…; sliders Fade, Sunlight, Yellowing, Unevenness. Plus dust, stains, Creases and Crazed (Creases and Crazed are the scratch-like surface effects: folds and cracked, crazed emulsion; confirmed by the developer 2026-12-21).
 - **Light Leak**: presets Original, Soft red, Orange, Golden …; type Edge, Window, Burn; sliders Color, Amount, Position.
 - **Flash**: None, Retro, Digital, Tanning; Intensity slider.
 - **Date stamp**: off or one of four corners; Direction (horizontal / vertical up / vertical down); Color slider; Size slider. The date comes from the day the photo was taken (e.g. '26 11 19). The tool prints the date only; the engine has a date-and-time format (`MM dd HH:mm`) that the editor does not offer, so never promise a clock time.
@@ -176,7 +176,7 @@ Selection rule: keep phrases where the searcher wants to **do something to a pho
 | 10 | apply-the-same-filter-to-multiple-photos-on-iphone | apply same edit to multiple photos iphone | batch edit photos iphone, copy edits iphone | High | Photos can copy/paste edits but not film looks; Develop the Roll + recipes |
 | 11 | best-vintage-camera-apps-for-iphone | best vintage camera app iphone | huji cam alternative, dazz cam alternative, film camera app | High (commercial) | Comparison page that lands people ready to install |
 | 12 | make-a-before-and-after-photo-video-on-iphone | before and after photo video iphone | before after slider video, edit reveal video | Medium | Export video feature; creators |
-| 13 | night-film-halation-glow-on-iphone | halation effect | 800T look, cinematic night photo filter, red glow around lights | Medium, enthusiast | Tungsten 800 look |
+| 13 | night-film-halation-glow-on-iphone | halation effect | halation filter iphone, 800T look, cinematic night photo filter, red glow around lights | Medium, enthusiast | Tungsten 800 look; definition questions belong to guide 21 |
 | 14 | apps-like-dazz-cam-for-iphone | apps like dazz cam for iphone | dazz cam alternative, apps like dazz cam free | Medium, rising (Trends: "what is dazz cam" +250%) | Alternative-seekers; we win on "photos you already took" |
 | 15 | make-iphone-photos-look-like-film-without-an-app | make iphone photos look like film without app | film look iphone free, photos app film settings | Medium (Google autocomplete) | Honest free method, then grain/leaks/date need an editor |
 | 16 | huji-filter-for-photos-already-taken | huji filter for photos already taken | huji filter on existing photos, huji cam import photos | Low volume, proven (first Search Console click, 2026-11-27) | Camera app whose library import is a paid extra; we win on choice of looks, control and batch |
@@ -184,6 +184,7 @@ Selection rule: keep phrases where the searcher wants to **do something to a pho
 | 18 | mood-camera-vs-dazz-cam | mood camera vs dazz cam | dazz competitors, apps like mood camera | Low volume, proven (Search Console impressions, 2026-12) | Comparison of two camera-first apps; we win on "photos you already took" |
 | 19 | add-polaroid-frame-to-photo-on-iphone | polaroid frame app | polaroid effect app, polaroid app for iphone (Trends +120%), white border photo iphone | Medium | Frame tool is a direct fit; Photos has no border tool |
 | 20 | fujifilm-style-filter-on-iphone | fujifilm filter iphone | fujifilm look iphone, fuji disposable camera filter, instax filter iphone | Medium (Trends 2026-12: the only related query for "fujifilm filter") | Titan 38 (Superia 400-style color), Snap 400 and Mini Instant are a truthful match; the page says plainly that camera film simulations are not copied |
+| 21 | what-is-halation | what is halation | halation, halation meaning, halation definition, define halation, film halation, halation vs bloom | High (tracker 2026-12-21: halation 4.4K, define/definition 720 each, meaning 320, what is 320; site already ranked 65–88 from guide 13) | Informational definition page; sends readers to guide 13 and Tungsten 800 |
 
 ## Search Console review, 2026-12-07 (data 2026-09-06 to 2026-12-04)
 

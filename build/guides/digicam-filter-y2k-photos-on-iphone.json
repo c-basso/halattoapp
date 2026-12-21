@@ -2,7 +2,7 @@
   "priority": 3,
   "keyword": "digital camera filter",
   "ct": "digicam",
-  "keywords": "digital camera filter, digicam filter, old digital camera look, digital camera look on iphone, y2k camera filter, ccd camera effect, 2000s digital camera look, dreamy digital camera look",
+  "keywords": "digital camera filter, digicam filter, digi cam filter, digicam effects, digicam editor, y2k camera filter, y2k photo filter, old digital camera look, digital camera look on iphone, ccd camera effect, 2000s digital camera look, dreamy digital camera look",
   "title": "Digital Camera Filter for iPhone: Old Y2K Digicam Look",
   "description": "Get the old digital camera look on iPhone photos: CCD color, sensor noise, cool whites and a hard flash of a 2000s digicam. Three looks, flash and steps.",
   "h1": "Digital camera filter: the old Y2K digicam look on iPhone",
@@ -11,7 +11,7 @@
   "card_summary": "CCD color, noise and a hard flash like a 2005 point-and-shoot, on photos you already took.",
   "quick_answer": "The Y2K digicam look comes from small CCD sensors and a hard built-in flash: punchy or cool color, digital noise, blown highlights and a slightly smeared, low-resolution JPEG. In Halatto, open the photo, pick Silver IX (warm, pink skin), Cyber Blue (blue whites, contrast) or Digi 2MP (early CCD with JPEG blocks and light streaks), then add the Digital flash.",
   "intro": [
-    "Early-2000s compact digital cameras are back because they look nothing like a modern phone: the flash is harsh, the white balance is off, there is noise in every shadow and the JPEG is a little crunchy.",
+    "A digicam filter gives an iPhone photo the look of an early-2000s compact digital camera, which is back because it looks nothing like a modern phone: the flash is harsh, the white balance is off, there is noise in every shadow and the JPEG is a little crunchy.",
     "You do not need to buy a used camera on eBay. Here is how to get the same result on any iPhone photo."
   ],
   "screenshot": {
@@ -31,7 +31,7 @@
       "ordered": false
     },
     {
-      "heading": "The three digicam looks in Halatto",
+      "heading": "The three digicam filter looks in Halatto",
       "table": {
         "head": [
           "Look",
@@ -106,6 +106,14 @@
       "answer": "Open the photo in Halatto, pick Silver IX, Cyber Blue or Digi 2MP and add the Digital flash. For a softer, dreamy digital camera look, use Silver IX at lower strength and skip the flash."
     },
     {
+      "question": "What is a Y2K camera filter?",
+      "answer": "Another name for a digicam filter: it copies the color, noise and flash of compact digital cameras from around 2000. In Halatto those are Silver IX, Cyber Blue and Digi 2MP, plus the Digital flash."
+    },
+    {
+      "question": "Is there a digicam editor for photos I already took?",
+      "answer": "Yes. Halatto is an editor first: open any photo from your library, pick a digicam look, then add the Digital flash, grain and a date stamp. Camera-first digicam apps only put the look on new shots."
+    },
+    {
       "question": "What is a CCD camera filter?",
       "answer": "It imitates the color and noise of CCD sensors used in compact cameras around 2000 to 2010. Halatto's digicam looks are built on that idea."
     },
@@ -124,7 +132,7 @@
     "best-vintage-camera-apps-for-iphone"
   ],
   "published": "2026-11-21",
-  "updated": "2026-11-26",
+  "updated": "2026-12-21",
   "before_after": {
     "subject": "Tall palm trees in a sunny park"
   }
