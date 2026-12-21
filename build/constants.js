@@ -169,7 +169,10 @@ const EXPECTED_JSON_LD_TYPES = [
     'BreadcrumbList'
 ];
 
-/** JSON-LD types every guide page (`guides/<slug>/index.html`) and the hub must include. */
+/**
+ * JSON-LD types every guide page (`guides/<slug>/index.html`) must include. HowTo and FAQPage are required only
+ * when the guide JSON has steps / faq (website-deploy drops them from the page and from this check otherwise).
+ */
 const EXPECTED_GUIDE_JSON_LD_TYPES = [
     'Article',
     'HowTo',

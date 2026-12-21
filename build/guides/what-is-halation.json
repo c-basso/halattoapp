@@ -3,7 +3,7 @@
   "keyword": "what is halation",
   "ct": "halationdef",
   "keywords": "halation, what is halation, halation meaning, halation definition, define halation, film halation, halation in film photography, halation vs bloom, anti-halation layer, why is halation red",
-  "title": "What Is Halation? Meaning in Film Photography, With Examples",
+  "title": "What Is Halation? Meaning in Film Photography, Explained",
   "description": "Halation is the red-orange glow around bright lights on film. What it means, why it is red, how it differs from bloom and flare, and how to get the look.",
   "h1": "What is halation? The red glow around lights on film, explained",
   "eyebrow": "Film basics",
@@ -24,13 +24,13 @@
       "heading": "Halation meaning in one sentence",
       "paragraphs": [
         "Halation is light that goes through the film, bounces back from behind and fogs the area around a bright point, leaving a soft red-orange ring around it.",
-        "It is pronounced huh-LAY-shun. Photographers also call the result a halo, red halo or film glow."
+        "It is pronounced hay-LAY-shun. Photographers also call the result a halo, red halo or film glow."
       ]
     },
     {
       "heading": "What causes halation",
       "paragraphs": [
-        "Film is a stack of thin light-sensitive layers on a clear plastic base. Most light is absorbed by those layers on the way in. Very bright light is not: part of it passes all the way through, reflects off the back surface of the base (or the camera's pressure plate) and travels back into the emulsion from behind.",
+        "Film is a stack of thin light-sensitive layers on a clear plastic base. Some light always passes all the way through, reflects off the back surface of the base (or the camera's pressure plate) and travels back into the emulsion from behind. Around ordinary tones it is too weak to see; around a street lamp or a neon tube there is enough of it to leave a mark.",
         "On the way back it spreads out, so it exposes a ring around the highlight instead of the exact spot. The brighter the light and the darker its surroundings, the more visible the ring."
       ],
       "list": [
@@ -51,7 +51,7 @@
     {
       "heading": "The anti-halation layer, and why some film glows",
       "paragraphs": [
-        "To stop halation, most still films carry an anti-halation layer: a dye in or behind the base that absorbs light before it can bounce back. It washes out during development, so you never see it on the negative.",
+        "To stop halation, most still films carry an anti-halation layer: a dye in or behind the base that absorbs light before it can bounce back. It is removed or bleached during development, so you never see it on the negative.",
         "Motion picture film uses a black backing called rem-jet for the same job. Some photo films are cinema stock with the rem-jet removed so they can be developed in a normal lab. Without that backing, every bright light gets a strong red halo, which is why night photos on those films have such a recognizable look, especially under tungsten and neon light."
       ]
     },
@@ -141,6 +141,6 @@
   "published": "2026-12-21",
   "updated": "2026-12-21",
   "before_after": {
-    "subject": "Night road under blue street lamps, red halation rings around each lamp"
+    "subject": "Night road under blue street lamps"
   }
 }
