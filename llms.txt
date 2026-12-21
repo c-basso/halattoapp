@@ -22,7 +22,7 @@
 - App localized in 31 languages
 - On the App Store since November 2026
 - Public website: https://halatto.app/
-- Last website build date: 2026-12-14
+- Last website build date: 2026-12-21
 
 ## Main sections
 - [Home](https://halatto.app/): Product overview, how it works, FAQ, and App Store link
@@ -65,4 +65,4 @@
 - Privacy: https://halatto.app/privacy.html
 - Terms: https://halatto.app/terms.html
 
-Last updated: 2026-12-14
+Last updated: 2026-12-21
