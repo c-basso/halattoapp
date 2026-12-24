@@ -16,6 +16,15 @@
     "push": "website-deploy push",
     "deploy": "website-deploy deploy",
     "gsc": "website-deploy gsc",
-    "gsc:inspect": "website-deploy gsc:inspect"
+    "gsc:inspect": "website-deploy gsc:inspect",
+    "seo": "website-deploy seo",
+    "seo:balance": "website-deploy seo:balance",
+    "seo:opportunities": "website-deploy seo:opportunities",
+    "seo:keywords": "website-deploy seo:keywords",
+    "seo:ideas": "website-deploy seo:ideas",
+    "seo:rankings": "website-deploy seo:rankings",
+    "seo:competitors": "website-deploy seo:competitors",
+    "seo:gap": "website-deploy seo:gap",
+    "seo:serp": "website-deploy seo:serp"
   }
 }
