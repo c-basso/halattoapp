@@ -54,6 +54,7 @@
 - [How to add a Polaroid-style frame to a photo on iPhone](https://halatto.app/guides/add-polaroid-frame-to-photo-on-iphone/): Add a Polaroid-style frame to an iPhone photo: the white instant card with the wide bottom edge, mini and wide cards, tilt, shadow and backdrop. Steps inside.
 - [Fujifilm-style filter for iPhone photos](https://halatto.app/guides/fujifilm-style-filter-on-iphone/): Get a Fujifilm-style film look on iPhone photos: cool green shadows and warm highlights of 90s consumer film, a disposable and a mini instant look. With steps.
 - [What is halation? The red glow around lights on film, explained](https://halatto.app/guides/what-is-halation/): Halation is the red-orange glow around bright lights on film. What it means, why it is red, how it differs from bloom and flare, and how to get the look.
+- [Best Y2K photo editor apps for iPhone](https://halatto.app/guides/best-y2k-photo-editor-apps-for-iphone/): Six Y2K photo editor apps for iPhone compared: which ones edit photos you already took, which only shoot, what is free, and which has stickers and collages.
 
 ## Other languages
 - 日本語: [home page](https://halatto.app/ja/), [guides](https://halatto.app/ja/guides/)

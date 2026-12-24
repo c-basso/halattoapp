@@ -185,6 +185,7 @@ Selection rule: keep phrases where the searcher wants to **do something to a pho
 | 19 | add-polaroid-frame-to-photo-on-iphone | polaroid frame app | polaroid effect app, polaroid app for iphone (Trends +120%), white border photo iphone | Medium | Frame tool is a direct fit; Photos has no border tool |
 | 20 | fujifilm-style-filter-on-iphone | fujifilm filter iphone | fujifilm look iphone, fuji disposable camera filter, instax filter iphone | Medium (Trends 2026-12: the only related query for "fujifilm filter") | Titan 38 (Superia 400-style color), Snap 400 and Mini Instant are a truthful match; the page says plainly that camera film simulations are not copied |
 | 21 | what-is-halation | what is halation | halation, halation meaning, halation definition, define halation, film halation, halation vs bloom | High (tracker 2026-12-21: halation 4.4K, define/definition 720 each, meaning 320, what is 320; site already ranked 65–88 from guide 13) | Informational definition page; sends readers to guide 13 and Tungsten 800 |
+| 22 | best-y2k-photo-editor-apps-for-iphone | y2k photo editor | y2k photo editor app, 2000s photo editor, y2k picture editor, digicam editor | DataForSEO 2026-12-24 (US): y2k photo editor 1.6K, KD 7; 2000s photo editor 480, KD 0; y2k photo editor app 210, KD 0 | App-choice intent; the how-to queries (digicam filter, y2k camera filter) belong to guide 3. Competitor facts from App Store listings, Nov–Dec 2026 |
 
 ## Search Console review, 2026-12-07 (data 2026-09-06 to 2026-12-04)
 
@@ -201,7 +202,7 @@ film camera app, analog filter, retro filter, vintage camera app, old film look,
 - Title (30): `Vintage Photo Filter – Halatto` (keep).
 - Subtitle (30): `Film Grain & Old Camera Editor` (keep; covers film, grain, old camera, editor).
 - Keyword field (100): `disposable,digicam,y2k,retro,instant,analog,90s,ccd,date,stamp,light,leak,cam,aesthetic,35mm,lomo` (97 chars; no words that are already in the title/subtitle; no trademarks).
-- Do not put "Polaroid", "Kodak", "Fuji", "CineStill", "Huji" or "Dazz" in metadata. The website may mention competitor app names only in the comparison guides (best-vintage-camera-apps-for-iphone, apps-like-dazz-cam-for-iphone, huji-filter-for-photos-already-taken, mood-camera-vs-dazz-cam), factually and without claiming affiliation.
+- Do not put "Polaroid", "Kodak", "Fuji", "CineStill", "Huji" or "Dazz" in metadata. The website may mention competitor app names only in the comparison guides (best-vintage-camera-apps-for-iphone, apps-like-dazz-cam-for-iphone, huji-filter-for-photos-already-taken, mood-camera-vs-dazz-cam, best-y2k-photo-editor-apps-for-iphone), factually and without claiming affiliation.
 
 ---
 

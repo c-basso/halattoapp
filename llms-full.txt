@@ -54,6 +54,7 @@
 - [How to add a Polaroid-style frame to a photo on iPhone](https://halatto.app/guides/add-polaroid-frame-to-photo-on-iphone/): Add a Polaroid-style frame to an iPhone photo: the white instant card with the wide bottom edge, mini and wide cards, tilt, shadow and backdrop. Steps inside.
 - [Fujifilm-style filter for iPhone photos](https://halatto.app/guides/fujifilm-style-filter-on-iphone/): Get a Fujifilm-style film look on iPhone photos: cool green shadows and warm highlights of 90s consumer film, a disposable and a mini instant look. With steps.
 - [What is halation? The red glow around lights on film, explained](https://halatto.app/guides/what-is-halation/): Halation is the red-orange glow around bright lights on film. What it means, why it is red, how it differs from bloom and flare, and how to get the look.
+- [Best Y2K photo editor apps for iPhone](https://halatto.app/guides/best-y2k-photo-editor-apps-for-iphone/): Six Y2K photo editor apps for iPhone compared: which ones edit photos you already took, which only shoot, what is free, and which has stickers and collages.
 
 ## Guides in full (English)
 
@@ -587,6 +588,35 @@ A: No. Bloom is a soft, mostly white haze from a diffusion filter or the lens. H
 
 Q: Can I add halation to a photo I already took?
 A: Yes, with an editor that adds a halation or night film effect. In Halatto, open the photo and pick Tungsten 800.
+
+### Best Y2K photo editor apps for iPhone
+URL: https://halatto.app/guides/best-y2k-photo-editor-apps-for-iphone/
+
+The best Y2K photo editor depends on what you mean by Y2K. For stickers, text and collages, pick y2k: 2000s photo editor. For a lo-fi digicam look on photos and video with one payment, pick CoreCam. To turn photos you already took into 2000s digicam shots, with a hard flash and one look for the whole night, pick Halatto. If you only want to shoot new pictures, y2kam is the simplest.
+
+1. Open a night photo: Pick a photo with people in it, taken indoors or at night.
+2. Choose a digicam look: In the Looks strip compare Silver IX, Cyber Blue and Digi 2MP with the Before/After divider.
+3. Add the Digital flash: Open Flash, tap Digital and set Intensity until the faces stand out from the background.
+4. Stamp the date: Open Date stamp and choose a corner. The date is the day the photo was taken.
+5. Do the rest of the night: Save the edit as a recipe and use Develop the Roll on the other photos.
+
+Q: What is the best Y2K photo editor app for iPhone?
+A: For stickers and collages, y2k: 2000s photo editor. For a realistic digicam look on photos you already took, Halatto or CoreCam. For shooting only, y2kam.
+
+Q: Is there a free Y2K photo editor?
+A: Several are free to download with paid extras. Halatto gives you every look and effect for free up to a daily limit. Retrica lists most of its filters as free.
+
+Q: What do people use to edit photos in a 2000s style?
+A: Two kinds of app: digicam editors that copy the color, noise and flash of early digital cameras, and collage apps with stickers and text. Many posts use both, one after the other.
+
+Q: Can I make an old iPhone photo look like a 2000s digital camera?
+A: Yes. Any photo in your library works in an editor. Night and indoor pictures with people look the most convincing.
+
+Q: Is DigiCamFX the same as a Y2K photo editor?
+A: People use the name for the digicam look, and more than one app or web tool is called that. Check the developer name before you install or pay.
+
+Q: Is Halatto affiliated with the other apps here?
+A: No. Halatto is an independent app. The other apps are named only to compare what they do.
 
 ## How-to guides (日本語)
 - [日本語 guides hub](https://halatto.app/ja/guides/)
