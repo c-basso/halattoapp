@@ -114,6 +114,10 @@
       }
     ]
   },
+  "cta": {
+    "title": "Halattoでチェキ風に加工する",
+    "text": "カメラロールの写真を開いて、インスタントのルックを選び、フレームを付けて保存します。無料で試せます。"
+  },
   "tips": {
     "heading": "コツ",
     "items": [
@@ -155,7 +159,7 @@
     "best-vintage-camera-apps-for-iphone"
   ],
   "published": "2026-12-07",
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "before_after": {
     "subject": "並木道の真ん中で縁石に座る女性",
     "subject_framed": "ソファで笑う2人の友人",

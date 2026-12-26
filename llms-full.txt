@@ -22,7 +22,7 @@
 - App localized in 31 languages
 - On the App Store since November 2026
 - Public website: https://halatto.app/
-- Last website build date: 2026-12-24
+- Last website build date: 2026-12-26
 
 ## Main sections
 - [Home](https://halatto.app/): Product overview, how it works, FAQ, and App Store link
@@ -35,7 +35,7 @@
 - [All guides](https://halatto.app/guides/)
 - [How to make your iPhone photos look like film](https://halatto.app/guides/make-photos-look-like-film-on-iphone/): How to edit iPhone photos to look like film: what a film look really is (color, grain, lens, age), the free Photos method, and a one-tap way in an editor.
 - [Disposable camera filter for iPhone photos you already took](https://halatto.app/guides/disposable-camera-filter-on-iphone/): Get the disposable camera look on iPhone photos you already took: warm color, grain, a soft plastic lens, harsh flash and the orange date. Steps inside.
-- [Digital camera filter: the old Y2K digicam look on iPhone](https://halatto.app/guides/digicam-filter-y2k-photos-on-iphone/): Get the old digital camera look on iPhone photos: CCD color, sensor noise, cool whites and a hard flash of a 2000s digicam. Three looks, flash and steps.
+- [Digicam filter for iPhone: the old Y2K digital camera look](https://halatto.app/guides/digicam-filter-y2k-photos-on-iphone/): A digicam filter for iPhone photos: the old digital camera look with CCD color, sensor noise, cool whites and a hard 2000s flash. Three looks, flash and steps.
 - [How to make a photo look old on iPhone](https://halatto.app/guides/make-a-photo-look-old-on-iphone/): Make a photo look old or vintage on iPhone: fade, yellowing, dust, creases, crazed cracks and light leaks that turn a new picture into a print from a shoebox.
 - [How to add a date stamp to a photo on iPhone, new or already taken](https://halatto.app/guides/add-date-stamp-to-photo-on-iphone/): iPhone can't print the date on a photo. How to add a date stamp or timestamp to a new photo or one already taken: the orange film-camera date, step by step.
 - [Polaroid-style filter for iPhone: the instant photo look](https://halatto.app/guides/instant-photo-effect-on-iphone/): Give iPhone photos the instant-film look: soft color, glassy shadows and pastel highlights of folding, square and mini instant cameras. Steps and tips.
@@ -107,7 +107,7 @@ A: Yes. In Halatto use Develop the Roll and Develop all to put Snap 400 or Snap 
 Q: Why do disposable photos look green?
 A: Consumer film and cheap processing often shift shadows toward green, especially under fluorescent light. Snap 400 recreates that tint.
 
-### Digital camera filter: the old Y2K digicam look on iPhone
+### Digicam filter for iPhone: the old Y2K digital camera look
 URL: https://halatto.app/guides/digicam-filter-y2k-photos-on-iphone/
 
 The Y2K digicam look comes from small CCD sensors and a hard built-in flash: punchy or cool color, digital noise, blown highlights and a slightly smeared, low-resolution JPEG. In Halatto, open the photo, pick Silver IX (warm, pink skin), Cyber Blue (blue whites, contrast) or Digi 2MP (early CCD with JPEG blocks and light streaks), then add the Digital flash.
@@ -170,17 +170,26 @@ URL: https://halatto.app/guides/add-date-stamp-to-photo-on-iphone/
 
 The iPhone Camera and Photos apps store the date and time in the photo's info but cannot print a date stamp or timestamp on the picture. In Halatto, open the photo, tap Date stamp and pick a corner: the orange date is read from the day the photo was taken, in the '26 11 19 style of film cameras. Adjust Direction, Color and Size, then save. It works the same on a photo you took a minute ago and on one from years back.
 
-1. Open the photo: Pick the photo in Halatto. Optionally choose a film look first so the date sits on film color.
+1. Open the photo: Open Halatto and pick the photo from your Camera Roll, or share it from Photos. Optionally choose a film look first so the date sits on film color.
 2. Open Date stamp: Tap Date stamp and choose one of the four corners. The off icon removes it.
 3. Set direction: Use Direction for a horizontal date, or a vertical one going up or down along the edge.
 4. Adjust color and size: Drag Color to move from classic orange toward yellow or green, and Size to make it smaller or bigger.
 5. Save: Tap the checkmark and save or share the photo.
 
-Q: How do I put a time stamp on a photo on iPhone?
+Q: How do I add a timestamp to iPhone photos?
 A: The Camera and Photos apps cannot print one, so you need an app that draws it on the picture. For the orange film-camera date, open the photo in Halatto and tap Date stamp. For a plain date and clock time used as a record, use a timestamp utility app.
 
 Q: Can the iPhone Camera take a date-stamped photo?
 A: No. The Camera saves the date and time in the photo's information but does not print them on the image. Take the photo, then add the date in Halatto; a photo taken today gets today's date.
+
+Q: Do iPhone photos have a date stamp?
+A: They have a saved date, not a printed one. Swipe up on a photo in Photos to read the date and time. Nothing is drawn on the image until you add a date stamp in an app.
+
+Q: How do I enable timestamps on photos on my iPhone?
+A: There is nothing to enable. iOS saves the date and time with every photo, but neither Settings nor the Camera has a switch that prints them on the picture. Add the date after shooting, in an app such as Halatto.
+
+Q: How can I find the original date and time of a photo?
+A: Open the photo in Photos and swipe up, or tap the i button. The original date and time are shown there. Halatto uses the same date for the stamp.
 
 Q: Can I add a date stamp to a photo already taken?
 A: Yes. Open any photo from your library in Halatto and tap Date stamp. The date comes from the day the photo was taken, so a picture from last summer gets last summer's date, not today's.
@@ -199,11 +208,21 @@ URL: https://halatto.app/guides/instant-photo-effect-on-iphone/
 
 Instant film has soft contrast, glassy or tinted shadows and pastel highlights. In Halatto pick SX Fold (folding instant: deep blue shadows, lilac highlights), Square 600 (boxy instant: green shadows, pink highlights) or Mini Instant (credit-card prints: clear, bright, a little cool), then crop to a square or portrait and add light aging. Halatto is not affiliated with Polaroid or Fujifilm.
 
-1. Open the photo: Pick a portrait, a friend shot or a soft daylight scene.
+1. Open the photo: Open Halatto and pick a photo from your Camera Roll: a portrait, a friend shot or a soft daylight scene.
 2. Pick an instant look: Choose SX Fold, Square 600 or Mini Instant in the Looks strip.
 3. Crop: Crop to a square for SX Fold or Square 600, or to a tall portrait for Mini Instant.
-4. Age it a little: Open Aging and try Faded print with a little Sunlight for an older print.
-5. Save or share: Save the photo or export a before-and-after video.
+4. Add the frame: Open Frame and pick Instant for a square print, Mini for a credit-card print, or Wide.
+5. Age it a little: Open Aging and try Faded print with a little Sunlight for an older print.
+6. Save or share: Save the photo or export a before-and-after video.
+
+Q: Is there a Polaroid filter for iPhone photos I already took?
+A: Yes. Halatto is an editor first: open any photo from your library, pick SX Fold, Square 600 or Mini Instant, then add the frame. It is free to try up to a daily limit. Halatto is not affiliated with Polaroid.
+
+Q: How do I make an iPhone photo look like a Polaroid?
+A: Change three things: instant-film color, a square or tall crop, and a white frame with a wider bottom margin. In Halatto that is an instant look, Crop and the Frame tool.
+
+Q: Is there a Polaroid camera for iPhone?
+A: Not one built into the phone. There are instant printers that connect to an iPhone and print a photo on real instant film, and there are filters that give the photo on your screen the instant look. Halatto is the second kind: it edits the picture and prints nothing.
 
 Q: Is there an official Polaroid filter?
 A: Polaroid's own app is for its cameras and printers. Halatto offers instant-film styles and is not affiliated with Polaroid.
@@ -217,19 +236,25 @@ A: Yes. The Frame tool puts the photo on an instant card with the wider bottom m
 ### How to add film grain to a photo on iPhone
 URL: https://halatto.app/guides/add-film-grain-to-a-photo-on-iphone/
 
-The Photos app has no grain or noise slider. In Halatto, open the photo and pick any look: each film or camera has its own grain built in, and you can raise or lower the grain and film age after you pick it. For a modern photo with just texture, choose a subtle look like Mini Instant, lower its strength and raise grain.
+Photos cannot add grain to most pictures: it has no grain slider, and the Grain control in Photographic Styles works only on photos shot with an iPhone 18 Pro. In Halatto, open the photo and pick any look: each film or camera has its own grain built in, and you can raise or lower the grain and film age after you pick it. For a modern photo with just texture, choose a subtle look like Mini Instant, lower its strength and raise grain.
 
-1. Open the photo: Pick a photo in Halatto or share it from Photos.
+1. Open the photo: Open Halatto and pick a photo from your Camera Roll, or share it from Photos.
 2. Pick a look: Choose a film look from the Looks strip; its grain is applied with it.
 3. Set grain and film age: Raise grain for a faster, coarser film; raise film age for fade and wear.
 4. Check at 100%: Pinch to zoom in on a face or a shadow to see if the grain looks natural.
 5. Save: Save or share. Grain survives compression best on photos you send at full size.
 
 Q: What is the best grain filter for iPhone?
-A: One that ties grain to a film look, so it is finer on slow film and coarser on fast film, and lets you set the amount. In Halatto every look has its own grain and a Grain slider; the Photos app has none.
+A: One that ties grain to a film look, so it is finer on slow film and coarser on fast film, and lets you set the amount. In Halatto every look has its own grain and a Grain slider; the Photos app has none for photos you already have.
 
 Q: How do I make a picture grainy on iPhone?
-A: Photos cannot add grain. Open the picture in Halatto, pick a look and raise grain. For a heavy grainy photo effect use Mju 35 or Tungsten 800; for a light 35mm film grain use Titan 38.
+A: On most iPhones Photos cannot add grain. Open the picture in Halatto, pick a look and raise grain. For a heavy grainy photo effect use Mju 35 or Tungsten 800; for a light 35mm film grain use Titan 38.
+
+Q: How do I add grain to a photo already taken on iPhone?
+A: Open it in Halatto, pick a look and set the grain. This works on any photo in your library, whichever phone or camera took it.
+
+Q: Why do people add grain to photos?
+A: Grain makes a clean digital photo feel like a print. It hides over-sharpening and plastic-looking skin, ties the tones together and suggests a film camera.
 
 Q: Do I need a film grain overlay?
 A: No. A grain overlay is a texture file you blend over a picture in a desktop editor. In Halatto the grain is part of the look, so there is no file to download or blend.
@@ -681,4 +706,4 @@ It is free to download, and every look and effect works up to a daily limit. A s
 - Privacy: https://halatto.app/privacy.html
 - Terms: https://halatto.app/terms.html
 
-Last updated: 2026-12-24
+Last updated: 2026-12-26

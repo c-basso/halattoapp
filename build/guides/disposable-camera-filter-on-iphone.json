@@ -115,10 +115,11 @@
     "90s-photo-filter-on-iphone",
     "add-date-stamp-to-photo-on-iphone",
     "apply-the-same-filter-to-multiple-photos-on-iphone",
-    "huji-filter-for-photos-already-taken"
+    "huji-filter-for-photos-already-taken",
+    "add-film-grain-to-a-photo-on-iphone"
   ],
   "published": "2026-11-21",
-  "updated": "2026-11-27",
+  "updated": "2026-12-26",
   "before_after": {
     "subject": "Friends raising a toast at an outdoor party"
   }

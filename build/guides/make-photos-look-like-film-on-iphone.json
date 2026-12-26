@@ -35,10 +35,9 @@
       "note": "If you only change color, the photo looks filtered, not shot on film. Grain and lens softness do most of the work."
     },
     {
-      "heading": "The free way: edit in the Photos app",
+      "heading": "Without an app: what the Photos app can do",
       "paragraphs": [
-        "Open the photo, tap Edit and use Adjust. Lower Contrast and Brilliance slightly, raise Warmth, drop Highlights, nudge Black Point down, and add a small Vignette. Save.",
-        "You will get a warmer, softer picture, but Photos has no grain, no light leaks and no lens softness, so the result usually looks like a filter rather than a print. Exact slider values for three looks are in the guide on making iPhone photos look like film without an app, linked below."
+        "Photos can change the color: in Edit, lower Contrast and Highlights, raise Warmth and add a small Vignette. It has no grain, light leaks or lens softness, so the result looks like a filter rather than a print. Exact slider values for three looks are in the guide on making iPhone photos look like film without an app, linked below."
       ]
     },
     {
@@ -148,10 +147,11 @@
     "make-iphone-photos-look-like-film-without-an-app",
     "disposable-camera-filter-on-iphone",
     "add-film-grain-to-a-photo-on-iphone",
-    "fujifilm-style-filter-on-iphone"
+    "fujifilm-style-filter-on-iphone",
+    "instant-photo-effect-on-iphone"
   ],
   "published": "2026-11-21",
-  "updated": "2026-12-07",
+  "updated": "2026-12-26",
   "before_after": {
     "subject": "Three friends in holiday outfits sitting by a decorated door"
   }

@@ -2,7 +2,7 @@
   "priority": 5,
   "keyword": "add date stamp to photo iphone",
   "ct": "datestamp",
-  "keywords": "add date stamp to photo iphone, orange date stamp, timestamp on photo iphone, date on photo like old camera, 90s date stamp, retro date stamp, add date to photo already taken, how to date stamp a photo on iphone, add date to photo iphone, time stamp on iphone photo, how to timestamp photos on iphone, add timestamp to photo iphone, date and time on photo iphone, take a photo with date stamp iphone",
+  "keywords": "add date stamp to photo iphone, orange date stamp, timestamp on photo iphone, date on photo like old camera, 90s date stamp, retro date stamp, add date to photo already taken, how to date stamp a photo on iphone, add date to photo iphone, time stamp on iphone photo, how to timestamp photos on iphone, add timestamp to photo iphone, date and time on photo iphone, take a photo with date stamp iphone, how to date stamp photos on iphone, iphone photos with date stamp, how to add timestamp to iphone photos",
   "title": "How to Add a Date Stamp or Timestamp to a Photo on iPhone",
   "description": "iPhone can't print the date on a photo. How to add a date stamp or timestamp to a new photo or one already taken: the orange film-camera date, step by step.",
   "h1": "How to add a date stamp to a photo on iPhone, new or already taken",
@@ -25,6 +25,13 @@
       "paragraphs": [
         "No. Swipe up on a photo in Photos (or tap the i button) and you will see the date and time, which you can also adjust. That information lives in the file's metadata; it is not drawn on the image, and it disappears in many apps and screenshots.",
         "To make the date part of the picture you need an app that draws it on. Utility apps put a plain timestamp on photos for documentation. Halatto draws the retro orange one, matched to film looks."
+      ]
+    },
+    {
+      "heading": "Do iPhone photos have a date stamp?",
+      "paragraphs": [
+        "Every iPhone photo has the date and time saved with it, but not printed on it. To see them, open the photo in Photos and swipe up, or tap the i button. If the date is wrong, for example after a trip across time zones, you can correct it there.",
+        "That saved date is what a date stamp app reads. Halatto takes it and draws it in a corner of the picture, so the stamp shows the day the photo was really taken."
       ]
     },
     {
@@ -71,13 +78,13 @@
     }
   ],
   "steps": {
-    "heading": "Step by step: date stamp in Halatto",
+    "heading": "How to date stamp photos on iPhone: step by step",
     "intro": "Thirty seconds.",
     "total_time": "PT1M",
     "items": [
       {
         "name": "Open the photo",
-        "text": "Pick the photo in Halatto. Optionally choose a film look first so the date sits on film color."
+        "text": "Open Halatto and pick the photo from your Camera Roll, or share it from Photos. Optionally choose a film look first so the date sits on film color."
       },
       {
         "name": "Open Date stamp",
@@ -97,6 +104,10 @@
       }
     ]
   },
+  "cta": {
+    "title": "Stamp the date in Halatto",
+    "text": "Open a photo from your Camera Roll, tap Date stamp, pick a corner and save. Free to try."
+  },
   "tips": {
     "heading": "Tips",
     "items": [
@@ -108,12 +119,24 @@
   },
   "faq": [
     {
-      "question": "How do I put a time stamp on a photo on iPhone?",
+      "question": "How do I add a timestamp to iPhone photos?",
       "answer": "The Camera and Photos apps cannot print one, so you need an app that draws it on the picture. For the orange film-camera date, open the photo in Halatto and tap Date stamp. For a plain date and clock time used as a record, use a timestamp utility app."
     },
     {
       "question": "Can the iPhone Camera take a date-stamped photo?",
       "answer": "No. The Camera saves the date and time in the photo's information but does not print them on the image. Take the photo, then add the date in Halatto; a photo taken today gets today's date."
+    },
+    {
+      "question": "Do iPhone photos have a date stamp?",
+      "answer": "They have a saved date, not a printed one. Swipe up on a photo in Photos to read the date and time. Nothing is drawn on the image until you add a date stamp in an app."
+    },
+    {
+      "question": "How do I enable timestamps on photos on my iPhone?",
+      "answer": "There is nothing to enable. iOS saves the date and time with every photo, but neither Settings nor the Camera has a switch that prints them on the picture. Add the date after shooting, in an app such as Halatto."
+    },
+    {
+      "question": "How can I find the original date and time of a photo?",
+      "answer": "Open the photo in Photos and swipe up, or tap the i button. The original date and time are shown there. Halatto uses the same date for the stamp."
     },
     {
       "question": "Can I add a date stamp to a photo already taken?",
@@ -139,7 +162,7 @@
     "make-a-photo-look-old-on-iphone"
   ],
   "published": "2026-11-21",
-  "updated": "2026-12-07",
+  "updated": "2026-12-26",
   "before_after": {
     "subject": "A group of friends on a rooftop at dusk",
     "caption": "The same photo before and after the Snap 400 look in Halatto. The date stamp goes on top of a look.",

@@ -178,10 +178,11 @@
   "related": [
     "make-photos-look-like-film-on-iphone",
     "add-film-grain-to-a-photo-on-iphone",
-    "apply-the-same-filter-to-multiple-photos-on-iphone"
+    "apply-the-same-filter-to-multiple-photos-on-iphone",
+    "add-date-stamp-to-photo-on-iphone"
   ],
   "published": "2026-11-21",
-  "updated": "2026-12-07",
+  "updated": "2026-12-26",
   "before_after": {
     "subject": "Newlyweds walking down a city street"
   }

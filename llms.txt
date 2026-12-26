@@ -22,7 +22,7 @@
 - App localized in 31 languages
 - On the App Store since November 2026
 - Public website: https://halatto.app/
-- Last website build date: 2026-12-24
+- Last website build date: 2026-12-26
 
 ## Main sections
 - [Home](https://halatto.app/): Product overview, how it works, FAQ, and App Store link
@@ -35,7 +35,7 @@
 - [All guides](https://halatto.app/guides/)
 - [How to make your iPhone photos look like film](https://halatto.app/guides/make-photos-look-like-film-on-iphone/): How to edit iPhone photos to look like film: what a film look really is (color, grain, lens, age), the free Photos method, and a one-tap way in an editor.
 - [Disposable camera filter for iPhone photos you already took](https://halatto.app/guides/disposable-camera-filter-on-iphone/): Get the disposable camera look on iPhone photos you already took: warm color, grain, a soft plastic lens, harsh flash and the orange date. Steps inside.
-- [Digital camera filter: the old Y2K digicam look on iPhone](https://halatto.app/guides/digicam-filter-y2k-photos-on-iphone/): Get the old digital camera look on iPhone photos: CCD color, sensor noise, cool whites and a hard flash of a 2000s digicam. Three looks, flash and steps.
+- [Digicam filter for iPhone: the old Y2K digital camera look](https://halatto.app/guides/digicam-filter-y2k-photos-on-iphone/): A digicam filter for iPhone photos: the old digital camera look with CCD color, sensor noise, cool whites and a hard 2000s flash. Three looks, flash and steps.
 - [How to make a photo look old on iPhone](https://halatto.app/guides/make-a-photo-look-old-on-iphone/): Make a photo look old or vintage on iPhone: fade, yellowing, dust, creases, crazed cracks and light leaks that turn a new picture into a print from a shoebox.
 - [How to add a date stamp to a photo on iPhone, new or already taken](https://halatto.app/guides/add-date-stamp-to-photo-on-iphone/): iPhone can't print the date on a photo. How to add a date stamp or timestamp to a new photo or one already taken: the orange film-camera date, step by step.
 - [Polaroid-style filter for iPhone: the instant photo look](https://halatto.app/guides/instant-photo-effect-on-iphone/): Give iPhone photos the instant-film look: soft color, glassy shadows and pastel highlights of folding, square and mini instant cameras. Steps and tips.
@@ -67,4 +67,4 @@
 - Privacy: https://halatto.app/privacy.html
 - Terms: https://halatto.app/terms.html
 
-Last updated: 2026-12-24
+Last updated: 2026-12-26
