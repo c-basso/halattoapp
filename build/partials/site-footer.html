@@ -38,6 +38,7 @@
           <nav class="footer-col" aria-label="{{footer.col_company}}">
             <p class="footer-col-title">{{footer.col_company}}</p>
             <ul>
+              {{#if pages.about}}<li><a href="{{pages.about.url|path}}">{{footer.about_text}}</a></li>{{/if}}
               <li><a href="{{footer.privacy_url}}">{{footer.privacy_link}}</a></li>
               <li><a href="{{footer.terms_url}}">{{footer.terms_link}}</a></li>
               <li><a href="{{footer.developer_url}}" target="_blank" rel="noopener noreferrer">{{footer.developer_link}}</a></li>

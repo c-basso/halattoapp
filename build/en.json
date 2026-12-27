@@ -486,7 +486,8 @@
         "icon": "pin"
       }
     ],
-    "social_label": "Halatto on social media"
+    "social_label": "Halatto on social media",
+    "about_text": "About Halatto"
   },
   "seo": {
     "breadcrumb_home": "Home",
@@ -698,5 +699,56 @@
       "App localized in 31 languages",
       "On the App Store since November 2026"
     ]
+  },
+  "about": {
+    "title": "About Halatto: Who Makes the App and How It Handles Photos",
+    "description": "Halatto is an iPhone vintage photo editor by independent developer Vladimir Ivakhnenko (c-basso): what the app does, how it treats your photos, and contact.",
+    "keywords": "about halatto, halatto developer, c-basso, vladimir ivakhnenko, halatto contact",
+    "eyebrow": "About",
+    "h1": "About Halatto",
+    "in_short_label": "In short",
+    "in_short": "Halatto is an iPhone photo editor that makes photos you already took look shot on film or an old camera. It is built and maintained by one independent developer, Vladimir Ivakhnenko, who publishes apps on the App Store as c-basso.",
+    "who": {
+      "heading": "Who makes the app",
+      "text": "Halatto is made by Vladimir Ivakhnenko, an independent iOS developer. The apps are published under the name c-basso. The same person builds the app, answers support email and writes the guides on this site.",
+      "site_label": "Developer website:",
+      "site_url": "https://c-basso.xyz/",
+      "site_name": "c-basso.xyz",
+      "store_label": "All apps by the developer:",
+      "store_link": "Vladimir Ivakhnenko on the App Store",
+      "app_label": "This app:",
+      "app_link": "Vintage Photo Filter – Halatto on the App Store"
+    },
+    "app": {
+      "heading": "The app",
+      "facts": [
+        "First released on the App Store on November 20, 2026.",
+        "iPhone only; requires iOS 18.6 or later. The interface is available in English and 30 more languages.",
+        "Free to try: every look, filter and effect works without paying, up to a daily limit. A subscription or a one-time lifetime purchase removes the limit.",
+        "What it does: puts one of 14 old-camera looks (35mm film, disposable, instant, toy camera, Y2K digicam) on a photo from your library, then adds grain, aging, light leaks, a flash, a frame or the orange date stamp. One look can go on a whole set of photos at once."
+      ]
+    },
+    "data": {
+      "heading": "How the app handles your photos",
+      "paragraphs": [
+        "Photos are edited on your iPhone. They are not uploaded to a server, and the app works without an account.",
+        "The App Store privacy label lists purchases, identifiers, usage data and diagnostics, all as data not linked to you. Third-party analytics services in the app may collect anonymized usage data; the privacy policy describes this."
+      ],
+      "links_lead": "Details:"
+    },
+    "guides": {
+      "heading": "How the guides on this site are written",
+      "paragraphs": [
+        "The guides are written by the developer. They describe what Halatto and iOS actually do, with the tools named as they appear in the app.",
+        "Every before-and-after picture is a real photo developed by the app's own engine; nothing is drawn or simulated. Where a free method in the Photos app is enough, the guide says so. Facts about other apps come from their App Store listings and carry the month they were checked.",
+        "When the app changes, the guides are updated, and the date at the top of each guide changes with them. Guides in other languages are translations of the English versions."
+      ]
+    },
+    "other_apps_heading": "Other apps by the developer",
+    "other_apps_lead": "The same developer also makes:",
+    "contact": {
+      "heading": "Contact",
+      "text": "Questions, bug reports, feature requests or press: write to"
+    }
   }
 }

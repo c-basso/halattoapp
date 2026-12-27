@@ -748,6 +748,10 @@ body::after {
 .footer-col ul, .footer-languages ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; }
 .footer-col a, .footer-languages a { font-size: 14px; color: var(--cream-2); text-decoration: none; }
 .footer-col a:hover, .footer-languages a:hover { color: var(--sun); }
+/* Languages: one row under the columns, wrapping when there are many. */
+.footer-languages { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 24px; }
+.footer-languages .footer-col-title { margin: 0; }
+.footer-languages ul { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .footer-all { font-weight: 700; color: var(--sun) !important; }
 .footer-bottom {
   max-width: var(--max);

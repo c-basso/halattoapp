@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="{{meta.html_lang}}" dir="{{meta.html_dir}}">
+  <head>
+{{> head}}
+  </head>
+  <body class="page-guide page-about">
+{{> site-header}}
+
+    <main id="main" class="guide-layout">
+      <nav class="breadcrumbs" aria-label="{{guides.labels.breadcrumb_aria}}">
+        <ol>
+          <li><a href="{{nav.home_url}}">{{guides.labels.home}}</a></li>
+          <li aria-current="page">{{footer.about_text}}</li>
+        </ol>
+      </nav>
+
+      <article class="guide-article">
+        <header class="guide-header">
+          <p class="guide-tag">{{about.eyebrow}}</p>
+          <h1>{{about.h1}}</h1>
+          <p class="guide-meta">
+            {{#if guides.author.name}}{{guides.labels.by}} {{guides.author.name}} · {{/if}}{{guides.labels.updated}} <time datetime="{{page.updated_iso}}">{{page.updated_label}}</time>
+          </p>
+          <div class="quick-answer">
+            <p class="quick-answer-label">{{about.in_short_label}}</p>
+            <p>{{about.in_short}}</p>
+          </div>
+        </header>
+
+        <div class="guide-body">
+          <section class="guide-section" id="developer">
+            <h2>{{about.who.heading}}</h2>
+            <p>{{about.who.text}}</p>
+            <ul>
+              <li>{{about.who.site_label}} <a href="{{about.who.site_url|attr}}" rel="me">{{about.who.site_name}}</a></li>
+              <li>{{about.who.store_label}} <a href="{{footer.developer_url|attr}}" target="_blank" rel="noopener noreferrer me">{{about.who.store_link}}</a></li>
+              <li>{{about.who.app_label}} <a href="{{header.download_url|fill:place=link|attr}}" target="_blank" rel="noopener noreferrer">{{about.who.app_link}}</a></li>
+            </ul>
+          </section>
+
+          <section class="guide-section" id="app">
+            <h2>{{about.app.heading}}</h2>
+            <ul>
+              {{#each about.app.facts as |item|}}<li>{{item}}</li>{{/each}}
+            </ul>
+          </section>
+
+          <section class="guide-section" id="privacy">
+            <h2>{{about.data.heading}}</h2>
+            {{#each about.data.paragraphs as |para|}}
+            <p>{{para}}</p>
+            {{/each}}
+            <p>{{about.data.links_lead}} <a href="{{footer.privacy_url}}">{{footer.privacy_link}}</a> · <a href="{{footer.terms_url}}">{{footer.terms_link}}</a></p>
+          </section>
+
+          <section class="guide-section" id="guides">
+            <h2>{{about.guides.heading}}</h2>
+            {{#each about.guides.paragraphs as |para|}}
+            <p>{{para}}</p>
+            {{/each}}
+            <p><a class="pill-link" href="{{footer.guides_hub_url}}">{{footer.all_guides}}</a></p>
+          </section>
+
+          {{#if other_sites.items}}
+          <section class="guide-section" id="other-apps">
+            <h2>{{about.other_apps_heading|attr}}</h2>
+            <p>{{about.other_apps_lead}}</p>
+            <ul>
+              {{#each other_sites.items as |item|}}
+              <li><a href="{{item.url|attr}}" hreflang="{{item.lang}}">{{item.name|attr}}</a>: {{item.text|attr}}</li>
+              {{/each}}
+            </ul>
+          </section>
+          {{/if}}
+
+          <section class="guide-section" id="contact">
+            <h2>{{about.contact.heading}}</h2>
+            <p>{{about.contact.text}} <a href="mailto:{{footer.contact_email}}">{{footer.contact_email}}</a></p>
+          </section>
+
+          <p class="guide-disclaimer">{{guides.labels.disclaimer}}</p>
+        </div>
+      </article>
+
+      <aside class="guide-aside">
+        <div class="aside-stack">
+          <div class="app-card">
+            <div class="app-card-head">
+              <img src="/img/app-icon.webp" alt="{{header.logo_alt}}" width="56" height="56" loading="lazy" decoding="async" />
+              <div>
+                <p class="app-card-name">{{header.app_name}}</p>
+                <p class="app-card-sub">{{download.card_sub}}</p>
+              </div>
+            </div>
+            {{#if download.rating_line}}<p class="app-card-rating">{{download.rating_line}}</p>{{/if}}
+{{> appstore-button place="aside"}}
+            <p class="app-card-note"><strong>{{download.price}}</strong> {{download.price_note}}</p>
+            <figure class="app-card-qr">
+              <span class="qr-tile"><img src="/img/app-store-qr.png" alt="{{download.qr_alt}}" width="56" height="56" loading="lazy" decoding="async" /></span>
+              <figcaption>{{download.qr_label}}</figcaption>
+            </figure>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+{{> site-footer}}
+{{> sticky-cta}}
+
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"AboutPage","name":{{about.title|json}},"description":{{about.description|json}},"url":{{page.url|json}},"inLanguage":{{meta.html_lang|json}},"dateModified":{{page.updated_iso|json}},"author":{"@type":"Person","name":{{guides.author.name|json}},"url":{{guides.author.url|json}}},"mainEntity":{{seo.structured_data.organization|json}}}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":{{guides.labels.home|json}},"item":{{nav.home_url|json}}},{"@type":"ListItem","position":2,"name":{{footer.about_text|json}},"item":{{page.url|json}}}]}
+    </script>
+
+    <script src="/site.js?v={{meta.version}}" defer></script>
+{{> analytics}}
+  </body>
+</html>

@@ -4,7 +4,7 @@
  */
 const fs = require('fs');
 const path = require('path');
-const { DEFAULT_LANGUAGE } = require('./constants');
+const { DEFAULT_LANGUAGE, URLS, ABOUT_SLUG, ABOUT_LANGUAGES } = require('./constants');
 
 const ROOT_DIR = path.join(__dirname, '..');
 
@@ -109,7 +109,39 @@ function prepareGuide(data, ctx) {
     article.author = guideAuthor(siteData) || article.publisher;
 }
 
+/**
+ * The About page is rendered with the shared head partial, which prints the home page's `meta`:
+ * give it its own title, description, canonical and language versions (`about` in the locale JSON).
+ */
+function prepareAbout(data) {
+    const { about } = data;
+    const url = data.pages.about.url;
+    const versions = URLS.filter(({ code }) => ABOUT_LANGUAGES.includes(code));
+    // "This page in other languages" in the footer: the About versions, not the home pages.
+    if (Array.isArray(data.meta.language_links)) {
+        data.meta.language_links = data.meta.language_links
+            .filter(({ code }) => ABOUT_LANGUAGES.includes(code))
+            .map((link) => ({ ...link, url: `${link.url}${ABOUT_SLUG}` }));
+    }
+    Object.assign(data.meta, {
+        title: about.title,
+        description: about.description,
+        keywords: about.keywords,
+        canonical: url,
+        og_url: url,
+        twitter_url: url,
+        og_title: about.title,
+        og_description: about.description,
+        twitter_title: about.title,
+        twitter_description: about.description,
+        alternate_languages: versions.map(({ code, hreflang, url: home }) => ({ code, hreflang, lang: hreflang, url: `${home}${ABOUT_SLUG}` })),
+        alternate_default: `${(versions.find(({ code }) => code === DEFAULT_LANGUAGE) || versions[0]).url}${ABOUT_SLUG}`
+    });
+    return data;
+}
+
 module.exports = {
+    prepareAbout,
     hooks: {
         guideCard,
         prepareHome,

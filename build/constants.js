@@ -149,6 +149,10 @@ const GUIDE_HUBS = GUIDE_LANGUAGES.map((lang) => ({
     outputPath: guideHubOutputPath(lang)
 }));
 
+/** The About page (build/about-template.html, `about` in the locale JSON) exists in the languages that have guides. */
+const ABOUT_SLUG = 'about/';
+const ABOUT_LANGUAGES = GUIDE_LANGUAGES;
+
 const ADDITIONAL_URLS = [
     `${SITE_URL}llms.txt`,
     `${SITE_URL}llms-full.txt`,
@@ -242,6 +246,8 @@ module.exports = {
     GUIDE_URLS,
     GUIDE_HUBS,
     GUIDE_LANGUAGES,
+    ABOUT_SLUG,
+    ABOUT_LANGUAGES,
     guideHubUrl,
     guideOutputPathFor,
     guideHubOutputPath,

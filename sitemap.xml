@@ -5,7 +5,7 @@
 
   <url>
     <loc>https://halatto.app/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://halatto.app/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://halatto.app/ja/" />
@@ -14,7 +14,7 @@
 
   <url>
     <loc>https://halatto.app/ja/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://halatto.app/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://halatto.app/ja/" />
@@ -413,6 +413,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://halatto.app/guides/remove-date-stamp-from-photo-on-iphone/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://halatto.app/ja/guides/remove-date-stamp-from-photo-on-iphone/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halatto.app/guides/remove-date-stamp-from-photo-on-iphone/" />
+  </url>
+
+  <url>
+    <loc>https://halatto.app/about/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://halatto.app/about/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://halatto.app/ja/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://halatto.app/about/" />
+  </url>
+
+  <url>
+    <loc>https://halatto.app/ja/about/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://halatto.app/about/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://halatto.app/ja/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://halatto.app/about/" />
   </url>
 
 </urlset>

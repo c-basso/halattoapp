@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover"
+    />
+    <title>Halattoについて｜開発者・アプリ・写真の扱い・お問い合わせ</title>
+    <meta
+      name="description"
+      content="Halattoは、個人開発者Vladimir Ivakhnenko（c-basso）が作っているiPhoneのレトロカメラ フィルターアプリです。アプリの概要、写真とデータの扱い、ガイドの書き方、お問い合わせ先をまとめています。"
+    />
+    <!-- App Store Smart App Banner -->
+    <meta name="apple-itunes-app" content="app-id=6758913511, affiliate-data=pt=118672082&amp;ct=web_ja_about_banner" />
+    <!-- Core SEO -->
+    <meta name="keywords" content="Halatto 開発者, Halattoについて, c-basso, Vladimir Ivakhnenko, Halatto お問い合わせ" />
+    <meta name="author" content="c-basso" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="bingbot" content="index, follow" />
+    <link rel="canonical" href="https://halatto.app/ja/about/" />
+    <link
+      rel="alternate"
+      type="text/plain"
+      href="/llms.txt"
+      title="LLM / AI summary of this site"
+    />
+
+    <!-- Alternate Language Links -->
+    
+    <link rel="alternate" hreflang="en" href="https://halatto.app/about/" />
+    
+    <link rel="alternate" hreflang="ja" href="https://halatto.app/ja/about/" />
+    
+    <link rel="alternate" hreflang="x-default" href="https://halatto.app/about/" />
+
+    <!-- PWA & Theming -->
+    <meta name="theme-color" content="#17120F" />
+    <meta name="msapplication-TileColor" content="#17120F" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Halattoについて｜開発者・アプリ・写真の扱い・お問い合わせ" />
+    <meta property="og:description" content="Halattoは、個人開発者Vladimir Ivakhnenko（c-basso）が作っているiPhoneのレトロカメラ フィルターアプリです。アプリの概要、写真とデータの扱い、ガイドの書き方、お問い合わせ先をまとめています。" />
+    <meta property="og:image" content="https://halatto.app/site_preview.png" />
+    <meta property="og:image:alt" content="Halattoアプリ：オレンジの日付入りのプリントを出すレトロカメラのイラストと「Your photos, shot on film.」の文字" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:logo" content="https://halatto.app/img/logo.webp" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://halatto.app/ja/about/" />
+    <meta property="og:site_name" content="Halatto" />
+    <meta property="og:locale" content="ja_JP" />
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://halatto.app/ja/about/" />
+    <meta name="twitter:title" content="Halattoについて｜開発者・アプリ・写真の扱い・お問い合わせ" />
+    <meta name="twitter:description" content="Halattoは、個人開発者Vladimir Ivakhnenko（c-basso）が作っているiPhoneのレトロカメラ フィルターアプリです。アプリの概要、写真とデータの扱い、ガイドの書き方、お問い合わせ先をまとめています。" />
+    <meta name="twitter:image" content="https://halatto.app/site_preview.png" />
+    <meta name="twitter:image:alt" content="Halattoアプリ：オレンジの日付入りのプリントを出すレトロカメラのイラストと「Your photos, shot on film.」の文字" />
+    <meta name="twitter:site" content="@c__basso" />
+    <meta name="twitter:creator" content="@c__basso" />
+    <meta name="twitter:image:width" content="1200" />
+    <meta name="twitter:image:height" content="630" />
+
+    <link rel="preconnect" href="https://apps.apple.com" />
+    <link rel="dns-prefetch" href="https://apps.apple.com" />
+    <link rel="preload" href="/fonts/michroma-latin.woff" as="font" type="font/woff" crossorigin />
+    <link rel="icon" type="image/x-icon" href="/img/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="/img/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon-96x96.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
+    <link rel="mask-icon" href="/img/favicon.svg" color="#17120F" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/img/web-app-manifest-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/img/web-app-manifest-512x512.png" />
+    <!-- Application Name -->
+    <meta name="application-name" content="Halatto – レトロカメラ フィルター" />
+
+    <link
+      rel="stylesheet"
+      href="/style.css?v=1798399371887"
+    />
+    <script>document.documentElement.classList.add('js');</script>
+    <!-- dev-links: on localhost / LAN dev servers, point absolute site links at the local copy (no effect in production) -->
+    <script>
+      (function () {
+        var h = location.hostname;
+        var isDev = h === 'localhost' || h === '127.0.0.1' || h === '[::1]' || h === '0.0.0.0' ||
+          /\.(local|localhost|test)$/.test(h) || /^(10|192\.168|172\.(1[6-9]|2\d|3[01]))\./.test(h);
+        if (!isDev) return;
+        var SITE = 'https://halatto.app';
+        var sel = 'a[href^="' + SITE + '"]';
+        function fix(root) {
+          root.querySelectorAll(sel).forEach(function (a) {
+            a.setAttribute('href', a.getAttribute('href').slice(SITE.length) || '/');
+          });
+        }
+        document.addEventListener('DOMContentLoaded', function () { fix(document); });
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest(sel);
+          if (a) a.setAttribute('href', a.getAttribute('href').slice(SITE.length) || '/');
+        }, true);
+      })();
+    </script>
+
+  </head>
+  <body class="page-guide page-about">
+      <header class="site-header">
+        <a class="brand" href="https://halatto.app/ja/">
+          <img class="brand-icon" src="/img/logo.webp" alt="" width="40" height="40" loading="eager" decoding="async" />
+          <span class="brand-name">HALATTO</span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+          <a href="https://halatto.app/ja/#looks">ルック</a>
+          <a href="https://halatto.app/ja/#screenshots">スクリーンショット</a>
+          <a href="https://halatto.app/ja/#how-it-works">使い方</a>
+          <a href="https://halatto.app/ja/guides/">ガイド</a>
+          <a href="https://halatto.app/ja/#faq">よくある質問</a>
+          <a class="nav-store" href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_about_nav&amp;mt=8" target="_blank" rel="noopener noreferrer">App Storeでダウンロード</a>
+        </nav>
+        <a class="header-cta" href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_about_header&amp;mt=8" target="_blank" rel="noopener noreferrer" aria-label="レトロカメラ フィルターアプリ Halatto をApp Storeでダウンロード">
+          <svg width="14" height="17" viewBox="14 8 14 26" aria-hidden="true"><path fill="currentColor" d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"/><path fill="currentColor" d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"/></svg>
+          <span>アプリを入手</span>
+        </a>
+        <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="メニュー">
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+      </header>
+
+
+    <main id="main" class="guide-layout">
+      <nav class="breadcrumbs" aria-label="パンくずリスト">
+        <ol>
+          <li><a href="https://halatto.app/ja/">ホーム</a></li>
+          <li aria-current="page">Halattoについて</li>
+        </ol>
+      </nav>
+
+      <article class="guide-article">
+        <header class="guide-header">
+          <p class="guide-tag">このサイトについて</p>
+          <h1>Halattoについて</h1>
+          <p class="guide-meta">
+            執筆 Vladimir Ivakhnenko · 更新日 <time datetime="2026-12-27">2026年12月27日</time>
+          </p>
+          <div class="quick-answer">
+            <p class="quick-answer-label">概要</p>
+            <p>Halattoは、すでに撮った写真をフィルムや古いカメラで撮ったような見た目にする、iPhoneの写真加工アプリです。個人開発者のVladimir Ivakhnenkoが開発と運営をしていて、App Storeではc-bassoの名前でアプリを公開しています。</p>
+          </div>
+        </header>
+
+        <div class="guide-body">
+          <section class="guide-section" id="developer">
+            <h2>開発者について</h2>
+            <p>Halattoは、個人でiOSアプリを開発しているVladimir Ivakhnenkoが作っています。アプリはc-bassoの名前で公開しています。アプリの開発、サポートメールへの返信、このサイトのガイドの執筆は、同じ開発者が行っています。</p>
+            <ul>
+              <li>開発者のサイト： <a href="https://c-basso.xyz/" rel="me">c-basso.xyz</a></li>
+              <li>開発者のすべてのアプリ： <a href="https://apps.apple.com/developer/id1239180595" target="_blank" rel="noopener noreferrer me">App StoreのVladimir Ivakhnenkoのページ</a></li>
+              <li>このアプリ： <a href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_about_link&amp;mt=8" target="_blank" rel="noopener noreferrer">App StoreのHalattoのページ</a></li>
+            </ul>
+          </section>
+
+          <section class="guide-section" id="app">
+            <h2>アプリについて</h2>
+            <ul>
+              <li>2026年11月20日にApp Storeで公開しました。</li><li>iPhone専用で、iOS 18.6以降が必要です。日本語を含む31言語に対応しています。</li><li>無料で試せます。すべてのルック、フィルター、エフェクトを、1日の上限まで無料で使えます。サブスクリプションまたは買い切りで、上限がなくなります。</li><li>できること：ライブラリの写真に、14種類の古いカメラのルック（35mmフィルム、使い捨てカメラ、インスタント、トイカメラ、Y2Kデジカメ）をかけて、粒子、経年劣化、ライトリーク、フラッシュ、フレーム、オレンジの日付スタンプを足せます。同じルックを、複数の写真にまとめてかけることもできます。</li>
+            </ul>
+          </section>
+
+          <section class="guide-section" id="privacy">
+            <h2>写真とデータの扱い</h2>
+            
+            <p>写真の編集はiPhoneの中で行います。写真がサーバーにアップロードされることはなく、アカウントも必要ありません。</p>
+            
+            <p>App Storeのプライバシー表示には、購入、ID、使用状況データ、診断が「ユーザに関連付けられないデータ」として記載されています。アプリ内の外部の解析サービスが、匿名化された使用状況データを収集することがあります。詳しくはプライバシーポリシーに記載しています。</p>
+            
+            <p>詳しくは： <a href="/privacy.html">プライバシーポリシー</a> · <a href="/terms.html">利用規約</a></p>
+          </section>
+
+          <section class="guide-section" id="guides">
+            <h2>このサイトのガイドについて</h2>
+            
+            <p>ガイドは開発者が書いています。HalattoとiOSで実際にできることを、アプリに表示されるとおりのツール名で説明しています。</p>
+            
+            <p>加工前と加工後の画像は、すべて実際の写真をアプリのエンジンで処理したものです。描き足したり、効果を合成したりはしていません。「写真」アプリの無料の方法で足りる場合は、そのように書いています。ほかのアプリについての情報はApp Storeのページで確認し、確認した月を記載しています。</p>
+            
+            <p>アプリが変わったときはガイドも更新し、各ガイドの上部の日付も変わります。日本語のガイドは、英語版を翻訳したものです。</p>
+            
+            <p><a class="pill-link" href="https://halatto.app/ja/guides/">すべてのガイド</a></p>
+          </section>
+
+          
+          <section class="guide-section" id="other-apps">
+            <h2>同じ開発者のほかのアプリ</h2>
+            <p>同じ開発者が、次のアプリも作っています。</p>
+            <ul>
+              
+              <li><a href="https://bluetoothfinderapp.com/jp/" hreflang="ja">Bluetooth Finder</a>: Bluetooth 探す アプリ（無料）｜Bluetooth Finder – イヤホン・AirPodsを探す</li>
+              
+              <li><a href="https://extractaudioapp.com/ja/" hreflang="ja">動画から音声抽出⁺</a>: iPhoneで動画から音声を抽出｜MP3・M4A変換アプリ（無料）</li>
+              
+              <li><a href="https://extractframeapp.com/ja/" hreflang="ja">Grab Frame from Video Clips</a>: iPhone 動画から写真・フレームキャプチャ | Grab Frame</li>
+              
+              <li><a href="https://volumeboosting.com/ja/" hreflang="ja">Increase Volume – 音の強化</a>: iPhoneで動画・録音の音量を上げるアプリ｜音量ブースター（最大10倍）</li>
+              
+              <li><a href="https://clearwaveapp.com/" hreflang="en">Clear Wave – Speaker Fix &amp; Water Eject</a>: Clear Wave – Water Eject &amp; Speaker Cleaner App for iPhone</li>
+              
+              <li><a href="https://cvbuilderapp.com/jp/" hreflang="ja">CV Builder</a>: 英文レジュメ・CV作成アプリ（iPhone）| 100+テンプレート、PDF出力</li>
+              
+              <li><a href="https://drmn.xyz/ja/" hreflang="ja">DRMN</a>: DRMN 睡眠サウンドマシン — iPhoneで快眠サウンド</li>
+              
+              <li><a href="https://facespinner.com/" hreflang="en">Spinner Wheel Names</a>: Random Name Picker &amp; Face Roulette</li>
+              
+              <li><a href="https://makeblur.com/jp/" hreflang="ja">Make Blur</a>: iPhoneで写真の背景ぼかし｜撮った後から無料でできる</li>
+              
+              <li><a href="https://rington101.com/" hreflang="en">RingTon101</a>: iPhone Ringtone Maker – Make Any Song or Video a Ringtone</li>
+              
+              <li><a href="https://compressvideoapp.com/ja/" hreflang="ja">Compress Video</a>: iPhoneの動画圧縮アプリ｜無料・アップロードなしで容量を小さく</li>
+              
+              <li><a href="https://video2gifapp.com/" hreflang="en">Make Video to GIF</a>: Video to GIF Converter for iPhone</li>
+              
+            </ul>
+          </section>
+          
+
+          <section class="guide-section" id="contact">
+            <h2>お問い合わせ</h2>
+            <p>ご質問、不具合のご報告、ご要望、取材のご連絡は、こちらのメールアドレスへお願いします： <a href="mailto:c-basso@ya.ru">c-basso@ya.ru</a></p>
+          </section>
+
+          <p class="guide-disclaimer">Halattoは独立したアプリです。Apple、Kodak、富士フイルム、Polaroid、Olympus、CineStill、そのほかのカメラ・フィルムのブランドとは関係がありません。ブランド名や「写ルンです」「チェキ」などの名称は、見た目の傾向を説明するためだけに使っています。</p>
+        </div>
+      </article>
+
+      <aside class="guide-aside">
+        <div class="aside-stack">
+          <div class="app-card">
+            <div class="app-card-head">
+              <img src="/img/app-icon.webp" alt="Halattoのアプリアイコン：銀色のレトロカメラ" width="56" height="56" loading="lazy" decoding="async" />
+              <div>
+                <p class="app-card-name">Halatto</p>
+                <p class="app-card-sub">iPhoneのレトロカメラ フィルター</p>
+              </div>
+            </div>
+            
+              <a
+                class="store-button"
+                href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_about_aside&amp;mt=8"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="レトロカメラ フィルターアプリ Halatto をApp Storeでダウンロード"
+              >
+                <svg
+                  class="store-button-icon"
+                  width="20"
+                  height="24"
+                  viewBox="14 8 14 26"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"
+                  />
+                  <path
+                    fill="currentColor"
+                    d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"
+                  />
+                </svg>
+                <span>App Storeでダウンロード</span>
+              </a>
+
+            <p class="app-card-note"><strong>無料で試せます。</strong> サブスクリプションまたは買い切りで、1日の上限がなくなります。</p>
+            <figure class="app-card-qr">
+              <span class="qr-tile"><img src="/img/app-store-qr.png" alt="App StoreのHalattoへのQRコード" width="56" height="56" loading="lazy" decoding="async" /></span>
+              <figcaption>iPhoneで読み取る</figcaption>
+            </figure>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <a class="footer-logo" href="https://halatto.app/ja/">
+              <img src="/img/logo.webp" alt="" width="44" height="44" loading="lazy" decoding="async" />
+              <span>Halatto</span>
+            </a>
+            <p class="footer-tagline">iPhoneのレトロカメラ フィルター。フィルム、使い捨てカメラ、インスタント、トイカメラ、Y2Kデジカメのルックに、粒子、ライトリーク、日付スタンプ。</p>
+            <a class="footer-store" href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_about_footer&amp;mt=8" target="_blank" rel="noopener noreferrer" aria-label="レトロカメラ フィルターアプリ Halatto をApp Storeでダウンロード">
+              <svg width="15" height="18" viewBox="14 8 14 26" aria-hidden="true"><path fill="currentColor" d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"/><path fill="currentColor" d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"/></svg>
+              <span>App Storeでダウンロード</span>
+            </a>
+          </div>
+
+          <nav class="footer-col" aria-label="アプリ">
+            <p class="footer-col-title">アプリ</p>
+            <ul>
+              <li><a href="https://halatto.app/ja/#looks">ルック</a></li>
+              <li><a href="https://halatto.app/ja/#screenshots">スクリーンショット</a></li>
+              <li><a href="https://halatto.app/ja/#how-it-works">使い方</a></li>
+              <li><a href="https://halatto.app/ja/#faq">よくある質問</a></li>
+              <li><a href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_about_footer-nav&amp;mt=8" target="_blank" rel="noopener noreferrer">App Storeのページ</a></li>
+            </ul>
+          </nav>
+
+          
+          <nav class="footer-col footer-col-guides" aria-label="人気のガイド">
+            <p class="footer-col-title">人気のガイド</p>
+            <ul>
+              
+              <li><a href="https://halatto.app/ja/guides/make-photos-look-like-film-on-iphone/">iPhoneの写真をフィルム風に</a></li>
+              
+              <li><a href="https://halatto.app/ja/guides/disposable-camera-filter-on-iphone/">写ルンです風・使い捨てカメラ風の加工</a></li>
+              
+              <li><a href="https://halatto.app/ja/guides/digicam-filter-y2k-photos-on-iphone/">デジカメ風フィルター（Y2K）</a></li>
+              
+              <li><a href="https://halatto.app/ja/guides/make-a-photo-look-old-on-iphone/">写真を古く見せる</a></li>
+              
+              <li><a href="https://halatto.app/ja/guides/add-date-stamp-to-photo-on-iphone/">オレンジの日付を入れる</a></li>
+              
+              <li><a href="https://halatto.app/ja/guides/instant-photo-effect-on-iphone/">チェキ風・ポラロイド風のインスタント写真</a></li>
+              
+              <li><a class="footer-all" href="https://halatto.app/ja/guides/">すべてのガイド</a></li>
+            </ul>
+          </nav>
+          
+
+          <nav class="footer-col" aria-label="このサイトについて">
+            <p class="footer-col-title">このサイトについて</p>
+            <ul>
+              <li><a href="/ja/about/">Halattoについて</a></li>
+              <li><a href="/privacy.html">プライバシーポリシー</a></li>
+              <li><a href="/terms.html">利用規約</a></li>
+              <li><a href="https://apps.apple.com/developer/id1239180595" target="_blank" rel="noopener noreferrer">c-bassoのほかのアプリ</a></li>
+              <li><a href="mailto:c-basso@ya.ru">お問い合わせ</a></li>
+            </ul>
+            
+            <!-- Icons are generic glyphs in img/social/*.svg, drawn through a CSS mask in the text colour. -->
+            <ul class="footer-social" aria-label="HalattoのSNS">
+              
+              <li><a href="https://www.instagram.com/halatto.app" target="_blank" rel="noopener noreferrer me"><span class="footer-social-icon" style="--icon: url('/img/social/camera.svg')" aria-hidden="true"></span>Instagram</a></li>
+              
+              <li><a href="https://www.tiktok.com/@halatto" target="_blank" rel="noopener noreferrer me"><span class="footer-social-icon" style="--icon: url('/img/social/play.svg')" aria-hidden="true"></span>TikTok</a></li>
+              
+              <li><a href="https://www.pinterest.com/halattoapp/" target="_blank" rel="noopener noreferrer me"><span class="footer-social-icon" style="--icon: url('/img/social/pin.svg')" aria-hidden="true"></span>Pinterest</a></li>
+              
+            </ul>
+            
+          </nav>
+
+          
+          <div class="footer-languages">
+            <p class="footer-col-title">このページのほかの言語</p>
+            <ul>
+              
+              <li><a href="https://halatto.app/about/" hreflang="en" lang="en">English</a></li>
+              
+              <li><a href="https://halatto.app/ja/about/" hreflang="ja" lang="ja">日本語</a></li>
+              
+            </ul>
+          </div>
+          
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 c-basso（Halattoの開発元）</p>
+          <p>更新日 <time datetime="2026-12-27">2026年12月27日</time></p>
+        </div>
+      </footer>
+
+    <!-- Small screens: a bar that follows the reader while no App Store button is on screen (site.js). -->
+    <div class="sticky-cta" data-sticky-cta hidden>
+      <img src="/img/app-icon.webp" alt="" width="40" height="40" loading="lazy" decoding="async" />
+      <p><strong>Halatto</strong><span>レトロカメラ フィルター。無料で試せます。</span></p>
+      <a class="sticky-cta-button" href="https://apps.apple.com/app/apple-store/id6758913511?pt=118672082&amp;ct=web_ja_about_sticky&amp;mt=8" target="_blank" rel="noopener noreferrer" aria-label="レトロカメラ フィルターアプリ Halatto をApp Storeでダウンロード">入手</a>
+    </div>
+
+
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"AboutPage","name":"Halattoについて｜開発者・アプリ・写真の扱い・お問い合わせ","description":"Halattoは、個人開発者Vladimir Ivakhnenko（c-basso）が作っているiPhoneのレトロカメラ フィルターアプリです。アプリの概要、写真とデータの扱い、ガイドの書き方、お問い合わせ先をまとめています。","url":"https://halatto.app/ja/about/","inLanguage":"ja","dateModified":"2026-12-27","author":{"@type":"Person","name":"Vladimir Ivakhnenko","url":"https://apps.apple.com/developer/id1239180595"},"mainEntity":{"description":"HalattoなどのiOSアプリを公開している個人開発者（Vladimir Ivakhnenko）。","@context":"https://schema.org","@type":"Organization","name":"c-basso","url":"https://halatto.app/","logo":"https://halatto.app/img/logo.webp","sameAs":["https://x.com/c__basso","https://apps.apple.com/developer/id1239180595"]}}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://halatto.app/ja/"},{"@type":"ListItem","position":2,"name":"Halattoについて","item":"https://halatto.app/ja/about/"}]}
+    </script>
+
+    <script src="/site.js?v=1798399371887" defer></script>
+<!-- Analytics: paste the counter snippet for halatto.app here. Empty = no analytics. -->
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114454776', 'ym');
+
+    window.HALATTO_YM = 114454776; // site.js sends the appstore_click goal to this counter
+    ym(114454776, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114454776" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+  </body>
+</html>
